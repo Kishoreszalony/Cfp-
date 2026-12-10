@@ -1,0 +1,1357 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+  <meta name="theme-color" content="#1d2b6b">
+  <meta name="apple-mobile-web-app-capable" content="yes">
+  <meta name="apple-mobile-web-app-status-bar-style" content="black-translucent">
+  <meta name="apple-mobile-web-app-title" content="CFP desk">
+  <title>CFP desk — Philosophy &amp; Economics</title>
+  <link rel="manifest" href="manifest.webmanifest">
+  <link rel="icon" type="image/png" sizes="192x192" href="icon-192.png">
+  <link rel="apple-touch-icon" href="icon-192.png">
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=IBM+Plex+Sans:wght@400;500;600;700&family=Source+Serif+4:opsz,wght@8..60,600;8..60,700&display=swap" rel="stylesheet">
+  <style>
+    :root {
+      --indigo: #1d2b6b;
+      --indigo-dark: #141f4f;
+      --indigo-soft: #eef1fa;
+      --vermilion: #e4572e;
+      --vermilion-soft: #fdf0ec;
+      --bg: #ffffff;
+      --surface: #f8f9fc;
+      --card: #ffffff;
+      --border: #dfe4f0;
+      --text: #161b2e;
+      --muted: #56607a;
+      --tag-bg: #eef1f8;
+      --tag-text: #2a3766;
+      --success: #1b6e4b;
+      --success-soft: #e9f6ef;
+      --warn-bg: #fff5e8;
+      --warn-text: #8c4a00;
+      --shadow: 0 2px 10px rgba(29, 43, 107, 0.06);
+      --font-serif: "Source Serif 4", Georgia, "Times New Roman", serif;
+      --font-sans: "IBM Plex Sans", -apple-system, BlinkMacSystemFont, "Segoe UI", Roboto, sans-serif;
+    }
+
+    @media (prefers-color-scheme: dark) {
+      :root:not([data-theme="light"]) {
+        --indigo: #1d2b6b;
+        --indigo-dark: #101942;
+        --indigo-soft: #222d54;
+        --vermilion: #f06a43;
+        --vermilion-soft: #3a1f1a;
+        --bg: #0f1320;
+        --surface: #161c2e;
+        --card: #1a2136;
+        --border: #2a3454;
+        --text: #eef1fa;
+        --muted: #a4aec9;
+        --tag-bg: #253052;
+        --tag-text: #d6def7;
+        --success: #56c293;
+        --success-soft: #153629;
+        --warn-bg: #362815;
+        --warn-text: #ffd094;
+        --shadow: 0 2px 12px rgba(0, 0, 0, 0.35);
+      }
+    }
+
+    * { box-sizing: border-box; }
+    html, body { margin: 0; padding: 0; }
+    body {
+      font-family: var(--font-sans);
+      background: var(--bg);
+      color: var(--text);
+      line-height: 1.5;
+      -webkit-font-smoothing: antialiased;
+    }
+
+    h1, h2, h3, .serif {
+      font-family: var(--font-serif);
+    }
+
+    a { color: var(--indigo); }
+    @media (prefers-color-scheme: dark) {
+      :root:not([data-theme="light"]) a { color: #9eb4ff; }
+    }
+
+    header.app-header {
+      background: linear-gradient(160deg, var(--indigo) 0%, var(--indigo-dark) 100%);
+      color: #ffffff;
+      padding: calc(16px + env(safe-area-inset-top)) 16px 20px;
+    }
+
+    .container {
+      max-width: 860px;
+      margin: 0 auto;
+    }
+
+    .header-top {
+      display: flex;
+      justify-content: space-between;
+      align-items: flex-start;
+      gap: 12px;
+      flex-wrap: wrap;
+    }
+
+    .brand-title {
+      margin: 0;
+      font-size: 1.85rem;
+      line-height: 1.15;
+      letter-spacing: -0.01em;
+    }
+
+    .brand-sub {
+      margin: 4px 0 0;
+      font-size: 0.92rem;
+      color: rgba(255, 255, 255, 0.84);
+    }
+
+    .header-actions {
+      display: flex;
+      gap: 8px;
+      flex-wrap: wrap;
+    }
+
+    .btn-header {
+      min-height: 44px;
+      padding: 0 14px;
+      border-radius: 10px;
+      border: 1px solid rgba(255, 255, 255, 0.28);
+      background: rgba(255, 255, 255, 0.12);
+      color: #ffffff;
+      font: 600 0.9rem var(--font-sans);
+      cursor: pointer;
+      display: inline-flex;
+      align-items: center;
+      gap: 6px;
+      text-decoration: none;
+    }
+    .btn-header.primary {
+      background: var(--vermilion);
+      border-color: var(--vermilion);
+    }
+
+    .counters {
+      display: grid;
+      grid-template-columns: repeat(4, 1fr);
+      gap: 8px;
+      margin-top: 16px;
+    }
+
+    .counter-card {
+      background: rgba(255, 255, 255, 0.11);
+      border: 1px solid rgba(255, 255, 255, 0.16);
+      border-radius: 12px;
+      padding: 10px 8px;
+      text-align: center;
+    }
+    .counter-card.urgent {
+      background: rgba(228, 87, 46, 0.28);
+      border-color: rgba(228, 87, 46, 0.7);
+    }
+    .counter-num {
+      display: block;
+      font-family: var(--font-serif);
+      font-size: 1.55rem;
+      font-weight: 700;
+      line-height: 1.1;
+    }
+    .counter-label {
+      display: block;
+      font-size: 0.74rem;
+      color: rgba(255, 255, 255, 0.88);
+      margin-top: 2px;
+    }
+
+    main {
+      padding: 14px 14px calc(32px + env(safe-area-inset-bottom));
+    }
+
+    .status-strip {
+      background: var(--surface);
+      border: 1px solid var(--border);
+      border-radius: 12px;
+      padding: 10px 12px;
+      font-size: 0.84rem;
+      color: var(--muted);
+      display: flex;
+      flex-direction: column;
+      gap: 6px;
+      margin-bottom: 14px;
+    }
+
+    .status-row {
+      display: flex;
+      justify-content: space-between;
+      align-items: center;
+      flex-wrap: wrap;
+      gap: 8px;
+    }
+
+    .warn-box {
+      background: var(--warn-bg);
+      color: var(--warn-text);
+      padding: 8px 10px;
+      border-radius: 8px;
+      font-size: 0.82rem;
+    }
+
+    .tabs {
+      display: grid;
+      grid-template-columns: repeat(3, 1fr);
+      gap: 6px;
+      background: var(--surface);
+      border: 1px solid var(--border);
+      padding: 4px;
+      border-radius: 12px;
+      margin-bottom: 12px;
+    }
+
+    .tab-btn {
+      min-height: 44px;
+      border: none;
+      border-radius: 9px;
+      background: transparent;
+      color: var(--muted);
+      font: 600 0.92rem var(--font-sans);
+      cursor: pointer;
+    }
+    .tab-btn[aria-selected="true"] {
+      background: var(--indigo);
+      color: #ffffff;
+    }
+
+    .controls {
+      display: flex;
+      flex-direction: column;
+      gap: 10px;
+      margin-bottom: 14px;
+    }
+
+    .search-input, .select-input, .text-input, .textarea-input {
+      width: 100%;
+      min-height: 44px;
+      padding: 10px 12px;
+      border-radius: 10px;
+      border: 1px solid var(--border);
+      background: var(--card);
+      color: var(--text);
+      font: 400 0.95rem var(--font-sans);
+    }
+
+    .textarea-input { min-height: 80px; resize: vertical; }
+
+    .filter-grid {
+      display: grid;
+      grid-template-columns: 1fr 1fr;
+      gap: 8px;
+    }
+
+    .focus-toggle-bar {
+      display: flex;
+      align-items: center;
+      justify-content: space-between;
+      gap: 12px;
+      padding: 10px 12px;
+      min-height: 48px;
+      border-radius: 12px;
+      background: var(--indigo-soft);
+      border: 1px solid var(--border);
+    }
+
+    .focus-copy strong {
+      display: block;
+      font-size: 0.92rem;
+    }
+    .focus-copy span {
+      display: block;
+      font-size: 0.78rem;
+      color: var(--muted);
+    }
+
+    .switch {
+      position: relative;
+      display: inline-block;
+      width: 54px;
+      height: 32px;
+      flex-shrink: 0;
+    }
+    .switch input {
+      opacity: 0;
+      width: 44px;
+      height: 44px;
+      position: absolute;
+      inset: -6px;
+      cursor: pointer;
+      z-index: 2;
+    }
+    .slider {
+      position: absolute;
+      inset: 0;
+      background: #9aa3ba;
+      border-radius: 32px;
+      transition: background 0.2s;
+    }
+    .slider::before {
+      content: "";
+      position: absolute;
+      width: 24px;
+      height: 24px;
+      left: 4px;
+      top: 4px;
+      background: #ffffff;
+      border-radius: 50%;
+      transition: transform 0.2s;
+    }
+    .switch input:checked + .slider {
+      background: var(--indigo);
+    }
+    .switch input:checked + .slider::before {
+      transform: translateX(22px);
+    }
+
+    .list-meta {
+      font-size: 0.84rem;
+      color: var(--muted);
+      margin: 4px 2px 10px;
+      display: flex;
+      justify-content: space-between;
+      align-items: center;
+      flex-wrap: wrap;
+      gap: 8px;
+    }
+
+    .call-list {
+      display: flex;
+      flex-direction: column;
+      gap: 12px;
+    }
+
+    .call-card {
+      background: var(--card);
+      border: 1px solid var(--border);
+      border-left: 4px solid var(--indigo);
+      border-radius: 14px;
+      padding: 14px;
+      box-shadow: var(--shadow);
+    }
+    .call-card.urgent {
+      border-left-color: var(--vermilion);
+    }
+    .call-card.submitted {
+      border-left-color: var(--success);
+    }
+
+    .deadline-row {
+      display: flex;
+      align-items: baseline;
+      justify-content: space-between;
+      gap: 10px;
+      flex-wrap: wrap;
+    }
+
+    .deadline-date {
+      font-family: var(--font-serif);
+      font-size: 1.32rem;
+      font-weight: 700;
+      color: var(--indigo);
+    }
+    @media (prefers-color-scheme: dark) {
+      :root:not([data-theme="light"]) .deadline-date { color: #b9c8ff; }
+    }
+    .call-card.urgent .deadline-date {
+      color: var(--vermilion);
+    }
+    .deadline-date.undated {
+      font-family: var(--font-sans);
+      font-size: 0.96rem;
+      font-weight: 600;
+      color: var(--muted);
+    }
+
+    .days-badge {
+      display: inline-flex;
+      align-items: center;
+      padding: 3px 10px;
+      border-radius: 999px;
+      font-size: 0.78rem;
+      font-weight: 700;
+      background: var(--indigo-soft);
+      color: var(--indigo);
+    }
+    @media (prefers-color-scheme: dark) {
+      :root:not([data-theme="light"]) .days-badge { color: #d5dfff; }
+    }
+    .days-badge.urgent {
+      background: var(--vermilion);
+      color: #ffffff;
+    }
+
+    .auto-note {
+      font-size: 0.76rem;
+      color: var(--muted);
+      margin-top: 2px;
+      font-style: italic;
+    }
+
+    .call-title {
+      margin: 8px 0 6px;
+      font-family: var(--font-serif);
+      font-size: 1.18rem;
+      line-height: 1.3;
+    }
+    .call-title a {
+      color: inherit;
+      text-decoration: underline;
+      text-decoration-color: rgba(29, 43, 107, 0.35);
+      text-underline-offset: 3px;
+    }
+    .call-title a:hover {
+      color: var(--vermilion);
+    }
+
+    .meta-pills {
+      display: flex;
+      flex-wrap: wrap;
+      gap: 6px;
+      margin: 6px 0;
+    }
+
+    .pill {
+      font-size: 0.76rem;
+      font-weight: 600;
+      padding: 3px 9px;
+      border-radius: 6px;
+      background: var(--tag-bg);
+      color: var(--tag-text);
+    }
+    .pill.field-phil { background: #e8ecfa; color: #1d2b6b; }
+    .pill.field-econ { background: #e6f4ee; color: #14593c; }
+    .pill.field-both { background: #f3eafc; color: #4d227a; }
+    .pill.local-only { background: var(--vermilion-soft); color: var(--vermilion); }
+
+    @media (prefers-color-scheme: dark) {
+      :root:not([data-theme="light"]) .pill.field-phil { background: #263363; color: #cdd9ff; }
+      :root:not([data-theme="light"]) .pill.field-econ { background: #173d2e; color: #8ee0ba; }
+      :root:not([data-theme="light"]) .pill.field-both { background: #37234f; color: #e2c4ff; }
+    }
+
+    .details-line {
+      font-size: 0.86rem;
+      color: var(--muted);
+      margin: 4px 0;
+    }
+
+    .call-note {
+      margin: 6px 0;
+      font-size: 0.9rem;
+      color: var(--text);
+    }
+
+    .tags-row {
+      display: flex;
+      flex-wrap: wrap;
+      gap: 5px;
+      margin: 8px 0 10px;
+    }
+
+    .tag {
+      font-size: 0.74rem;
+      padding: 2px 8px;
+      border-radius: 999px;
+      border: 1px solid var(--border);
+      color: var(--muted);
+    }
+
+    .card-actions {
+      display: flex;
+      flex-wrap: wrap;
+      gap: 6px;
+      padding-top: 8px;
+      border-top: 1px solid var(--border);
+    }
+
+    .action-btn {
+      min-height: 44px;
+      padding: 0 12px;
+      border-radius: 10px;
+      border: 1px solid var(--border);
+      background: var(--surface);
+      color: var(--text);
+      font: 600 0.84rem var(--font-sans);
+      cursor: pointer;
+      display: inline-flex;
+      align-items: center;
+      justify-content: center;
+      gap: 5px;
+      text-decoration: none;
+      flex: 1 1 auto;
+    }
+    .action-btn.active-star {
+      background: #fff5d6;
+      border-color: #d9a300;
+      color: #6b4e00;
+    }
+    .action-btn.active-submitted {
+      background: var(--success-soft);
+      border-color: var(--success);
+      color: var(--success);
+    }
+    .action-btn.open-link {
+      background: var(--indigo);
+      border-color: var(--indigo);
+      color: #ffffff;
+    }
+
+    .panel {
+      background: var(--surface);
+      border: 1px solid var(--border);
+      border-radius: 14px;
+      padding: 16px;
+      margin-top: 20px;
+    }
+    .panel h2 {
+      margin: 0 0 8px;
+      font-size: 1.2rem;
+    }
+
+    .ics-box {
+      display: flex;
+      gap: 8px;
+      flex-wrap: wrap;
+      align-items: center;
+      margin-top: 8px;
+    }
+    .ics-url {
+      flex: 1 1 220px;
+      font-family: ui-monospace, SFMono-Regular, Menlo, monospace;
+      font-size: 0.8rem;
+      padding: 10px;
+      border-radius: 8px;
+      border: 1px solid var(--border);
+      background: var(--card);
+      color: var(--text);
+      word-break: break-all;
+    }
+
+    .btn-secondary {
+      min-height: 44px;
+      padding: 0 14px;
+      border-radius: 10px;
+      border: 1px solid var(--indigo);
+      background: transparent;
+      color: var(--indigo);
+      font: 600 0.88rem var(--font-sans);
+      cursor: pointer;
+    }
+    @media (prefers-color-scheme: dark) {
+      :root:not([data-theme="light"]) .btn-secondary {
+        border-color: #9eb4ff;
+        color: #9eb4ff;
+      }
+    }
+
+    .empty-state {
+      text-align: center;
+      padding: 36px 16px;
+      background: var(--surface);
+      border: 1px dashed var(--border);
+      border-radius: 14px;
+      color: var(--muted);
+    }
+
+    dialog.modal {
+      width: min(560px, calc(100% - 24px));
+      border: 1px solid var(--border);
+      border-radius: 16px;
+      background: var(--bg);
+      color: var(--text);
+      padding: 0;
+      box-shadow: 0 20px 50px rgba(0, 0, 0, 0.35);
+    }
+    dialog::backdrop {
+      background: rgba(15, 19, 32, 0.6);
+    }
+    .modal-head {
+      background: var(--indigo);
+      color: #ffffff;
+      padding: 14px 16px;
+      display: flex;
+      justify-content: space-between;
+      align-items: center;
+    }
+    .modal-head h2 { margin: 0; font-size: 1.25rem; }
+    .modal-body {
+      padding: 16px;
+      display: flex;
+      flex-direction: column;
+      gap: 10px;
+    }
+    .field-label {
+      display: flex;
+      flex-direction: column;
+      gap: 4px;
+      font-size: 0.84rem;
+      font-weight: 600;
+    }
+    .form-note {
+      font-size: 0.82rem;
+      background: var(--indigo-soft);
+      padding: 10px 12px;
+      border-radius: 10px;
+      color: var(--text);
+      margin: 0;
+    }
+    .modal-actions {
+      display: flex;
+      gap: 8px;
+      justify-content: flex-end;
+      margin-top: 6px;
+    }
+    .btn-primary {
+      min-height: 44px;
+      padding: 0 18px;
+      border-radius: 10px;
+      border: none;
+      background: var(--indigo);
+      color: #ffffff;
+      font: 600 0.92rem var(--font-sans);
+      cursor: pointer;
+    }
+
+    @media (max-width: 520px) {
+      .counters { grid-template-columns: repeat(2, 1fr); }
+      .filter-grid { grid-template-columns: 1fr; }
+    }
+  </style>
+</head>
+<body>
+  <header class="app-header">
+    <div class="container">
+      <div class="header-top">
+        <div>
+          <h1 class="brand-title">CFP desk</h1>
+          <p class="brand-sub">Philosophy &amp; Economics calls for papers, worldwide</p>
+        </div>
+        <div class="header-actions">
+          <button type="button" class="btn-header primary" id="openAddBtn">+ Add a call</button>
+          <a class="btn-header" href="https://inomics.com/top/calls-for-papers" target="_blank" rel="noopener noreferrer">INOMICS CFPs ↗</a>
+        </div>
+      </div>
+
+      <div class="counters" aria-label="Summary counters">
+        <div class="counter-card urgent">
+          <span class="counter-num" id="count7">0</span>
+          <span class="counter-label">Due in 7 days</span>
+        </div>
+        <div class="counter-card">
+          <span class="counter-num" id="count30">0</span>
+          <span class="counter-label">Due in 30 days</span>
+        </div>
+        <div class="counter-card">
+          <span class="counter-num" id="countOpen">0</span>
+          <span class="counter-label">Open calls</span>
+        </div>
+        <div class="counter-card">
+          <span class="counter-num" id="countStarred">0</span>
+          <span class="counter-label">Starred</span>
+        </div>
+      </div>
+    </div>
+  </header>
+
+  <main class="container">
+    <section class="status-strip" aria-live="polite">
+      <div class="status-row">
+        <span id="lastUpdatedText">Loading calls…</span>
+        <a href="#calendarPanel">Calendar feed (.ics)</a>
+      </div>
+      <div id="failedSourcesBox" class="warn-box" hidden></div>
+    </section>
+
+    <nav class="tabs" role="tablist" aria-label="Discipline filter">
+      <button type="button" class="tab-btn" role="tab" data-field="all" aria-selected="true">All</button>
+      <button type="button" class="tab-btn" role="tab" data-field="phil" aria-selected="false">Philosophy</button>
+      <button type="button" class="tab-btn" role="tab" data-field="econ" aria-selected="false">Economics</button>
+    </nav>
+
+    <section class="controls" aria-label="Search and filters">
+      <input type="search" id="searchInput" class="search-input" placeholder="Search titles, places, tags, or notes…" aria-label="Search calls">
+
+      <div class="filter-grid">
+        <select id="typeFilter" class="select-input" aria-label="Filter by call type">
+          <option value="all">All types</option>
+          <option value="Conference">Conference</option>
+          <option value="Workshop">Workshop</option>
+          <option value="Journal issue">Journal issue</option>
+          <option value="Edited volume">Edited volume</option>
+          <option value="Prize">Prize</option>
+          <option value="Seminar">Seminar</option>
+        </select>
+
+        <select id="viewFilter" class="select-input" aria-label="Filter by view">
+          <option value="open">View: Open</option>
+          <option value="deadline">View: With a deadline</option>
+          <option value="starred">View: Starred</option>
+          <option value="submitted">View: Submitted</option>
+          <option value="hidden">View: Hidden</option>
+        </select>
+      </div>
+
+      <label class="focus-toggle-bar">
+        <span class="focus-copy">
+          <strong>Focus topics only</strong>
+          <span>Caste, Dalit, Ambedkar, justice, gender, race, Asian/Indian/Africana, development, labour, inequality, PPE…</span>
+        </span>
+        <span class="switch">
+          <input type="checkbox" id="focusToggle" checked>
+          <span class="slider"></span>
+        </span>
+      </label>
+    </section>
+
+    <div class="list-meta">
+      <span id="resultCount">0 calls shown</span>
+      <span>Sorted by nearest deadline</span>
+    </div>
+
+    <section id="callList" class="call-list" aria-label="Open calls list"></section>
+
+    <section id="calendarPanel" class="panel">
+      <h2>Subscribe in Google Calendar</h2>
+      <p style="margin: 0; font-size: 0.88rem; color: var(--muted);">
+        Copy this iCalendar URL and add it in Google Calendar under <strong>Other calendars → From URL</strong>.
+      </p>
+      <div class="ics-box">
+        <code class="ics-url" id="icsUrlDisplay"></code>
+        <button type="button" class="btn-secondary" id="copyIcsBtn">Copy URL</button>
+      </div>
+      <p style="margin: 12px 0 0; font-size: 0.84rem; color: var(--muted);">
+        More economics calls: <a href="https://inomics.com/top/calls-for-papers" target="_blank" rel="noopener noreferrer">inomics.com/top/calls-for-papers</a> (browsed directly; INOMICS RSS is excluded because it lists degree programmes).
+      </p>
+    </section>
+  </main>
+
+  <dialog id="addModal" class="modal" aria-labelledby="addModalTitle">
+    <div class="modal-head">
+      <h2 id="addModalTitle">Add a call</h2>
+      <button type="button" class="btn-header" id="closeAddBtn" aria-label="Close">✕</button>
+    </div>
+    <form id="addCallForm" class="modal-body">
+      <p class="form-note">
+        <strong>Saved on this phone only.</strong> To keep a call in your shared list across devices, add it to <code>data/manual.json</code> in your GitHub repository.
+      </p>
+
+      <label class="field-label">
+        Title *
+        <input type="text" name="title" class="text-input" required placeholder="e.g. Conference on Ambedkar and Social Justice">
+      </label>
+
+      <div class="filter-grid">
+        <label class="field-label">
+          Field
+          <select name="field" class="select-input">
+            <option value="phil">Philosophy</option>
+            <option value="econ">Economics</option>
+            <option value="both">Both</option>
+          </select>
+        </label>
+        <label class="field-label">
+          Type
+          <select name="type" class="select-input">
+            <option value="Conference">Conference</option>
+            <option value="Workshop">Workshop</option>
+            <option value="Journal issue">Journal issue</option>
+            <option value="Edited volume">Edited volume</option>
+            <option value="Prize">Prize</option>
+            <option value="Seminar">Seminar</option>
+          </select>
+        </label>
+      </div>
+
+      <div class="filter-grid">
+        <label class="field-label">
+          Deadline (YYYY-MM-DD)
+          <input type="date" name="deadline" class="text-input">
+        </label>
+        <label class="field-label">
+          Event dates
+          <input type="text" name="event_dates" class="text-input" placeholder="e.g. 2027-03-29 - 2027-03-31">
+        </label>
+      </div>
+
+      <label class="field-label">
+        Place
+        <input type="text" name="place" class="text-input" placeholder="City, Country or Online">
+      </label>
+
+      <label class="field-label">
+        Call URL (must start with https://)
+        <input type="url" name="url" class="text-input" placeholder="https://...">
+      </label>
+
+      <label class="field-label">
+        Tags (comma-separated)
+        <input type="text" name="tags" class="text-input" placeholder="justice, development, PPE">
+      </label>
+
+      <label class="field-label">
+        Short note
+        <textarea name="note" class="textarea-input" placeholder="Submission format, word limit, etc."></textarea>
+      </label>
+
+      <div class="modal-actions">
+        <button type="button" class="btn-secondary" id="cancelAddBtn">Cancel</button>
+        <button type="submit" class="btn-primary">Save on this phone</button>
+      </div>
+    </form>
+  </dialog>
+
+  <script>
+    (() => {
+      "use strict";
+
+      const FOCUS_KEYWORDS = [
+        "caste", "dalit", "adivasi", "ambedkar", "injustice", "justice",
+        "exclusion", "inclusion", "social and political", "feminist",
+        "gender", "race", "asian", "indian", "buddhist", "africana",
+        "development", "labour", "inequality", "poverty", "welfare",
+        "social policy", "ppe", "political economy"
+      ];
+
+      const STORAGE_KEYS = {
+        starred: "cfpdesk_starred_v1",
+        submitted: "cfpdesk_submitted_v1",
+        hidden: "cfpdesk_hidden_v1",
+        filters: "cfpdesk_filters_v1",
+        localCalls: "cfpdesk_local_calls_v1"
+      };
+
+      function loadJson(key, fallback) {
+        try {
+          const raw = localStorage.getItem(key);
+          return raw ? JSON.parse(raw) : fallback;
+        } catch {
+          return fallback;
+        }
+      }
+
+      function saveJson(key, value) {
+        try {
+          localStorage.setItem(key, JSON.stringify(value));
+        } catch {
+          // Ignore storage quota errors
+        }
+      }
+
+      function safeHttpsUrl(url) {
+        return typeof url === "string" && url.trim().startsWith("https://")
+          ? url.trim()
+          : "";
+      }
+
+      function parseIsoDate(str) {
+        if (!str || !/^\d{4}-\d{2}-\d{2}$/.test(str)) return null;
+        const [y, m, d] = str.split("-").map(Number);
+        return new Date(y, m - 1, d);
+      }
+
+      function getDaysLeft(isoDate) {
+        const target = parseIsoDate(isoDate);
+        if (!target) return null;
+        const now = new Date();
+        const today = new Date(now.getFullYear(), now.getMonth(), now.getDate());
+        return Math.round((target - today) / 86400000);
+      }
+
+      function formatDisplayDate(isoDate) {
+        const d = parseIsoDate(isoDate);
+        if (!d) return "Deadline not listed";
+        return d.toLocaleDateString(undefined, {
+          day: "numeric",
+          month: "short",
+          year: "numeric"
+        });
+      }
+
+      function matchesFocusTopics(item) {
+        const haystack = [
+          item.title || "",
+          ...(Array.isArray(item.tags) ? item.tags : [])
+        ].join(" ").toLowerCase();
+        return FOCUS_KEYWORDS.some((kw) => haystack.includes(kw));
+      }
+
+      const state = {
+        remoteItems: [],
+        lastUpdated: null,
+        failedSources: [],
+        starred: new Set(loadJson(STORAGE_KEYS.starred, [])),
+        submitted: new Set(loadJson(STORAGE_KEYS.submitted, [])),
+        hidden: new Set(loadJson(STORAGE_KEYS.hidden, [])),
+        localCalls: loadJson(STORAGE_KEYS.localCalls, []),
+        filters: Object.assign(
+          { field: "all", search: "", type: "all", view: "open", focusOnly: true },
+          loadJson(STORAGE_KEYS.filters, {})
+        )
+      };
+
+      const el = {
+        count7: document.getElementById("count7"),
+        count30: document.getElementById("count30"),
+        countOpen: document.getElementById("countOpen"),
+        countStarred: document.getElementById("countStarred"),
+        lastUpdatedText: document.getElementById("lastUpdatedText"),
+        failedSourcesBox: document.getElementById("failedSourcesBox"),
+        searchInput: document.getElementById("searchInput"),
+        typeFilter: document.getElementById("typeFilter"),
+        viewFilter: document.getElementById("viewFilter"),
+        focusToggle: document.getElementById("focusToggle"),
+        resultCount: document.getElementById("resultCount"),
+        callList: document.getElementById("callList"),
+        icsUrlDisplay: document.getElementById("icsUrlDisplay"),
+        copyIcsBtn: document.getElementById("copyIcsBtn"),
+        addModal: document.getElementById("addModal"),
+        addCallForm: document.getElementById("addCallForm"),
+        openAddBtn: document.getElementById("openAddBtn"),
+        closeAddBtn: document.getElementById("closeAddBtn"),
+        cancelAddBtn: document.getElementById("cancelAddBtn"),
+        tabBtns: Array.from(document.querySelectorAll(".tab-btn"))
+      };
+
+      // Display full ICS URL
+      const icsUrl = new URL("deadlines.ics", window.location.href).href;
+      el.icsUrlDisplay.textContent = icsUrl;
+      el.copyIcsBtn.addEventListener("click", async () => {
+        try {
+          await navigator.clipboard.writeText(icsUrl);
+          el.copyIcsBtn.textContent = "Copied!";
+          setTimeout(() => { el.copyIcsBtn.textContent = "Copy URL"; }, 1800);
+        } catch {
+          el.copyIcsBtn.textContent = "Select URL above";
+        }
+      });
+
+      function persistSets() {
+        saveJson(STORAGE_KEYS.starred, Array.from(state.starred));
+        saveJson(STORAGE_KEYS.submitted, Array.from(state.submitted));
+        saveJson(STORAGE_KEYS.hidden, Array.from(state.hidden));
+      }
+
+      function persistFilters() {
+        saveJson(STORAGE_KEYS.filters, state.filters);
+      }
+
+      function allItems() {
+        const combined = [...state.remoteItems, ...state.localCalls];
+        combined.sort((a, b) => {
+          const da = a.deadline || "";
+          const db = b.deadline || "";
+          if (da && !db) return -1;
+          if (!da && db) return 1;
+          if (da !== db) return da.localeCompare(db);
+          return (a.title || "").localeCompare(b.title || "");
+        });
+        return combined;
+      }
+
+      function updateStatusHeader() {
+        if (state.lastUpdated) {
+          const d = new Date(state.lastUpdated);
+          const formatted = isNaN(d.getTime())
+            ? state.lastUpdated
+            : d.toLocaleString(undefined, { dateStyle: "medium", timeStyle: "short" });
+          el.lastUpdatedText.textContent = "Last updated: " + formatted;
+        } else {
+          el.lastUpdatedText.textContent = "Not updated yet — run the GitHub Action to fetch calls.";
+        }
+
+        if (Array.isArray(state.failedSources) && state.failedSources.length > 0) {
+          el.failedSourcesBox.hidden = false;
+          el.failedSourcesBox.textContent =
+            "Sources that failed on last update (previous items kept): " +
+            state.failedSources.join(", ");
+        } else {
+          el.failedSourcesBox.hidden = true;
+        }
+      }
+
+      function createTextEl(tag, className, text) {
+        const node = document.createElement(tag);
+        if (className) node.className = className;
+        node.textContent = text;
+        return node;
+      }
+
+      function fieldDisplayName(field) {
+        if (field === "phil") return "Philosophy";
+        if (field === "econ") return "Economics";
+        if (field === "both") return "Philosophy & Economics";
+        return field || "";
+      }
+
+      function render() {
+        const items = allItems();
+        const visibleBase = items.filter((item) => !state.hidden.has(item.id));
+        const activeBase = state.filters.focusOnly
+          ? visibleBase.filter(matchesFocusTopics)
+          : visibleBase;
+
+        let due7 = 0;
+        let due30 = 0;
+        let openCount = 0;
+        let starredCount = 0;
+
+        for (const item of activeBase) {
+          const isSubmitted = state.submitted.has(item.id);
+          if (!isSubmitted) openCount += 1;
+          if (state.starred.has(item.id)) starredCount += 1;
+          const days = getDaysLeft(item.deadline);
+          if (!isSubmitted && days !== null && days >= 0) {
+            if (days <= 7) due7 += 1;
+            if (days <= 30) due30 += 1;
+          }
+        }
+
+        el.count7.textContent = String(due7);
+        el.count30.textContent = String(due30);
+        el.countOpen.textContent = String(openCount);
+        el.countStarred.textContent = String(starredCount);
+
+        const q = state.filters.search.trim().toLowerCase();
+        const filtered = items.filter((item) => {
+          const isHidden = state.hidden.has(item.id);
+          const isStarred = state.starred.has(item.id);
+          const isSubmitted = state.submitted.has(item.id);
+
+          if (state.filters.view === "hidden") {
+            if (!isHidden) return false;
+          } else {
+            if (isHidden) return false;
+            if (state.filters.view === "open" && isSubmitted) return false;
+            if (state.filters.view === "deadline" && (!item.deadline || isSubmitted)) return false;
+            if (state.filters.view === "starred" && !isStarred) return false;
+            if (state.filters.view === "submitted" && !isSubmitted) return false;
+          }
+
+          if (state.filters.field !== "all") {
+            if (item.field !== state.filters.field && item.field !== "both") return false;
+          }
+
+          if (state.filters.type !== "all" && item.type !== state.filters.type) {
+            return false;
+          }
+
+          if (state.filters.focusOnly && !matchesFocusTopics(item)) {
+            return false;
+          }
+
+          if (q) {
+            const hay = [
+              item.title, item.place, item.note, item.event_dates,
+              item.type, item.source, ...(item.tags || [])
+            ].join(" ").toLowerCase();
+            if (!hay.includes(q)) return false;
+          }
+
+          return true;
+        });
+
+        el.resultCount.textContent = `${filtered.length} ${filtered.length === 1 ? "call" : "calls"} shown`;
+        el.callList.textContent = "";
+
+        if (filtered.length === 0) {
+          const empty = createTextEl("div", "empty-state", "");
+          empty.appendChild(createTextEl("strong", "", "No calls match your current filters."));
+          empty.appendChild(createTextEl(
+            "p",
+            "",
+            state.filters.focusOnly
+              ? "Try turning off 'Focus topics only' or clearing your search."
+              : "Add a call manually or run the daily GitHub Action to fetch new listings."
+          ));
+          el.callList.appendChild(empty);
+          return;
+        }
+
+        const frag = document.createDocumentFragment();
+        for (const item of filtered) {
+          const days = getDaysLeft(item.deadline);
+          const isUrgent = days !== null && days >= 0 && days <= 7;
+          const isStarred = state.starred.has(item.id);
+          const isSubmitted = state.submitted.has(item.id);
+          const isHidden = state.hidden.has(item.id);
+          const safeUrl = safeHttpsUrl(item.url);
+
+          const card = document.createElement("article");
+          card.className = "call-card" +
+            (isSubmitted ? " submitted" : isUrgent ? " urgent" : "");
+
+          // Top deadline row
+          const dRow = document.createElement("div");
+          dRow.className = "deadline-row";
+
+          const dText = createTextEl(
+            "div",
+            "deadline-date" + (item.deadline ? "" : " undated"),
+            formatDisplayDate(item.deadline)
+          );
+          dRow.appendChild(dText);
+
+          if (days !== null) {
+            let label = "";
+            if (days < 0) label = `${Math.abs(days)}d past`;
+            else if (days === 0) label = "Due today";
+            else if (days === 1) label = "1 day left";
+            else label = `${days} days left`;
+            dRow.appendChild(createTextEl("span", "days-badge" + (isUrgent ? " urgent" : ""), label));
+          }
+          card.appendChild(dRow);
+
+          if (item.deadline && item.deadline_auto) {
+            card.appendChild(
+              createTextEl("div", "auto-note", "Deadline read automatically; confirm on the call.")
+            );
+          }
+
+          // Title (strictly escaped via textContent; linked only if https://)
+          const h3 = document.createElement("h3");
+          h3.className = "call-title";
+          if (safeUrl) {
+            const a = document.createElement("a");
+            a.href = safeUrl;
+            a.target = "_blank";
+            a.rel = "noopener noreferrer";
+            a.textContent = item.title || "Untitled call";
+            h3.appendChild(a);
+          } else {
+            h3.textContent = item.title || "Untitled call";
+          }
+          card.appendChild(h3);
+
+          // Type & Field pills
+          const pills = document.createElement("div");
+          pills.className = "meta-pills";
+          pills.appendChild(createTextEl("span", `pill field-${item.field || "phil"}`, fieldDisplayName(item.field)));
+          if (item.type) pills.appendChild(createTextEl("span", "pill", item.type));
+          if (item.source === "local") pills.appendChild(createTextEl("span", "pill local-only", "This phone only"));
+          card.appendChild(pills);
+
+          // Event dates & place
+          const detailsParts = [];
+          if (item.event_dates) detailsParts.push("Event: " + item.event_dates);
+          if (item.place) detailsParts.push("Place: " + item.place);
+          if (detailsParts.length) {
+            card.appendChild(createTextEl("div", "details-line", detailsParts.join(" · ")));
+          }
+
+          // Note
+          if (item.note) {
+            card.appendChild(createTextEl("p", "call-note", item.note));
+          }
+
+          // Tags
+          if (Array.isArray(item.tags) && item.tags.length > 0) {
+            const tagsRow = document.createElement("div");
+            tagsRow.className = "tags-row";
+            for (const tag of item.tags) {
+              tagsRow.appendChild(createTextEl("span", "tag", String(tag)));
+            }
+            card.appendChild(tagsRow);
+          }
+
+          // Action buttons
+          const actions = document.createElement("div");
+          actions.className = "card-actions";
+
+          const starBtn = createTextEl(
+            "button",
+            "action-btn" + (isStarred ? " active-star" : ""),
+            isStarred ? "★ Starred" : "☆ Star"
+          );
+          starBtn.type = "button";
+          starBtn.addEventListener("click", () => {
+            if (state.starred.has(item.id)) state.starred.delete(item.id);
+            else state.starred.add(item.id);
+            persistSets();
+            render();
+          });
+          actions.appendChild(starBtn);
+
+          const subBtn = createTextEl(
+            "button",
+            "action-btn" + (isSubmitted ? " active-submitted" : ""),
+            isSubmitted ? "✓ Submitted" : "Mark submitted"
+          );
+          subBtn.type = "button";
+          subBtn.addEventListener("click", () => {
+            if (state.submitted.has(item.id)) state.submitted.delete(item.id);
+            else state.submitted.add(item.id);
+            persistSets();
+            render();
+          });
+          actions.appendChild(subBtn);
+
+          const hideBtn = createTextEl(
+            "button",
+            "action-btn",
+            isHidden ? "Unhide" : "Hide"
+          );
+          hideBtn.type = "button";
+          hideBtn.addEventListener("click", () => {
+            if (state.hidden.has(item.id)) state.hidden.delete(item.id);
+            else state.hidden.add(item.id);
+            persistSets();
+            render();
+          });
+          actions.appendChild(hideBtn);
+
+          if (safeUrl) {
+            const openA = createTextEl("a", "action-btn open-link", "Open ↗");
+            openA.href = safeUrl;
+            openA.target = "_blank";
+            openA.rel = "noopener noreferrer";
+            actions.appendChild(openA);
+          }
+
+          if (item.source === "local") {
+            const delBtn = createTextEl("button", "action-btn", "Delete");
+            delBtn.type = "button";
+            delBtn.addEventListener("click", () => {
+              state.localCalls = state.localCalls.filter((c) => c.id !== item.id);
+              saveJson(STORAGE_KEYS.localCalls, state.localCalls);
+              render();
+            });
+            actions.appendChild(delBtn);
+          }
+
+          card.appendChild(actions);
+          frag.appendChild(card);
+        }
+
+        el.callList.appendChild(frag);
+      }
+
+      // Sync UI controls from saved filters
+      function syncControls() {
+        el.searchInput.value = state.filters.search;
+        el.typeFilter.value = state.filters.type;
+        el.viewFilter.value = state.filters.view;
+        el.focusToggle.checked = Boolean(state.filters.focusOnly);
+        el.tabBtns.forEach((btn) => {
+          btn.setAttribute("aria-selected", String(btn.dataset.field === state.filters.field));
+        });
+      }
+
+      el.tabBtns.forEach((btn) => {
+        btn.addEventListener("click", () => {
+          state.filters.field = btn.dataset.field;
+          persistFilters();
+          syncControls();
+          render();
+        });
+      });
+
+      el.searchInput.addEventListener("input", () => {
+        state.filters.search = el.searchInput.value;
+        persistFilters();
+        render();
+      });
+
+      el.typeFilter.addEventListener("change", () => {
+        state.filters.type = el.typeFilter.value;
+        persistFilters();
+        render();
+      });
+
+      el.viewFilter.addEventListener("change", () => {
+        state.filters.view = el.viewFilter.value;
+        persistFilters();
+        render();
+      });
+
+      el.focusToggle.addEventListener("change", () => {
+        state.filters.focusOnly = el.focusToggle.checked;
+        persistFilters();
+        render();
+      });
+
+      // Add a call modal
+      el.openAddBtn.addEventListener("click", () => el.addModal.showModal());
+      el.closeAddBtn.addEventListener("click", () => el.addModal.close());
+      el.cancelAddBtn.addEventListener("click", () => el.addModal.close());
+
+      el.addCallForm.addEventListener("submit", (evt) => {
+        evt.preventDefault();
+        const fd = new FormData(el.addCallForm);
+        const title = String(fd.get("title") || "").trim();
+        if (!title) return;
+        const rawUrl = String(fd.get("url") || "").trim();
+        const url = safeHttpsUrl(rawUrl);
+        if (rawUrl && !url) {
+          alert("Please enter a URL starting with https:// (or leave it blank).");
+          return;
+        }
+        const tags = String(fd.get("tags") || "")
+          .split(",")
+          .map((t) => t.trim())
+          .filter(Boolean);
+
+        const entry = {
+          id: "local-" + Date.now() + "-" + Math.random().toString(36).slice(2, 7),
+          title,
+          field: String(fd.get("field") || "phil"),
+          type: String(fd.get("type") || "Conference"),
+          deadline: String(fd.get("deadline") || "").trim(),
+          deadline_auto: false,
+          event_dates: String(fd.get("event_dates") || "").trim(),
+          place: String(fd.get("place") || "").trim(),
+          url,
+          tags,
+          note: String(fd.get("note") || "").trim(),
+          source: "local"
+        };
+
+        state.localCalls.push(entry);
+        saveJson(STORAGE_KEYS.localCalls, state.localCalls);
+        el.addCallForm.reset();
+        el.addModal.close();
+        render();
+      });
+
+      syncControls();
+
+      // Load data.json
+      fetch("data.json", { cache: "no-cache" })
+        .then((res) => {
+          if (!res.ok) throw new Error("HTTP " + res.status);
+          return res.json();
+        })
+        .then((data) => {
+          state.remoteItems = Array.isArray(data.items) ? data.items : [];
+          state.lastUpdated = data.last_updated || null;
+          state.failedSources = Array.isArray(data.failed_sources) ? data.failed_sources : [];
+          updateStatusHeader();
+          render();
+        })
+        .catch(() => {
+          el.lastUpdatedText.textContent = "Offline or data.json unavailable — showing saved phone calls.";
+          render();
+        });
+
+      // Register service worker
+      if ("serviceWorker" in navigator) {
+        window.addEventListener("load", () => {
+          navigator.serviceWorker.register("./sw.js").catch(() => {});
+        });
+      }
+    })();
+  </script>
+</body>
+</html>

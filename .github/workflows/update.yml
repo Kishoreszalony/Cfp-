@@ -1,0 +1,41 @@
+name: Update CFP desk
+
+on:
+  schedule:
+    # 06:00 India Standard Time (UTC+05:30) = 00:30 UTC daily
+    - cron: "30 0 * * *"
+  workflow_dispatch:
+
+permissions:
+  contents: write
+
+concurrency:
+  group: update-cfp-desk
+  cancel-in-progress: false
+
+jobs:
+  update:
+    runs-on: ubuntu-latest
+    steps:
+      - name: Check out repository
+        uses: actions/checkout@v4
+
+      - name: Set up Python
+        uses: actions/setup-python@v5
+        with:
+          python-version: "3.12"
+
+      - name: Fetch CFPs and regenerate data.json and deadlines.ics
+        run: python3 scripts/update.py
+
+      - name: Commit updated files if changed
+        run: |
+          if git diff --quiet docs/data.json docs/deadlines.ics && [ -z "$(git status --porcelain docs/data.json docs/deadlines.ics)" ]; then
+            echo "No changes to commit."
+            exit 0
+          fi
+          git config user.name "github-actions[bot]"
+          git config user.email "41898282+github-actions[bot]@users.noreply.github.com"
+          git add docs/data.json docs/deadlines.ics
+          git commit -m "Update CFP desk data ($(date -u +%Y-%m-%d))"
+          git push

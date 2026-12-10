@@ -1,0 +1,6 @@
+{
+  "name": "CFP desk",
+  "description": "Tracks open calls for papers, conferences, workshops, journal special issues, edited volumes, and prizes in Philosophy and Economics.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}

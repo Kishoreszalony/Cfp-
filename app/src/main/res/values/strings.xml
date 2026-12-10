@@ -1,0 +1,29 @@
+<resources>
+    <string name="app_name">CFP desk</string>
+    <string name="app_subtitle">Philosophy &amp; Economics calls, worldwide</string>
+    <string name="counter_due_7">Due in 7d</string>
+    <string name="counter_due_30">Due in 30d</string>
+    <string name="counter_open">Open calls</string>
+    <string name="counter_starred">Starred</string>
+    <string name="tab_all">All</string>
+    <string name="tab_philosophy">Philosophy</string>
+    <string name="tab_economics">Economics</string>
+    <string name="search_placeholder">Search titles, places, tags, or notes…</string>
+    <string name="focus_topics_title">Focus topics only</string>
+    <string name="focus_topics_subtitle">Caste, Dalit, Ambedkar, justice, gender, race, Asian/Indian/Africana, development, labour, inequality, PPE…</string>
+    <string name="auto_deadline_note">Deadline read automatically; confirm on the call.</string>
+    <string name="deadline_not_listed">Deadline not listed</string>
+    <string name="action_star">Star</string>
+    <string name="action_starred">Starred</string>
+    <string name="action_mark_submitted">Submitted</string>
+    <string name="action_hide">Hide</string>
+    <string name="action_unhide">Unhide</string>
+    <string name="action_open">Open</string>
+    <string name="action_add_call">Add a call</string>
+    <string name="action_refresh">Refresh feeds</string>
+    <string name="action_export_ics">Export .ics</string>
+    <string name="action_inomics">INOMICS CFPs</string>
+    <string name="local_only_notice">Saved on this phone only. To share across devices on GitHub Pages, add calls to data/manual.json.</string>
+    <string name="empty_calls_title">No calls match your filters</string>
+    <string name="empty_calls_body">Try turning off Focus topics, adjusting your view filter, or refreshing feeds.</string>
+</resources>
