@@ -1,6 +1,3820 @@
 {
-  "last_updated": null,
+  "last_updated": "2026-12-11T15:32:32Z",
   "failed_sources": [],
-  "item_count": 0,
-  "items": []
+  "item_count": 191,
+  "items": [
+    {
+      "id": "06d4703e6b315a1d",
+      "title": "2027 Philosophy of Social Science Roundtable",
+      "field": "phil",
+      "type": "Conference",
+      "deadline": "2026-12-11",
+      "deadline_auto": true,
+      "event_dates": "Today",
+      "place": "",
+      "url": "https://philevents.org/event/show/153357",
+      "tags": [
+        "science/logic/mathematics"
+      ],
+      "note": "We welcome extended abstracts (between 600-1200 words) for papers on any topic in the philosophy of the social sciences, especially those that allow interdisciplinary research connections and that are consequential for practicing social…",
+      "source": "philevents",
+      "source_keys": [
+        "philevents:631"
+      ]
+    },
+    {
+      "id": "b4d4726bd85641e9",
+      "title": "Disclosure in Thought and Action Philosophical Perspectives on Political Narration and Democratic Prefiguration",
+      "field": "phil",
+      "type": "Conference",
+      "deadline": "2026-12-13",
+      "deadline_auto": true,
+      "event_dates": "January 21, 2027 - January 22, 2027",
+      "place": "Unknown",
+      "url": "https://philevents.org/event/show/150777",
+      "tags": [
+        "social and political",
+        "gender/race/sexuality"
+      ],
+      "note": "Venue: Unknown Democracy claims to struggle about public affairs through the power of language. Already in Plato’s Republic , political discourse takes two forms: as dialectical discourse, it draws on the power of logos ; as narrative…",
+      "source": "philevents",
+      "source_keys": [
+        "philevents:613",
+        "philevents:640"
+      ]
+    },
+    {
+      "id": "6ff2264457327cdf",
+      "title": "Doing the Sciences of the Democracies: Evidences, Interlocutors, and Standpoints",
+      "field": "phil",
+      "type": "Conference",
+      "deadline": "2026-12-14",
+      "deadline_auto": true,
+      "event_dates": "December 14, 2026",
+      "place": "",
+      "url": "https://philevents.org/event/show/156529",
+      "tags": [
+        "value theory",
+        "social and political"
+      ],
+      "note": "The ECPR research network The Sciences of the Democracies is calling for papers for our workshop, titled “ Doing the Sciences of the Democracies: Evidences, Interlocutors, and Standpoints ” for ECPR Joint Sessions of Workshops at the…",
+      "source": "philevents",
+      "source_keys": [
+        "philevents:601",
+        "philevents:613"
+      ]
+    },
+    {
+      "id": "d5618fbcbb32dbde",
+      "title": "null",
+      "field": "phil",
+      "type": "Conference",
+      "deadline": "2026-12-14",
+      "deadline_auto": true,
+      "event_dates": "December 14, 2026",
+      "place": "",
+      "url": "https://philevents.org/event/show/155021",
+      "tags": [
+        "metaphysics and epistemology"
+      ],
+      "note": "Publication Name: Call for papers: Kinds of Intelligence Online Graduate Conference Call for papers: Kinds of Intelligence Online Graduate Conference (Saturday, February 20, 2027) The Kinds of Intelligence conference invites…",
+      "source": "philevents",
+      "source_keys": [
+        "philevents:573"
+      ]
+    },
+    {
+      "id": "00bc94032fb3a891",
+      "title": "1st Interpersonal Philosophy Network Workshop",
+      "field": "phil",
+      "type": "Workshop",
+      "deadline": "2026-12-15",
+      "deadline_auto": true,
+      "event_dates": "December 15, 2026",
+      "place": "",
+      "url": "https://philevents.org/event/show/154325",
+      "tags": [
+        "metaphysics and epistemology",
+        "value theory"
+      ],
+      "note": "1st Interpersonal Philosophy Network Workshop 2027 University of Lethbridge | 2-3 April 2027 The Interpersonal Philosophy Network (IPN) , in collaboration with the Critical Thinking & Civic Engagement Lab at the University of Lethbridge…",
+      "source": "philevents",
+      "source_keys": [
+        "philevents:573",
+        "philevents:601"
+      ]
+    },
+    {
+      "id": "0f447f1deb4dd398",
+      "title": "7th Annual NYU Philosophical Bioethics Workshop",
+      "field": "phil",
+      "type": "Workshop",
+      "deadline": "2026-12-15",
+      "deadline_auto": true,
+      "event_dates": "December 15, 2026",
+      "place": "",
+      "url": "https://philevents.org/event/show/154989",
+      "tags": [
+        "value theory",
+        "applied ethics"
+      ],
+      "note": "The New York University Center for Bioethics is pleased to invite submissions of abstracts for the 7th Annual Philosophical Bioethics Workshop, to be held in person at NYU on Friday and Saturday, April 23-24, 2027. This year's keynote…",
+      "source": "philevents",
+      "source_keys": [
+        "philevents:601",
+        "philevents:608"
+      ]
+    },
+    {
+      "id": "3eaba5b3cf0b5c2d",
+      "title": "A cross-cultural, qualitative study on HPV vaccination intention",
+      "field": "phil",
+      "type": "Conference",
+      "deadline": "2026-12-15",
+      "deadline_auto": true,
+      "event_dates": "January 13, 2027",
+      "place": "Unknown",
+      "url": "https://philevents.org/event/show/153541",
+      "tags": [
+        "applied ethics"
+      ],
+      "note": "Venue: Unknown Speakers at this event: Konrad Henne Maria Alejandra Petino Zappala (Ruhr-Universität Bochum) Nora Heinzelmann (University of Heidelberg) We are delighted to announce the next series of UK XPHI Online. This is a monthly…",
+      "source": "philevents",
+      "source_keys": [
+        "philevents:608"
+      ]
+    },
+    {
+      "id": "6d1487f27f1fed36",
+      "title": "Future Workshop: Mind You! On Diversity, Inclusion and Justice in Neuroethics",
+      "field": "phil",
+      "type": "Workshop",
+      "deadline": "2026-12-15",
+      "deadline_auto": true,
+      "event_dates": "December 15, 2026",
+      "place": "",
+      "url": "https://philevents.org/event/show/156469",
+      "tags": [
+        "value theory",
+        "applied ethics",
+        "gender/race/sexuality"
+      ],
+      "note": "Neuroethics aspires to address questions of broad human significance. Yet the perspectives informing its concepts, assumptions and ethical judgments do not always reflect the diversity of human experience. What conceptions of normality…",
+      "source": "philevents",
+      "source_keys": [
+        "philevents:601",
+        "philevents:608",
+        "philevents:640"
+      ]
+    },
+    {
+      "id": "188f76eef60c2ea7",
+      "title": "Moral Methodology Workshop",
+      "field": "phil",
+      "type": "Workshop",
+      "deadline": "2026-12-15",
+      "deadline_auto": true,
+      "event_dates": "December 15, 2026",
+      "place": "",
+      "url": "https://philevents.org/event/show/155253",
+      "tags": [
+        "value theory"
+      ],
+      "note": "The Moral Methodology Workshop will bring together philosophers working on questions related to methodology in ethical inquiry. While philosophical methodology has received greater attention in recent years, there remain methodological…",
+      "source": "philevents",
+      "source_keys": [
+        "philevents:601"
+      ]
+    },
+    {
+      "id": "6b617862fe2bf0ca",
+      "title": "Nagoya Forum on the Philosophy of Engineering 2027: Engineering, Science, and the Forms of Knowledge: Historical and Contemporary Perspectives",
+      "field": "phil",
+      "type": "Conference",
+      "deadline": "2026-12-15",
+      "deadline_auto": true,
+      "event_dates": "December 15, 2026",
+      "place": "",
+      "url": "https://philevents.org/event/show/156137",
+      "tags": [
+        "metaphysics and epistemology",
+        "science/logic/mathematics"
+      ],
+      "note": "Call for Abstracts Nagoya Forum on the Philosophy of Engineering 2027 Engineering, Science, and the Forms of Knowledge: Historical and Contemporary Perspectives Theme Engineering is often understood as the application of scientific…",
+      "source": "philevents",
+      "source_keys": [
+        "philevents:573",
+        "philevents:631"
+      ]
+    },
+    {
+      "id": "e360707de9ef4753",
+      "title": "NARRABODY: Narrative and Body in Post-Stroke Selfhood. A Longitudinal Qualitative Study",
+      "field": "phil",
+      "type": "Conference",
+      "deadline": "2026-12-15",
+      "deadline_auto": true,
+      "event_dates": "January 13, 2027",
+      "place": "Unknown",
+      "url": "https://philevents.org/event/show/153537",
+      "tags": [
+        "applied ethics"
+      ],
+      "note": "Venue: Unknown Speakers at this event: Camille Lépingle (Ecole Normale Supérieure de Lyon) We are delighted to announce the next series of UK XPHI Online. This is a monthly online workshop devoted to discussion of work in progress in…",
+      "source": "philevents",
+      "source_keys": [
+        "philevents:608"
+      ]
+    },
+    {
+      "id": "8710bf98d933b4b1",
+      "title": "null",
+      "field": "phil",
+      "type": "Journal issue",
+      "deadline": "2026-12-15",
+      "deadline_auto": true,
+      "event_dates": "December 15, 2026",
+      "place": "",
+      "url": "https://philevents.org/event/show/155793",
+      "tags": [
+        "value theory",
+        "philosophical traditions",
+        "social and political",
+        "continental"
+      ],
+      "note": "Publication Name: Call for Papers (Special Issue) - Play and Phenomenology: World, Symbol, Resistance This special issue of Tijdschrift voor Filosofie: Louvain Journal of Philosophy explores the philosophical significance of play within…",
+      "source": "philevents",
+      "source_keys": [
+        "philevents:601",
+        "philevents:622",
+        "philevents:613",
+        "philevents:590"
+      ]
+    },
+    {
+      "id": "dec7f790c22e4412",
+      "title": "null",
+      "field": "phil",
+      "type": "Journal issue",
+      "deadline": "2026-12-15",
+      "deadline_auto": true,
+      "event_dates": "December 15, 2026",
+      "place": "",
+      "url": "https://philevents.org/event/show/151001",
+      "tags": [
+        "science/logic/mathematics"
+      ],
+      "note": "Publication Name: Synthese Topical Collection: Severity and Learning from Error Synthese Topical Collection: Severity and Learning from Error Call for Papers This Topical Collection examines how inquiry learns from error by focusing on a…",
+      "source": "philevents",
+      "source_keys": [
+        "philevents:631"
+      ]
+    },
+    {
+      "id": "4cf9f5360c5f377c",
+      "title": "null",
+      "field": "phil",
+      "type": "Edited volume",
+      "deadline": "2026-12-15",
+      "deadline_auto": true,
+      "event_dates": "December 15, 2026",
+      "place": "",
+      "url": "https://philevents.org/event/show/154585",
+      "tags": [
+        "history of Western philosophy",
+        "philosophical traditions"
+      ],
+      "note": "Publication Name: Materialisms Call for Chapters: MATERIALISMS An Edited Volume on Philosophical Materialisms Editors: Bora Erdağı and Utku Özmakas Affiliation(s): Kocaeli University and Duzce University Publisher: The volume is currently…",
+      "source": "philevents",
+      "source_keys": [
+        "philevents:626",
+        "philevents:622"
+      ]
+    },
+    {
+      "id": "d2c84937843596fc",
+      "title": "Siracusa Winter Workshop on Plato’s Republic Book 4",
+      "field": "phil",
+      "type": "Workshop",
+      "deadline": "2026-12-15",
+      "deadline_auto": true,
+      "event_dates": "January 3, 2027 - January 8, 2027",
+      "place": "Unknown",
+      "url": "https://philevents.org/event/show/155209",
+      "tags": [
+        "history of Western philosophy"
+      ],
+      "note": "Venue: Unknown We are delighted to announce the details for the fourth Winter Workshop on Plato's Republic , to be held in Siracusa, Sicily from 3rd - 8th January 2027. We have added an extra day to this year's workshop to give…",
+      "source": "philevents",
+      "source_keys": [
+        "philevents:626"
+      ]
+    },
+    {
+      "id": "3fafbbc72de277ac",
+      "title": "TOMATO²",
+      "field": "phil",
+      "type": "Conference",
+      "deadline": "2026-12-15",
+      "deadline_auto": true,
+      "event_dates": "December 15, 2026",
+      "place": "",
+      "url": "https://philevents.org/event/show/127430",
+      "tags": [
+        "value theory"
+      ],
+      "note": "TOMATO²—pronounced “tomāto, tomɑto”—is T alks O n M orality A cross T he O cean, a workshop aimed at promoting professional engagement between ethicists on both sides of the Atlantic. We aim to provide travel and lodging for all speakers…",
+      "source": "philevents",
+      "source_keys": [
+        "philevents:601"
+      ]
+    },
+    {
+      "id": "80127d3645f78cba",
+      "title": "AI/Technology for Democratic Information-Flows Workshop (AI-DIF)",
+      "field": "phil",
+      "type": "Workshop",
+      "deadline": "2026-12-18",
+      "deadline_auto": true,
+      "event_dates": "December 18, 2026",
+      "place": "",
+      "url": "https://philevents.org/event/show/155545",
+      "tags": [
+        "value theory",
+        "science/logic/mathematics",
+        "social and political"
+      ],
+      "note": "Call for Abstracts: AI/Technology for Democratic Information-Flows Workshop (AI-DIF Workshop) We are excited to announce a workshop on using AI/technology to promote democratic information flows, to be held June 18-19, 2027 at the…",
+      "source": "philevents",
+      "source_keys": [
+        "philevents:601",
+        "philevents:631",
+        "philevents:613"
+      ]
+    },
+    {
+      "id": "6ff8d48ac25a01f6",
+      "title": "North American Summer School in Logic, Language, and Information (NASSLLI)",
+      "field": "phil",
+      "type": "Workshop",
+      "deadline": "2026-12-18",
+      "deadline_auto": true,
+      "event_dates": "December 18, 2026",
+      "place": "",
+      "url": "https://philevents.org/event/show/155477",
+      "tags": [
+        "science/logic/mathematics"
+      ],
+      "note": "The philosophy department at Kansas State University is happy to invite course proposals for the 2027 North American Summer School in Logic, Language, and Information (NASSLLI) to be held June 21-25, 2027 at Kansas State University in…",
+      "source": "philevents",
+      "source_keys": [
+        "philevents:631"
+      ]
+    },
+    {
+      "id": "30d116c5191f7ac1",
+      "title": "2027 University of Kentucky Graduate Philosophy Conference: Language and World",
+      "field": "phil",
+      "type": "Conference",
+      "deadline": "2026-12-19",
+      "deadline_auto": true,
+      "event_dates": "December 19, 2026",
+      "place": "",
+      "url": "https://philevents.org/event/show/154081",
+      "tags": [
+        "metaphysics and epistemology"
+      ],
+      "note": "We invite you to submit to this year's installment of our annual graduate conference, held in person at the University of Kentucky in Lexington, KY on Saturday, February 27, 2027. Our conference theme is Language and World. Conference…",
+      "source": "philevents",
+      "source_keys": [
+        "philevents:573"
+      ]
+    },
+    {
+      "id": "bf4bc53dbefff67d",
+      "title": "Boston University 2027 Graduate Conference",
+      "field": "phil",
+      "type": "Conference",
+      "deadline": "2026-12-20",
+      "deadline_auto": true,
+      "event_dates": "December 20, 2026",
+      "place": "",
+      "url": "https://philevents.org/event/show/154277",
+      "tags": [
+        "metaphysics and epistemology",
+        "value theory",
+        "social and political",
+        "gender/race/sexuality"
+      ],
+      "note": "Fragility, vulnerability, fallibility – historically, these concepts have been understood as shortcomings or even faults; but in recent years, philosophers have increasingly suggested that the attempt to theorize our way out of these…",
+      "source": "philevents",
+      "source_keys": [
+        "philevents:573",
+        "philevents:601",
+        "philevents:613",
+        "philevents:640"
+      ]
+    },
+    {
+      "id": "230148b25b1a8b67",
+      "title": "Boston University 2027 Graduate Conference",
+      "field": "phil",
+      "type": "Conference",
+      "deadline": "2026-12-20",
+      "deadline_auto": true,
+      "event_dates": "April 2, 2027 - April 3, 2027",
+      "place": "745 Commonwealth Avenue",
+      "url": "https://philevents.org/event/show/154273",
+      "tags": [
+        "gender/race/sexuality"
+      ],
+      "note": "Venue: 745 Commonwealth Avenue Fragility, vulnerability, fallibility – historically, these concepts have been understood as shortcomings or even faults; but in recent years, philosophers have increasingly suggested that the attempt to…",
+      "source": "philevents",
+      "source_keys": [
+        "philevents:640"
+      ]
+    },
+    {
+      "id": "656736391c7513dc",
+      "title": "Destination Management and Mobility Justice for Sustainable Human and More-than-human Futures: Approaching Florence (and Destinations Beyond) in Motion",
+      "field": "phil",
+      "type": "Conference",
+      "deadline": "2026-12-20",
+      "deadline_auto": true,
+      "event_dates": "December 20, 2026",
+      "place": "",
+      "url": "https://philevents.org/event/show/154965",
+      "tags": [
+        "value theory",
+        "social and political",
+        "applied ethics"
+      ],
+      "note": "Keynote Speaker: Mimi Sheller Worcester Polytechnic Institute, USA In this interdisciplinary conference, we seek to examine critical issues in the field of global Destination Management and Tourism Mobilities in pursuit of means, modes…",
+      "source": "philevents",
+      "source_keys": [
+        "philevents:601",
+        "philevents:613",
+        "philevents:608"
+      ]
+    },
+    {
+      "id": "28d4e7f9bd499f2f",
+      "title": "Knowledge-Making in Chinese Traditions (A History of Philosophy of Science Event)",
+      "field": "phil",
+      "type": "Conference",
+      "deadline": "2026-12-20",
+      "deadline_auto": true,
+      "event_dates": "December 21, 2026",
+      "place": "",
+      "url": "https://philevents.org/event/show/157157",
+      "tags": [
+        "metaphysics and epistemology",
+        "science/logic/mathematics",
+        "philosophical traditions",
+        "Asian philosophy"
+      ],
+      "note": "Hosted by the Center for Comparative Philosophy at Duke University We invite submissions for a workshop that brings together scholars from a range of disciplines to explore how knowledge has been produced, organized, and transmitted in…",
+      "source": "philevents",
+      "source_keys": [
+        "philevents:573",
+        "philevents:631",
+        "philevents:622",
+        "philevents:581"
+      ]
+    },
+    {
+      "id": "4983c12581ce6a33",
+      "title": "Knowledge-Making in Chinese Traditions (A History of Philosophy of Science Event)",
+      "field": "phil",
+      "type": "Conference",
+      "deadline": "2026-12-20",
+      "deadline_auto": true,
+      "event_dates": "February 19, 2027 - February 20, 2027",
+      "place": "Unknown",
+      "url": "https://philevents.org/event/show/157153",
+      "tags": [
+        "Asian philosophy"
+      ],
+      "note": "Venue: Unknown February 19–20, 2027 Durham, North Carolina Hosted by the Center for Comparative Philosophy at Duke University This workshop brings together scholars from a range of disciplines to explore how knowledge has been produced…",
+      "source": "philevents",
+      "source_keys": [
+        "philevents:581"
+      ]
+    },
+    {
+      "id": "12ff704a46c427c8",
+      "title": "null",
+      "field": "phil",
+      "type": "Conference",
+      "deadline": "2026-12-20",
+      "deadline_auto": true,
+      "event_dates": "December 20, 2026",
+      "place": "",
+      "url": "https://philevents.org/event/show/153269",
+      "tags": [
+        "value theory",
+        "science/logic/mathematics",
+        "social and political",
+        "philosophy of law"
+      ],
+      "note": "Publication Name: Journal of Law, Society, and Authority (JLSA) | Volume 16, Issue 1 — March 2027 CALL FOR PAPERS Journal of Law, Society, and Authority (JLSA) Volume 16, Issue 1 — March 2027 Peer-reviewed · Open Access · Biannual The…",
+      "source": "philevents",
+      "source_keys": [
+        "philevents:601",
+        "philevents:631",
+        "philevents:613",
+        "philevents:600"
+      ]
+    },
+    {
+      "id": "e1a1ffb816e3ea65",
+      "title": "null",
+      "field": "phil",
+      "type": "Edited volume",
+      "deadline": "2026-12-25",
+      "deadline_auto": true,
+      "event_dates": "December 25, 2026",
+      "place": "",
+      "url": "https://philevents.org/event/show/156653",
+      "tags": [
+        "metaphysics and epistemology",
+        "science/logic/mathematics"
+      ],
+      "note": "Publication Name: Plausible Deniability. The Philosophy of Strategic Ambiguity Plausible Deniability: The Philosophy of Strategic Ambiguity Edited by Jennifer Saul (Waterloo), Manuel Almagro (Valencia), and Neri Marsili (Turin) We invite…",
+      "source": "philevents",
+      "source_keys": [
+        "philevents:573",
+        "philevents:631"
+      ]
+    },
+    {
+      "id": "1eab9bef76b65632",
+      "title": "6th Workshop on AI & Epistemology",
+      "field": "phil",
+      "type": "Workshop",
+      "deadline": "2026-12-30",
+      "deadline_auto": true,
+      "event_dates": "December 30, 2026",
+      "place": "",
+      "url": "https://philevents.org/event/show/156273",
+      "tags": [
+        "metaphysics and epistemology",
+        "science/logic/mathematics"
+      ],
+      "note": "Description : The general goal of this workshop is to explore philosophical issues lying at the intersection of AI and epistemology. In our experience, such issues typically do not stay within the borders of epistemology, but naturally…",
+      "source": "philevents",
+      "source_keys": [
+        "philevents:573",
+        "philevents:631"
+      ]
+    },
+    {
+      "id": "efa129dacc182d2e",
+      "title": "null",
+      "field": "phil",
+      "type": "Journal issue",
+      "deadline": "2026-12-31",
+      "deadline_auto": true,
+      "event_dates": "December 31, 2026",
+      "place": "",
+      "url": "https://philevents.org/event/show/152397",
+      "tags": [
+        "metaphysics and epistemology"
+      ],
+      "note": "Publication Name: Philosophy of Brazilian Religions/ Open Theology Call for Papers: Philosophy of Brazilian Religions Open Theology invites submissions for the special issue “Philosophy of Brazilian Religions,” edited by José Eduardo…",
+      "source": "philevents",
+      "source_keys": [
+        "philevents:573"
+      ]
+    },
+    {
+      "id": "2a161503f0c6c93d",
+      "title": "null",
+      "field": "phil",
+      "type": "Conference",
+      "deadline": "2026-12-31",
+      "deadline_auto": true,
+      "event_dates": "December 31, 2026",
+      "place": "",
+      "url": "https://philevents.org/event/show/154225",
+      "tags": [
+        "metaphysics and epistemology",
+        "value theory"
+      ],
+      "note": "Publication Name: Wittgenstein on Ethics and Aesthetics: Historical, Systematic, and Contemporary Perspectives_CfP Call for Papers Wittgenstein on Ethics and Aesthetics: Historical, Systematic, and Contemporary Perspectives Few claims in…",
+      "source": "philevents",
+      "source_keys": [
+        "philevents:573",
+        "philevents:601"
+      ]
+    },
+    {
+      "id": "b3d7d8cad45ff4a2",
+      "title": "null",
+      "field": "phil",
+      "type": "Conference",
+      "deadline": "2026-12-31",
+      "deadline_auto": true,
+      "event_dates": "December 31, 2026",
+      "place": "",
+      "url": "https://philevents.org/event/show/156129",
+      "tags": [
+        "metaphysics and epistemology",
+        "value theory",
+        "science/logic/mathematics",
+        "applied ethics"
+      ],
+      "note": "Publication Name: AI & Relationships, Oxford Intersections: AI in Society Oxford Intersections: AI in Society Call for Abstracts, Unit on AI & Relationships (second call) Abstract deadline: 31 December 2026 In 2025 Oxford University Press…",
+      "source": "philevents",
+      "source_keys": [
+        "philevents:573",
+        "philevents:601",
+        "philevents:631",
+        "philevents:608"
+      ]
+    },
+    {
+      "id": "ac943cff3bdaf1c8",
+      "title": "null",
+      "field": "phil",
+      "type": "Conference",
+      "deadline": "2026-12-31",
+      "deadline_auto": true,
+      "event_dates": "December 31, 2026",
+      "place": "",
+      "url": "https://philevents.org/event/show/152537",
+      "tags": [
+        "value theory",
+        "history of Western philosophy"
+      ],
+      "note": "Publication Name: Rilke and Philosophy – Historical and Systematic Analyses Rilke and Philosophy – Historical and Systematic Analyses Edited by Moritz R. Pretzsch and Jan Kerkmann, 2027 Call for Papers “Rilke and philosophy” designates a…",
+      "source": "philevents",
+      "source_keys": [
+        "philevents:601",
+        "philevents:626"
+      ]
+    },
+    {
+      "id": "07e43ef48dc3833c",
+      "title": "null",
+      "field": "phil",
+      "type": "Conference",
+      "deadline": "2026-12-31",
+      "deadline_auto": true,
+      "event_dates": "December 31, 2026",
+      "place": "",
+      "url": "https://philevents.org/event/show/156693",
+      "tags": [
+        "value theory",
+        "social and political"
+      ],
+      "note": "Publication Name: Social Philosophy Today Call for Papers – Social Philosophy Today Social Philosophy Today , a double-blind peer-reviewed journal from the North American Society for Social Philosophy, welcomes article-length submissions…",
+      "source": "philevents",
+      "source_keys": [
+        "philevents:601",
+        "philevents:613"
+      ]
+    },
+    {
+      "id": "7f380ca98f6b31b7",
+      "title": "null",
+      "field": "phil",
+      "type": "Conference",
+      "deadline": "2026-12-31",
+      "deadline_auto": true,
+      "event_dates": "December 31, 2026",
+      "place": "",
+      "url": "https://philevents.org/event/show/145805",
+      "tags": [
+        "history of Western philosophy",
+        "philosophical traditions"
+      ],
+      "note": "Publication Name: Hermeneutical Reviews Call for Papers: Hermeneutical Reviews (2027 Issue) 【Our Mission】 Hermeneutics is not merely a cognitive tool, but a mode of being. Hermeneutical Reviews is an annual academic publication dedicated…",
+      "source": "philevents",
+      "source_keys": [
+        "philevents:626",
+        "philevents:622"
+      ]
+    },
+    {
+      "id": "97c01ad9607bde5e",
+      "title": "Objectivity across the Sciences",
+      "field": "phil",
+      "type": "Conference",
+      "deadline": "2026-12-31",
+      "deadline_auto": true,
+      "event_dates": "December 31, 2026",
+      "place": "",
+      "url": "https://philevents.org/event/show/151885",
+      "tags": [
+        "science/logic/mathematics"
+      ],
+      "note": "Objectivity is an important topic in the philosophy of science with implications for many debates, including scientific confirmation, scientific realism, measurement, values in science, and theory choice. However, defining scientific…",
+      "source": "philevents",
+      "source_keys": [
+        "philevents:631"
+      ]
+    },
+    {
+      "id": "e20bc124fa5587ef",
+      "title": "Social Norms: Ontology, Applications and Critique",
+      "field": "phil",
+      "type": "Conference",
+      "deadline": "2026-12-31",
+      "deadline_auto": true,
+      "event_dates": "December 31, 2026",
+      "place": "",
+      "url": "https://philevents.org/event/show/155445",
+      "tags": [
+        "metaphysics and epistemology"
+      ],
+      "note": "Social Norms: Ontology, Applications and Critique Workshop in social ontology Labont, Center for Ontology, University of Turin Social norms shape the way people act, relate to one another, and understand what is appropriate or required.…",
+      "source": "philevents",
+      "source_keys": [
+        "philevents:573"
+      ]
+    },
+    {
+      "id": "1a211293d0e5f3df",
+      "title": "The Biennial Conference of the Asian Network for the Philosophy of the Social Sciences 2027 (ANPOSS 2027)",
+      "field": "phil",
+      "type": "Conference",
+      "deadline": "2026-12-31",
+      "deadline_auto": true,
+      "event_dates": "December 31, 2026",
+      "place": "",
+      "url": "https://philevents.org/event/show/152193",
+      "tags": [
+        "science/logic/mathematics"
+      ],
+      "note": "The Biennial Conference of the Asian Network for the Philosophy of the Social Sciences 2027 (ANPOSS 2027) Dongguk University, South Korea 8 – 9 July 2027 The Asian Network for the Philosophy of the Social Sciences (ANPOSS) is delighted to…",
+      "source": "philevents",
+      "source_keys": [
+        "philevents:631"
+      ]
+    },
+    {
+      "id": "0b738c308ff002d3",
+      "title": "Time and the History of Philosophy",
+      "field": "phil",
+      "type": "Conference",
+      "deadline": "2026-12-31",
+      "deadline_auto": true,
+      "event_dates": "December 31, 2026",
+      "place": "",
+      "url": "https://philevents.org/event/show/157209",
+      "tags": [
+        "metaphysics and epistemology",
+        "history of Western philosophy"
+      ],
+      "note": "Call for papers Questions to be addressed include: · How have time and the experience of time been represented in the history of philosophy? · How have past thinkers construed the metaphysics of time? How have they construed the and the…",
+      "source": "philevents",
+      "source_keys": [
+        "philevents:573",
+        "philevents:626"
+      ]
+    },
+    {
+      "id": "1a46352b602025f3",
+      "title": "2027 Political Concepts Graduate Conference",
+      "field": "phil",
+      "type": "Conference",
+      "deadline": "2027-01-01",
+      "deadline_auto": true,
+      "event_dates": "January 1, 2027",
+      "place": "",
+      "url": "https://philevents.org/event/show/156329",
+      "tags": [
+        "value theory",
+        "social and political"
+      ],
+      "note": "2027 Political Concepts Graduate Conference: Call for Papers The New School for Social Research March 12-13, 2027 Political Concepts: A Critical Lexicon began as a multidisciplinary, web-based journal in which an assemblage of…",
+      "source": "philevents",
+      "source_keys": [
+        "philevents:601",
+        "philevents:613"
+      ]
+    },
+    {
+      "id": "7a9e4f308ced3ab7",
+      "title": "Existential Freedom: The Quest for Freedom and Its Challenges in Life and Therapy — 7th European Conference for Existential Therapy",
+      "field": "phil",
+      "type": "Conference",
+      "deadline": "2027-01-01",
+      "deadline_auto": true,
+      "event_dates": "May 28, 2027 - May 29, 2027",
+      "place": "Phoenicia Grand Hotel",
+      "url": "https://philevents.org/event/show/154769",
+      "tags": [
+        "continental"
+      ],
+      "note": "Venue: Phoenicia Grand Hotel “Freedom is never abstract. It is lived in bodies, relationships, histories, and situations.” The 7th European Conference for Existential Therapy brings together philosophers, existential therapists…",
+      "source": "philevents",
+      "source_keys": [
+        "philevents:590"
+      ]
+    },
+    {
+      "id": "6c0c611ab86896d9",
+      "title": "null",
+      "field": "phil",
+      "type": "Journal issue",
+      "deadline": "2027-01-01",
+      "deadline_auto": true,
+      "event_dates": "January 1, 2027",
+      "place": "",
+      "url": "https://philevents.org/event/show/151617",
+      "tags": [
+        "metaphysics and epistemology",
+        "value theory",
+        "philosophical traditions"
+      ],
+      "note": "Publication Name: CFP: Fate and Narrative Identity CALL FOR PAPERS Special Issue of The Journal of Ethics : Fate and narrative identity Deadline for submission of full draft: 1 January 2027 Length of paper: 8,000-11,000 words, including…",
+      "source": "philevents",
+      "source_keys": [
+        "philevents:573",
+        "philevents:601",
+        "philevents:622"
+      ]
+    },
+    {
+      "id": "a87ea2e8660112bc",
+      "title": "18th Biennial International Network for Economic Method (INEM) Conference",
+      "field": "phil",
+      "type": "Conference",
+      "deadline": "2027-01-04",
+      "deadline_auto": true,
+      "event_dates": "January 4, 2027",
+      "place": "",
+      "url": "https://philevents.org/event/show/157069",
+      "tags": [
+        "value theory",
+        "science/logic/mathematics",
+        "social and political"
+      ],
+      "note": "INEM2027 Call for papers 18th Biennial International Network for Economic Method (INEM) Conference 26-28 May Helsinki, Finland Call for Submissions We welcome proposals for contributed papers and symposia in all areas of the philosophy…",
+      "source": "philevents",
+      "source_keys": [
+        "philevents:601",
+        "philevents:631",
+        "philevents:613"
+      ]
+    },
+    {
+      "id": "30daccbaa2ac8115",
+      "title": "CREPH Seminar \"Attention and Consciousness: New Directions\"",
+      "field": "phil",
+      "type": "Seminar",
+      "deadline": "2027-01-04",
+      "deadline_auto": true,
+      "event_dates": "January 4, 2027",
+      "place": "",
+      "url": "https://philevents.org/event/show/154309",
+      "tags": [
+        "metaphysics and epistemology",
+        "history of Western philosophy"
+      ],
+      "note": "ATTENTION AND CONSCIOUSNESS: NEW DIRECTIONS CREPH Research Seminar in Phenomenology University of Liège, Belgium 10–14 May 2027 The Centre de Recherches Phénoménologiques (CREPH) at the Department of Philosophy of the University of Liège…",
+      "source": "philevents",
+      "source_keys": [
+        "philevents:573",
+        "philevents:626"
+      ]
+    },
+    {
+      "id": "d42d84eb9a06d245",
+      "title": "null",
+      "field": "phil",
+      "type": "Journal issue",
+      "deadline": "2027-01-04",
+      "deadline_auto": true,
+      "event_dates": "January 4, 2027",
+      "place": "",
+      "url": "https://philevents.org/event/show/149937",
+      "tags": [
+        "value theory",
+        "social and political",
+        "gender/race/sexuality"
+      ],
+      "note": "Publication Name: Feminist Accountability and Transformative Justice - Special Issue of Feminist Philosophy Quarterly We are irrevocably implicated in the systems of oppression we seek to dismantle, and the effects of those systems live…",
+      "source": "philevents",
+      "source_keys": [
+        "philevents:601",
+        "philevents:613",
+        "philevents:640"
+      ]
+    },
+    {
+      "id": "24a33b1c37f8120a",
+      "title": "University of Aberdeen Philosophy Postgraduate Conference 2027: Comparative Approaches to Chinese Philosophy",
+      "field": "phil",
+      "type": "Conference",
+      "deadline": "2027-01-04",
+      "deadline_auto": true,
+      "event_dates": "April 13, 2027",
+      "place": "",
+      "url": "https://philevents.org/event/show/154377",
+      "tags": [
+        "Asian philosophy"
+      ],
+      "note": "Call for Abstracts: University of Aberdeen Philosophy Postgraduate Conference 2027: Comparative Approaches to Chinese Philosophy The University of Aberdeen Philosophy Postgraduate Conference invites submission of abstracts for its second…",
+      "source": "philevents",
+      "source_keys": [
+        "philevents:581"
+      ]
+    },
+    {
+      "id": "654f20ef35ce1ddc",
+      "title": "Activating Antiquities: Receptions of Ancient Philosophy",
+      "field": "phil",
+      "type": "Conference",
+      "deadline": "2027-01-05",
+      "deadline_auto": true,
+      "event_dates": "January 5, 2027",
+      "place": "",
+      "url": "https://philevents.org/event/show/156237",
+      "tags": [
+        "history of Western philosophy",
+        "philosophical traditions"
+      ],
+      "note": "How do we engage with ancient philosophy? What modalities, frameworks, and narratives do we deem most appropriate? Can we think ‘the ancient’ without thinking through those who have handed it down to us? From Plato’s appropriation of…",
+      "source": "philevents",
+      "source_keys": [
+        "philevents:626",
+        "philevents:622"
+      ]
+    },
+    {
+      "id": "437d89e310a40441",
+      "title": "The AI & Society Symposium: Where Technology Meets Human Values",
+      "field": "phil",
+      "type": "Workshop",
+      "deadline": "2027-01-05",
+      "deadline_auto": true,
+      "event_dates": "January 5, 2027",
+      "place": "",
+      "url": "https://philevents.org/event/show/154349",
+      "tags": [
+        "metaphysics and epistemology",
+        "value theory",
+        "science/logic/mathematics"
+      ],
+      "note": "The Boston University Humanities & AI Lab (HAIL) invites undergraduate and graduate students from any institution and any discipline to submit papers for its first symposium. This symposium inquires into the conceptions of the human built…",
+      "source": "philevents",
+      "source_keys": [
+        "philevents:573",
+        "philevents:601",
+        "philevents:631"
+      ]
+    },
+    {
+      "id": "a23f69368c73b65c",
+      "title": "Politics of Commitment. Militant Subjectivity and Democratic Contestation",
+      "field": "phil",
+      "type": "Conference",
+      "deadline": "2027-01-06",
+      "deadline_auto": true,
+      "event_dates": "January 21, 2027 - January 22, 2027",
+      "place": "Unknown",
+      "url": "https://philevents.org/event/show/153713",
+      "tags": [
+        "social and political"
+      ],
+      "note": "Venue: Unknown Call for Papers Politics of Commitment. Militant Subjectivity and Democratic Contestation Workshop: 22 January 2027, University of Vienna, Department of Political Science, Organisation: Denis Vyaznikov and Anna Wieder…",
+      "source": "philevents",
+      "source_keys": [
+        "philevents:613"
+      ]
+    },
+    {
+      "id": "960e5937dc501e7a",
+      "title": "null",
+      "field": "phil",
+      "type": "Conference",
+      "deadline": "2027-01-07",
+      "deadline_auto": true,
+      "event_dates": "January 7, 2027",
+      "place": "",
+      "url": "https://philevents.org/event/show/153509",
+      "tags": [
+        "metaphysics and epistemology"
+      ],
+      "note": "Publication Name: Call for Papers - PAMBA 2027 CALL FOR PAPERS The Philosophy of Animal Minds and Behaviour Association (PAMBA) invites submissions of abstracts for its 2027 biennial meeting, which will be held at the University of…",
+      "source": "philevents",
+      "source_keys": [
+        "philevents:573"
+      ]
+    },
+    {
+      "id": "b20cb67db4abd07b",
+      "title": "null",
+      "field": "phil",
+      "type": "Conference",
+      "deadline": "2027-01-07",
+      "deadline_auto": true,
+      "event_dates": "January 7, 2027",
+      "place": "",
+      "url": "https://philevents.org/event/show/153629",
+      "tags": [
+        "philosophical traditions"
+      ],
+      "note": "Publication Name: Derrick Bell and the History of Africana Philosophy The Journal for the New Narratives in the History of Philosophy (JNNHP) invites submissions for its special on Derrick Bell and the History of Africana Philosophy, to…",
+      "source": "philevents",
+      "source_keys": [
+        "philevents:622"
+      ]
+    },
+    {
+      "id": "57d51752fa815dcc",
+      "title": "26th Annual Pitt-CMU Graduate Student Philosophy Conference",
+      "field": "phil",
+      "type": "Conference",
+      "deadline": "2027-01-08",
+      "deadline_auto": true,
+      "event_dates": "January 8, 2027",
+      "place": "",
+      "url": "https://philevents.org/event/show/156317",
+      "tags": [
+        "metaphysics and epistemology",
+        "science/logic/mathematics"
+      ],
+      "note": "We are pleased to announce the 26th Annual Pitt-CMU Graduate Student Conference, jointly hosted by the philosophy graduate students from Carnegie Mellon University and the University of Pittsburgh. The conference will be held in person at…",
+      "source": "philevents",
+      "source_keys": [
+        "philevents:573",
+        "philevents:631"
+      ]
+    },
+    {
+      "id": "a402e9f27a2da643",
+      "title": "Continuous Assurance for Agentic Digital Twins",
+      "field": "phil",
+      "type": "Conference",
+      "deadline": "2027-01-08",
+      "deadline_auto": true,
+      "event_dates": "March 4, 2027 - March 5, 2027",
+      "place": "Institute for Safe Autonomy, University of York",
+      "url": "https://philevents.org/event/show/156601",
+      "tags": [
+        "applied ethics"
+      ],
+      "note": "Venue: Institute for Safe Autonomy, University of York Digital twins are increasingly used to support decisions in safety-critical settings, such as air traffic control, and some now include AI agents that recommend or take actions within…",
+      "source": "philevents",
+      "source_keys": [
+        "philevents:608"
+      ]
+    },
+    {
+      "id": "6169642a02c91fbc",
+      "title": "Imagining Feminist Alternatives",
+      "field": "phil",
+      "type": "Conference",
+      "deadline": "2027-01-08",
+      "deadline_auto": true,
+      "event_dates": "January 8, 2027",
+      "place": "Michigan State University, East Lansing, Michigan",
+      "url": "https://philevents.org/event/show/155173",
+      "tags": [
+        "metaphysics and epistemology",
+        "social and political",
+        "gender/race/sexuality"
+      ],
+      "note": "“Imagining Feminist Alternatives” MSU Graduate Philosophy Conference Conference Dates: March 26th and 27th, 2027 Location: Michigan State University, East Lansing, Michigan Submissions: Papers of between 3,000 and 4,000 words may be…",
+      "source": "philevents",
+      "source_keys": [
+        "philevents:573",
+        "philevents:613",
+        "philevents:640"
+      ]
+    },
+    {
+      "id": "bd5dcba1c2324092",
+      "title": "Imagining Feminist Alternatives",
+      "field": "phil",
+      "type": "Conference",
+      "deadline": "2027-01-08",
+      "deadline_auto": true,
+      "event_dates": "March 26, 2027 - March 27, 2027",
+      "place": "651 N Shaw Lane",
+      "url": "https://philevents.org/event/show/155161",
+      "tags": [
+        "gender/race/sexuality"
+      ],
+      "note": "Venue: 651 N Shaw Lane “Imagining Feminist Alternatives” MSU Graduate Philosophy Conference Conference Dates: March 26th and 27th, 2027 Location: Michigan State University, East Lansing, Michigan Submissions: Papers of between 3,000 and…",
+      "source": "philevents",
+      "source_keys": [
+        "philevents:640"
+      ]
+    },
+    {
+      "id": "7300874d3c36ec99",
+      "title": "Legal Philosophy Workshop 2027",
+      "field": "phil",
+      "type": "Workshop",
+      "deadline": "2027-01-08",
+      "deadline_auto": true,
+      "event_dates": "January 8, 2027",
+      "place": "",
+      "url": "https://philevents.org/event/show/152997",
+      "tags": [
+        "philosophy of law"
+      ],
+      "note": "LPW is an annual pre-read workshop designed to foster reflection on the nature of law and the philosophical issues underlying its different areas. Our aim is to promote work that connects legal philosophy with other branches of philosophy…",
+      "source": "philevents",
+      "source_keys": [
+        "philevents:600"
+      ]
+    },
+    {
+      "id": "2c311f4ec50c41b0",
+      "title": "2027 UAPA Graduate Philosophy Conference: Human Nature",
+      "field": "phil",
+      "type": "Conference",
+      "deadline": "2027-01-10",
+      "deadline_auto": true,
+      "event_dates": "January 10, 2027",
+      "place": "",
+      "url": "https://philevents.org/event/show/155781",
+      "tags": [
+        "metaphysics and epistemology",
+        "history of Western philosophy"
+      ],
+      "note": "Questions about human nature have persisted throughout the history of philosophy and continue to arise across many areas of contemporary philosophical inquiry. What is human nature? Is there a common or universal human nature? Which…",
+      "source": "philevents",
+      "source_keys": [
+        "philevents:573",
+        "philevents:626"
+      ]
+    },
+    {
+      "id": "72589c0b5b5dc340",
+      "title": "Feeling insecure: Queer and trans life against ‘anti-gender’ politics",
+      "field": "phil",
+      "type": "Conference",
+      "deadline": "2027-01-10",
+      "deadline_auto": true,
+      "event_dates": "January 10, 2027",
+      "place": "",
+      "url": "https://philevents.org/event/show/156733",
+      "tags": [
+        "philosophical traditions",
+        "social and political",
+        "gender/race/sexuality",
+        "continental"
+      ],
+      "note": "Today, as so-called 'gender ideology' has become the focal point of resurgent far-right and fascist political projects around the world, queer and trans people have found themselves as one of the main embodied vehicles through which…",
+      "source": "philevents",
+      "source_keys": [
+        "philevents:622",
+        "philevents:613",
+        "philevents:640",
+        "philevents:590"
+      ]
+    },
+    {
+      "id": "e2de6096d31abb72",
+      "title": "National Doctoral Colloquium, 2nd edition: Vivere: On the Living and the Meanings of Life",
+      "field": "phil",
+      "type": "Workshop",
+      "deadline": "2027-01-10",
+      "deadline_auto": true,
+      "event_dates": "January 10, 2027",
+      "place": "",
+      "url": "https://philevents.org/event/show/156617",
+      "tags": [
+        "metaphysics and epistemology",
+        "science/logic/mathematics",
+        "history of Western philosophy"
+      ],
+      "note": "National Doctoral Colloquium “ Vivere : On the Living and the Meanings of Life” Organized by the Doctoral School of Philosophy, University of Bucharest March 12–13, 2027 – Faculty of Philosophy, University of Bucharest The Doctoral School…",
+      "source": "philevents",
+      "source_keys": [
+        "philevents:573",
+        "philevents:631",
+        "philevents:626"
+      ]
+    },
+    {
+      "id": "769d68c227dd76ac",
+      "title": "null",
+      "field": "phil",
+      "type": "Journal issue",
+      "deadline": "2027-01-10",
+      "deadline_auto": true,
+      "event_dates": "January 10, 2027",
+      "place": "",
+      "url": "https://philevents.org/event/show/152569",
+      "tags": [
+        "metaphysics and epistemology",
+        "science/logic/mathematics",
+        "history of Western philosophy"
+      ],
+      "note": "Publication Name: Topical Collection: Waiting for Robot: Toward a Philosophy of Technological Failure Artificial Life (MIT Press) Topical Collection : Waiting for Robot: Toward a Philosophy of Technological Failure, Artificial Life (MIT…",
+      "source": "philevents",
+      "source_keys": [
+        "philevents:573",
+        "philevents:631",
+        "philevents:626"
+      ]
+    },
+    {
+      "id": "4ec63beb166b34e8",
+      "title": "Value and Responsibility in AI Technologies",
+      "field": "phil",
+      "type": "Conference",
+      "deadline": "2027-01-10",
+      "deadline_auto": true,
+      "event_dates": "January 10, 2027",
+      "place": "",
+      "url": "https://philevents.org/event/show/156293",
+      "tags": [
+        "applied ethics"
+      ],
+      "note": "The Department of Philosophy and the Institute for Informatics and Applied Technology at Gonzaga University are running the third Value and Responsibility in AI Technologies conference, 18-20 April 2027. Our 2027 theme is Principles to…",
+      "source": "philevents",
+      "source_keys": [
+        "philevents:608"
+      ]
+    },
+    {
+      "id": "35bc281de097fb63",
+      "title": "2027 EPTC (Society for Existential and Phenomenological Theory and Culture) Annual Conference",
+      "field": "phil",
+      "type": "Conference",
+      "deadline": "2027-01-11",
+      "deadline_auto": true,
+      "event_dates": "January 11, 2027",
+      "place": "",
+      "url": "https://philevents.org/event/show/156221",
+      "tags": [
+        "history of Western philosophy",
+        "philosophical traditions",
+        "continental"
+      ],
+      "note": "Call for Papers 2027 The annual meeting of the EPTC will be held June 10-13, 2027 at Brock University in St. Catherines, Ontario. Founded in 2003, the Society for Existential and Phenomenological Theory and Culture (EPTC) is a…",
+      "source": "philevents",
+      "source_keys": [
+        "philevents:626",
+        "philevents:622",
+        "philevents:590"
+      ]
+    },
+    {
+      "id": "b439483ac186b9de",
+      "title": "2027 EPTC (Society for Existential and Phenomenological Theory and Culture) Annual Conference",
+      "field": "phil",
+      "type": "Conference",
+      "deadline": "2027-01-11",
+      "deadline_auto": true,
+      "event_dates": "June 10, 2027 - June 13, 2027",
+      "place": "Unknown",
+      "url": "https://philevents.org/event/show/156217",
+      "tags": [
+        "continental"
+      ],
+      "note": "Venue: Unknown Annual Meeting 2027 The next annual meeting of the EPTC will be held June 10-13, 2027 at Brock University in St. Catherines, Ontario. Calls for Papers If you are interested in submitting a paper, please see…",
+      "source": "philevents",
+      "source_keys": [
+        "philevents:590"
+      ]
+    },
+    {
+      "id": "4795cd69f254b828",
+      "title": "Dimensions of Radical Embodiment IV",
+      "field": "phil",
+      "type": "Conference",
+      "deadline": "2027-01-11",
+      "deadline_auto": true,
+      "event_dates": "January 11, 2027",
+      "place": "",
+      "url": "https://philevents.org/event/show/153901",
+      "tags": [
+        "metaphysics and epistemology",
+        "science/logic/mathematics"
+      ],
+      "note": "The 4th instalment of the Dimensions of Radical Embodiment Conference series will take place at the University of Bristol on 26-27th July 2027. The conference focuses on Radical Embodied Cognition, Ecological Psychology, and Enactivist…",
+      "source": "philevents",
+      "source_keys": [
+        "philevents:573",
+        "philevents:631"
+      ]
+    },
+    {
+      "id": "8dd0b07534f19f4e",
+      "title": "Long-Term Developments in the History of Modern Science, Philosophy, and Culture",
+      "field": "phil",
+      "type": "Conference",
+      "deadline": "2027-01-11",
+      "deadline_auto": true,
+      "event_dates": "January 11, 2027",
+      "place": "KU Leuven",
+      "url": "https://philevents.org/event/show/154117",
+      "tags": [
+        "history of Western philosophy",
+        "philosophical traditions",
+        "continental"
+      ],
+      "note": "How to Make Sense of Long-Term Developments in the History of Modern Science, Philosophy, and Culture? A Cross-Disciplinary Conference May 25–26, 2027, KU Leuven / Université libre de Bruxelles Recent decades have seen a remarkable…",
+      "source": "philevents",
+      "source_keys": [
+        "philevents:626",
+        "philevents:622",
+        "philevents:590"
+      ]
+    },
+    {
+      "id": "20e7d6e2aa5eebca",
+      "title": "AI and Philosophy 2027: Philosophers Reflecting on AI",
+      "field": "phil",
+      "type": "Conference",
+      "deadline": "2027-01-12",
+      "deadline_auto": true,
+      "event_dates": "January 12, 2027",
+      "place": "",
+      "url": "https://philevents.org/event/show/157173",
+      "tags": [
+        "science/logic/mathematics",
+        "applied ethics"
+      ],
+      "note": "Call for Papers AI and Philosophy Philosophers Reflecting on AI LSU New Orleans April 8–9, 2027 The Department of History and Philosophy at LSU New Orleans invites submissions for its upcoming conference, AI and Philosophy. This is a…",
+      "source": "philevents",
+      "source_keys": [
+        "philevents:631",
+        "philevents:608"
+      ]
+    },
+    {
+      "id": "033971742595a57d",
+      "title": "3rd Dortmund Disputes on Economic Justice",
+      "field": "phil",
+      "type": "Conference",
+      "deadline": "2027-01-15",
+      "deadline_auto": true,
+      "event_dates": "January 15, 2027",
+      "place": "Dortmund, Germany",
+      "url": "https://philevents.org/event/show/153829",
+      "tags": [
+        "social and political"
+      ],
+      "note": "3rd Dortmund Disputes on Economic Justice Date: June 3 and 4, 2027. Location: Dortmund, Germany Keynotes: Christopher Freiman (West Virginia University), Ingrid Robeyns (Utrecht University) The annual ‘Dortmund Disputes on Economic…",
+      "source": "philevents",
+      "source_keys": [
+        "philevents:613"
+      ]
+    },
+    {
+      "id": "0beae7dd721e767c",
+      "title": "Civil Discourse in a Polarized World",
+      "field": "phil",
+      "type": "Conference",
+      "deadline": "2027-01-15",
+      "deadline_auto": true,
+      "event_dates": "January 15, 2027",
+      "place": "Georgia State University; Atlanta, Georgia",
+      "url": "https://philevents.org/event/show/154981",
+      "tags": [
+        "social and political",
+        "applied ethics",
+        "philosophy of law"
+      ],
+      "note": "Call for Papers Civil Discourse in a Polarized World Hosted by the Jean Beer Blumenfeld Center for Ethics; The Philosophy, Politics, and Economics Program; The Department of Philosophy; and the Center for Ethics Student Forum; all at…",
+      "source": "philevents",
+      "source_keys": [
+        "philevents:613",
+        "philevents:608",
+        "philevents:600"
+      ]
+    },
+    {
+      "id": "e55efbdcf4b17d29",
+      "title": "Computing and Philosophy Conference (IACAP27)",
+      "field": "phil",
+      "type": "Conference",
+      "deadline": "2027-01-15",
+      "deadline_auto": true,
+      "event_dates": "January 15, 2027",
+      "place": "",
+      "url": "https://philevents.org/event/show/154925",
+      "tags": [
+        "science/logic/mathematics"
+      ],
+      "note": "The International Association for Computing and Philosophy (IACAP, https://www.iacap.org ) is pleased to put out this call for abstracts for its next conference in 2027. Conference dates: July 14-16, 2027. Conference location: University…",
+      "source": "philevents",
+      "source_keys": [
+        "philevents:631"
+      ]
+    },
+    {
+      "id": "43ebf1b7b12998df",
+      "title": "Heidegger Circle 2027",
+      "field": "phil",
+      "type": "Conference",
+      "deadline": "2027-01-15",
+      "deadline_auto": true,
+      "event_dates": "January 15, 2027",
+      "place": "",
+      "url": "https://philevents.org/event/show/153009",
+      "tags": [
+        "history of Western philosophy",
+        "philosophical traditions",
+        "continental"
+      ],
+      "note": "Call for Submissions Heidegger Circle https://heidegger-circle.org Cincinnati, Ohio, May 14-16, 2027 Deadline: January 15, 2027 The 61st meeting of the Heidegger Circle will be hosted by Xavier University at the 21c Museum Hotel in…",
+      "source": "philevents",
+      "source_keys": [
+        "philevents:626",
+        "philevents:622",
+        "philevents:590"
+      ]
+    },
+    {
+      "id": "af0a6a1ac3b060e1",
+      "title": "Heidegger Circle 2027",
+      "field": "phil",
+      "type": "Conference",
+      "deadline": "2027-01-15",
+      "deadline_auto": true,
+      "event_dates": "May 14, 2027 - May 16, 2027",
+      "place": "609 Walnut Street",
+      "url": "https://philevents.org/event/show/153005",
+      "tags": [
+        "continental"
+      ],
+      "note": "Venue: 609 Walnut Street Call for Submissions Heidegger Circle https://heidegger-circle.org Cincinnati, Ohio, May 14-16, 2027 Deadline: January 15, 2027 The 61st meeting of the Heidegger Circle will be hosted by Xavier University at the…",
+      "source": "philevents",
+      "source_keys": [
+        "philevents:590"
+      ]
+    },
+    {
+      "id": "98a099335d1df77c",
+      "title": "Loving Barthes: Celebrating the Fiftieth Anniversary of the Publication of A Lover’s Discourse: Fragments",
+      "field": "phil",
+      "type": "Conference",
+      "deadline": "2027-01-15",
+      "deadline_auto": true,
+      "event_dates": "January 15, 2027",
+      "place": "",
+      "url": "https://philevents.org/event/show/156253",
+      "tags": [
+        "history of Western philosophy"
+      ],
+      "note": "Call for Papers: “Loving Roland Barthes” University of South Alabama (Mobile, AL) October 14-16, 2027 Loving [Barthes], doing so in a certain fashion against the age [. . .], can only be a responsible way of living: it inevitably leads…",
+      "source": "philevents",
+      "source_keys": [
+        "philevents:626"
+      ]
+    },
+    {
+      "id": "287e6572f0574331",
+      "title": "Natural Neuroscience: Brain, Body, and Environment",
+      "field": "phil",
+      "type": "Conference",
+      "deadline": "2027-01-15",
+      "deadline_auto": true,
+      "event_dates": "January 15, 2027",
+      "place": "Universidad de Murcia",
+      "url": "https://philevents.org/event/show/156341",
+      "tags": [
+        "science/logic/mathematics"
+      ],
+      "note": "Natural Neuroscience: Brain, Body, and Environment Universidad de Murcia (Spain) | May 12-14, 2027 Call for Papers Cognitive neuroscience is undergoing a significant transformation. Increasingly, researchers are questioning brain-centered…",
+      "source": "philevents",
+      "source_keys": [
+        "philevents:631"
+      ]
+    },
+    {
+      "id": "f6c2a5575e79e8d1",
+      "title": "null",
+      "field": "phil",
+      "type": "Journal issue",
+      "deadline": "2027-01-15",
+      "deadline_auto": true,
+      "event_dates": "January 15, 2027",
+      "place": "",
+      "url": "https://philevents.org/event/show/149717",
+      "tags": [
+        "science/logic/mathematics"
+      ],
+      "note": "Publication Name: Synthese Topical Collection: Against the Grain: Developing the Prospects of Non-Naturalistic Metaphysics of Science Call for Papers Synthese Topical Collection: Against the Grain: Developing the Prospects of…",
+      "source": "philevents",
+      "source_keys": [
+        "philevents:631"
+      ]
+    },
+    {
+      "id": "a4406d3d659a073c",
+      "title": "null",
+      "field": "phil",
+      "type": "Conference",
+      "deadline": "2027-01-15",
+      "deadline_auto": true,
+      "event_dates": "January 15, 2027",
+      "place": "",
+      "url": "https://philevents.org/event/show/156897",
+      "tags": [
+        "philosophical traditions",
+        "Asian philosophy"
+      ],
+      "note": "Publication Name: The Buddhist Mind and Modern Challenges: Reflections on Concepts, Crises and Concerns Edited by Krishna Pathak (Delhi) & Rolf Scheuermann (Heidelberrg) Call for Papers/Chapters for the Book: The Buddhist Mind and Modern…",
+      "source": "philevents",
+      "source_keys": [
+        "philevents:622",
+        "philevents:581"
+      ]
+    },
+    {
+      "id": "af338f470b800fcb",
+      "title": "SPT 2027 (Society for Philosophy and Technology)",
+      "field": "phil",
+      "type": "Conference",
+      "deadline": "2027-01-15",
+      "deadline_auto": true,
+      "event_dates": "January 15, 2027",
+      "place": "",
+      "url": "https://philevents.org/event/show/155949",
+      "tags": [
+        "science/logic/mathematics"
+      ],
+      "note": "SPT 2027 focuses on the philosophical issues of artificial intelligence and welcomes paper submissions from all areas of the philosophy of technology. All submissions are welcome that engage in philosophical reflections on relevant…",
+      "source": "philevents",
+      "source_keys": [
+        "philevents:631"
+      ]
+    },
+    {
+      "id": "741bf7b9d90c2a2f",
+      "title": "Technology and citizenship - V IF Conference · First International Conference",
+      "field": "phil",
+      "type": "Conference",
+      "deadline": "2027-01-15",
+      "deadline_auto": true,
+      "event_dates": "January 15, 2027",
+      "place": "",
+      "url": "https://philevents.org/event/show/156257",
+      "tags": [
+        "science/logic/mathematics",
+        "social and political"
+      ],
+      "note": "Call for Participation Hello! We are the IF (Engineering and Philosophy) group, a working group at the University of Oviedo’s MediaLab that approaches its work through a fusion of the two fields of knowledge that give us our name. We have…",
+      "source": "philevents",
+      "source_keys": [
+        "philevents:631",
+        "philevents:613"
+      ]
+    },
+    {
+      "id": "5cb95392a903e192",
+      "title": "What Does Science Do? Knowledge, Values, Power and Responsibility in Science and Technology",
+      "field": "phil",
+      "type": "Conference",
+      "deadline": "2027-01-15",
+      "deadline_auto": true,
+      "event_dates": "January 15, 2027",
+      "place": "",
+      "url": "https://philevents.org/event/show/157185",
+      "tags": [
+        "science/logic/mathematics",
+        "social and political",
+        "applied ethics"
+      ],
+      "note": "We invite submissions for the 3rd Philosophical Colloquium , organised by the Centre for Ethics, Politics and Society (CEPS), University of Minho, which will take place in Braga on 1–2 April 2027 . What Does Science Do? Knowledge, Values…",
+      "source": "philevents",
+      "source_keys": [
+        "philevents:631",
+        "philevents:613",
+        "philevents:608"
+      ]
+    },
+    {
+      "id": "a007291e2df79dca",
+      "title": "York University Seminar in Early Modern Philosophy",
+      "field": "phil",
+      "type": "Seminar",
+      "deadline": "2027-01-15",
+      "deadline_auto": true,
+      "event_dates": "January 15, 2027",
+      "place": "",
+      "url": "https://philevents.org/event/show/155345",
+      "tags": [
+        "history of Western philosophy"
+      ],
+      "note": "Keynote: Hasana Sharp (McGill University) The fourth annual meeting of the York University Seminar in Early Modern Philosophy (YUSEMP) will take place at York University in Toronto, Canada on June 11–12, 2027. The seminar aims to be a…",
+      "source": "philevents",
+      "source_keys": [
+        "philevents:626"
+      ]
+    },
+    {
+      "id": "5cd7c9036a662752",
+      "title": "2027 Oxford Graduate Conference in Political Theory",
+      "field": "phil",
+      "type": "Conference",
+      "deadline": "2027-01-17",
+      "deadline_auto": true,
+      "event_dates": "January 17, 2027",
+      "place": "",
+      "url": "https://philevents.org/event/show/156777",
+      "tags": [
+        "social and political"
+      ],
+      "note": "We are excited to announce the call for papers for the 2027 Oxford Graduate Conference in Political Theory. We welcome submissions from students pursuing graduate degrees in any department and working in any area of political theory –…",
+      "source": "philevents",
+      "source_keys": [
+        "philevents:613"
+      ]
+    },
+    {
+      "id": "927327e956f683e3",
+      "title": "27th Gatherings in Biosemiotics",
+      "field": "phil",
+      "type": "Conference",
+      "deadline": "2027-01-17",
+      "deadline_auto": true,
+      "event_dates": "January 17, 2027",
+      "place": "",
+      "url": "https://philevents.org/event/show/156741",
+      "tags": [
+        "science/logic/mathematics"
+      ],
+      "note": "Abstract submission deadline: January 17, 2027. The official call specifies the date only; it does not state a cutoff time. The 27th Gatherings in Biosemiotics will take place at the Okinawa Institute of Science and Technology (OIST)…",
+      "source": "philevents",
+      "source_keys": [
+        "philevents:631"
+      ]
+    },
+    {
+      "id": "df32108a3d1498a4",
+      "title": "56th Annual North Texas Philosophical Association",
+      "field": "phil",
+      "type": "Conference",
+      "deadline": "2027-01-17",
+      "deadline_auto": true,
+      "event_dates": "January 17, 2027",
+      "place": "",
+      "url": "https://philevents.org/event/show/156541",
+      "tags": [
+        "history of Western philosophy",
+        "philosophical traditions",
+        "continental"
+      ],
+      "note": "The North Texas Philosophical Association is pleased to announce the call for papers for its 56th annual meeting. This year’s NTPA will take place March 26th-27th, 2027 at the University of Texas at Dallas in Richardson, Texas. Our…",
+      "source": "philevents",
+      "source_keys": [
+        "philevents:626",
+        "philevents:622",
+        "philevents:590"
+      ]
+    },
+    {
+      "id": "33dcbad1800eea7e",
+      "title": "56th Annual North Texas Philosophical Association",
+      "field": "phil",
+      "type": "Conference",
+      "deadline": "2027-01-17",
+      "deadline_auto": true,
+      "event_dates": "March 26, 2027 - March 27, 2027",
+      "place": "800 W Campbell Rd.",
+      "url": "https://philevents.org/event/show/156537",
+      "tags": [
+        "continental"
+      ],
+      "note": "Venue: 800 W Campbell Rd. The North Texas Philosophical Association is pleased to announce the call for papers for its 56th annual meeting. This year’s NTPA will take place March 26th-27th, 2027 at the University of Texas at Dallas in…",
+      "source": "philevents",
+      "source_keys": [
+        "philevents:590"
+      ]
+    },
+    {
+      "id": "c8829351db962c2c",
+      "title": "Which Future, if any, for the Continental/Analytical Divide? Graduate & Early Career Workshop",
+      "field": "phil",
+      "type": "Workshop",
+      "deadline": "2027-01-17",
+      "deadline_auto": true,
+      "event_dates": "January 17, 2027",
+      "place": "",
+      "url": "https://philevents.org/event/show/156909",
+      "tags": [
+        "history of Western philosophy",
+        "philosophical traditions",
+        "continental"
+      ],
+      "note": "The Analytic/Continental Divide (ACD) is more often than not taken as a datum, and has rarely been the object of systematic engagement. However, this assumption starts to lose strength. The ACD can be described in terms of different…",
+      "source": "philevents",
+      "source_keys": [
+        "philevents:626",
+        "philevents:622",
+        "philevents:590"
+      ]
+    },
+    {
+      "id": "f7d97a3a7587fc13",
+      "title": "Byung-Chul Han and Contemporary Culture",
+      "field": "phil",
+      "type": "Conference",
+      "deadline": "2027-01-18",
+      "deadline_auto": true,
+      "event_dates": "March 19, 2027",
+      "place": "Unknown",
+      "url": "https://philevents.org/event/show/155233",
+      "tags": [
+        "Asian philosophy"
+      ],
+      "note": "Venue: Unknown # Call for Papers: Byung-Chul Han and Contemporary Culture **Online symposium, Friday 19 March 2027** Hosted by European University Cyprus **Deadline for abstracts: Monday 18 January 2027** Website: Byung-Chul Han’s slim…",
+      "source": "philevents",
+      "source_keys": [
+        "philevents:581"
+      ]
+    },
+    {
+      "id": "dffc5f55fc6dcbe7",
+      "title": "IFS 2027 Bi-Annual Meeting",
+      "field": "phil",
+      "type": "Conference",
+      "deadline": "2027-01-18",
+      "deadline_auto": true,
+      "event_dates": "January 18, 2027",
+      "place": "University of Vienna, Department of Philosophy",
+      "url": "https://philevents.org/event/show/156625",
+      "tags": [
+        "science/logic/mathematics"
+      ],
+      "note": "Call for Abstracts - 2027 Bi-Annual Meeting of the International Frege Society Dates: July 14-16, 2027 Location: University of Vienna, Department of Philosophy Submission deadline: January 18, 2027 The International Frege Society (IFS) is…",
+      "source": "philevents",
+      "source_keys": [
+        "philevents:631"
+      ]
+    },
+    {
+      "id": "31e3ecef7370af5b",
+      "title": "Digital Humanities and History of Philosophy Workshop",
+      "field": "phil",
+      "type": "Workshop",
+      "deadline": "2027-01-20",
+      "deadline_auto": true,
+      "event_dates": "January 20, 2027",
+      "place": "",
+      "url": "https://philevents.org/event/show/157113",
+      "tags": [
+        "history of Western philosophy",
+        "philosophical traditions"
+      ],
+      "note": "Keynote Speakers Ruth Ahnert (University of Cambridge) Mikko Tolonen (University of Helsinki) This workshop aims to bring together scholars working in digital humanities, intellectual history, and the history of philosophy. We are…",
+      "source": "philevents",
+      "source_keys": [
+        "philevents:626",
+        "philevents:622"
+      ]
+    },
+    {
+      "id": "5a5e9357855c5ed2",
+      "title": "22nd Annual Bentley Business Ethics Teaching Workshop",
+      "field": "phil",
+      "type": "Workshop",
+      "deadline": "2027-01-22",
+      "deadline_auto": true,
+      "event_dates": "January 22, 2027",
+      "place": "",
+      "url": "https://philevents.org/event/show/157241",
+      "tags": [
+        "applied ethics"
+      ],
+      "note": "The Hoffman Center for Business Ethics will host its 22nd Annual Global Business Ethics Teaching Workshop from June 6 - June 8, 2027. Applications are due January 22, 2027. This two-day Workshop is designed to provide instructors of…",
+      "source": "philevents",
+      "source_keys": [
+        "philevents:608"
+      ]
+    },
+    {
+      "id": "c8def56f4493afc8",
+      "title": "null",
+      "field": "phil",
+      "type": "Conference",
+      "deadline": "2027-01-24",
+      "deadline_auto": true,
+      "event_dates": "January 24, 2027",
+      "place": "",
+      "url": "https://philevents.org/event/show/155813",
+      "tags": [
+        "history of Western philosophy",
+        "philosophical traditions"
+      ],
+      "note": "Publication Name: Mudd Undergraduate Journal of Ethics (MUJE) The Roger Mudd Center for Ethics at Washington and Lee University is pleased to invite undergraduate submissions to the yearly Mudd Undergraduate Journal of Ethics (MUJE), one…",
+      "source": "philevents",
+      "source_keys": [
+        "philevents:626",
+        "philevents:622"
+      ]
+    },
+    {
+      "id": "0ea09947ae45550b",
+      "title": "Graduate Student Workshop in Feminist Philosophy at Georgia State University",
+      "field": "phil",
+      "type": "Workshop",
+      "deadline": "2027-01-29",
+      "deadline_auto": true,
+      "event_dates": "January 29, 2027",
+      "place": "Unknown",
+      "url": "https://philevents.org/event/show/152177",
+      "tags": [
+        "gender/race/sexuality"
+      ],
+      "note": "Venue: Unknown Georgia State University’s Jean Beer Blumenfeld Center for Ethics, Center for Ethics Student Forum, and Minorities and Philosophy Chapter are pleased to host a Graduate Student Workshop in Feminist Philosophy. This workshop…",
+      "source": "philevents",
+      "source_keys": [
+        "philevents:640"
+      ]
+    },
+    {
+      "id": "41c0959ec99b6d95",
+      "title": "Words That Move Us: The Normative Reach of Speech",
+      "field": "phil",
+      "type": "Conference",
+      "deadline": "2027-01-29",
+      "deadline_auto": true,
+      "event_dates": "January 29, 2027",
+      "place": "",
+      "url": "https://philevents.org/event/show/156761",
+      "tags": [
+        "social and political",
+        "gender/race/sexuality"
+      ],
+      "note": "Words That Move Us: The Normative Reach of Speech 24–25 May 2027 School of Philosophy, University College Dublin, Ireland Keynote speaker · Teresa Marques (University of Barcelona, LOGOS) Invited speakers · Leda Berio (University College…",
+      "source": "philevents",
+      "source_keys": [
+        "philevents:613",
+        "philevents:640"
+      ]
+    },
+    {
+      "id": "82ec8ea95fe163f3",
+      "title": "Words That Move Us: The Normative Reach of Speech",
+      "field": "phil",
+      "type": "Conference",
+      "deadline": "2027-01-29",
+      "deadline_auto": true,
+      "event_dates": "May 24, 2027 - May 25, 2027",
+      "place": "Unknown",
+      "url": "https://philevents.org/event/show/156757",
+      "tags": [
+        "gender/race/sexuality"
+      ],
+      "note": "Venue: Unknown Words That Move Us: The Normative Reach of Speech 24–25 May 2027 School of Philosophy, University College Dublin, Ireland Keynote speaker · Teresa Marques (University of Barcelona, LOGOS) Invited speakers · Leda Berio…",
+      "source": "philevents",
+      "source_keys": [
+        "philevents:640"
+      ]
+    },
+    {
+      "id": "11b6c366589ec979",
+      "title": "null",
+      "field": "phil",
+      "type": "Journal issue",
+      "deadline": "2027-01-31",
+      "deadline_auto": true,
+      "event_dates": "January 31, 2027",
+      "place": "",
+      "url": "https://philevents.org/event/show/149889",
+      "tags": [
+        "history of Western philosophy",
+        "philosophical traditions",
+        "social and political",
+        "continental"
+      ],
+      "note": "Publication Name: Special Issue Puncta “Phenomarxism: Ideology and Materialism in Critical and Political Phenomenology” Puncta is pleased to announce a call for papers for our upcoming 2027 special issue, \"Phenomarxism: Ideology and…",
+      "source": "philevents",
+      "source_keys": [
+        "philevents:626",
+        "philevents:622",
+        "philevents:613",
+        "philevents:590"
+      ]
+    },
+    {
+      "id": "983ce515800aed6a",
+      "title": "null",
+      "field": "phil",
+      "type": "Journal issue",
+      "deadline": "2027-01-31",
+      "deadline_auto": true,
+      "event_dates": "January 31, 2027",
+      "place": "",
+      "url": "https://philevents.org/event/show/156209",
+      "tags": [
+        "history of Western philosophy",
+        "philosophical traditions",
+        "continental"
+      ],
+      "note": "Publication Name: A Techno-Aesthetics for Contemporary Philosophy – Special Issue of Technophany A Techno-Aesthetics for Contemporary Philosophy is a forthcoming special issue of Technophany. A Journal for Philosophy and Technology…",
+      "source": "philevents",
+      "source_keys": [
+        "philevents:626",
+        "philevents:622",
+        "philevents:590"
+      ]
+    },
+    {
+      "id": "8ed8638a6950b5c7",
+      "title": "null",
+      "field": "phil",
+      "type": "Journal issue",
+      "deadline": "2027-01-31",
+      "deadline_auto": true,
+      "event_dates": "January 31, 2027",
+      "place": "",
+      "url": "https://philevents.org/event/show/138714",
+      "tags": [
+        "philosophical traditions"
+      ],
+      "note": "Publication Name: The Aesthetics of Contamination We kindly invite Authors to submit proposals to a special issue of The Polish Journal of Aesthetics - \"The Aesthetics of Contamination\" Vol. 79 (2/2027), edited by Mădălina Diaconu…",
+      "source": "philevents",
+      "source_keys": [
+        "philevents:622"
+      ]
+    },
+    {
+      "id": "dc371af5f1c95041",
+      "title": "Philosophising with the Greats",
+      "field": "phil",
+      "type": "Conference",
+      "deadline": "2027-01-31",
+      "deadline_auto": true,
+      "event_dates": "January 31, 2027",
+      "place": "",
+      "url": "https://philevents.org/event/show/154685",
+      "tags": [
+        "history of Western philosophy"
+      ],
+      "note": "PhD students and early-career philosophers are invited to submit an abstract of up to 1,000 words on a presentation topic that accords with the theme of the conference by 31 January 2027. Abstracts will be blind reviewed by an assessment…",
+      "source": "philevents",
+      "source_keys": [
+        "philevents:626"
+      ]
+    },
+    {
+      "id": "ac892ba6cffee6c3",
+      "title": "RCELL International Conference 2027: Literature in the Age of AI: Posthumanism, Digital Humanities, and Ecological Futures",
+      "field": "phil",
+      "type": "Conference",
+      "deadline": "2027-01-31",
+      "deadline_auto": true,
+      "event_dates": "January 31, 2027",
+      "place": "",
+      "url": "https://philevents.org/event/show/155361",
+      "tags": [
+        "applied ethics"
+      ],
+      "note": "The Research Centre for English Language and Literature (RCELL), India, invites abstracts for the RCELL International Conference 2027, \"Literature in the Age of AI: Posthumanism, Digital Humanities, and Ecological Futures\", held online on…",
+      "source": "philevents",
+      "source_keys": [
+        "philevents:608"
+      ]
+    },
+    {
+      "id": "f258ca4838607c85",
+      "title": "RCELL International Conference 2027: Literature in the Age of AI: Posthumanism, Digital Humanities, and Ecological Futures",
+      "field": "phil",
+      "type": "Conference",
+      "deadline": "2027-01-31",
+      "deadline_auto": true,
+      "event_dates": "February 13, 2027 - February 14, 2027",
+      "place": "Unknown",
+      "url": "https://philevents.org/event/show/155357",
+      "tags": [
+        "applied ethics"
+      ],
+      "note": "Venue: Unknown The Research Centre for English Language and Literature (RCELL), India, invites abstracts for the RCELL International Conference 2027, \"Literature in the Age of AI: Posthumanism, Digital Humanities, and Ecological Futures\"…",
+      "source": "philevents",
+      "source_keys": [
+        "philevents:608"
+      ]
+    },
+    {
+      "id": "d3bae380168c23be",
+      "title": "The Social Metaphysics Workshop 2027",
+      "field": "phil",
+      "type": "Workshop",
+      "deadline": "2027-01-31",
+      "deadline_auto": true,
+      "event_dates": "January 31, 2027",
+      "place": "",
+      "url": "https://philevents.org/event/show/155753",
+      "tags": [
+        "social and political"
+      ],
+      "note": "The 2027 Social Metaphysics Workshop will be held from August 18-20 2027 at Johns Hopkins University, Baltimore MD. The topic of the workshop is social metaphysics, broadly conceived, and the keynote speakers are Ásta (Duke University)…",
+      "source": "philevents",
+      "source_keys": [
+        "philevents:613"
+      ]
+    },
+    {
+      "id": "ad5405d6ceee1148",
+      "title": "null",
+      "field": "phil",
+      "type": "Conference",
+      "deadline": "2027-02-01",
+      "deadline_auto": true,
+      "event_dates": "February 1, 2027",
+      "place": "",
+      "url": "https://philevents.org/event/show/152749",
+      "tags": [
+        "history of Western philosophy",
+        "philosophical traditions"
+      ],
+      "note": "Publication Name: Brill’s Companion to Simone Weil’s Reception of Classical Antiquity Project Overview Despite the recent resurgence of interest in the philosophy of Simone Weil, there has been no determined effort to examine the full…",
+      "source": "philevents",
+      "source_keys": [
+        "philevents:626",
+        "philevents:622"
+      ]
+    },
+    {
+      "id": "958719c879672934",
+      "title": "null",
+      "field": "phil",
+      "type": "Conference",
+      "deadline": "2027-02-01",
+      "deadline_auto": true,
+      "event_dates": "February 1, 2027",
+      "place": "",
+      "url": "https://philevents.org/event/show/151765",
+      "tags": [
+        "history of Western philosophy",
+        "philosophical traditions"
+      ],
+      "note": "Publication Name: Ideas of Anger – Indignation, righteous anger, and resentment from the Renaissance to the Enlightenment Edited by Simone Guidi, Alice Orrù, Francesco Toto In the framework of the history of Western passions, indignation…",
+      "source": "philevents",
+      "source_keys": [
+        "philevents:626",
+        "philevents:622"
+      ]
+    },
+    {
+      "id": "461201727d63ce0b",
+      "title": "The Digital Worlds Workshop",
+      "field": "phil",
+      "type": "Workshop",
+      "deadline": "2027-02-01",
+      "deadline_auto": true,
+      "event_dates": "February 1, 2027",
+      "place": "",
+      "url": "https://philevents.org/event/show/154317",
+      "tags": [
+        "philosophical traditions",
+        "applied ethics",
+        "continental"
+      ],
+      "note": "The philosophy departments at The University of Texas Rio Grande Valley and The University of North Dakota invite submissions for a virtual workshop to be conducted remotely from April 30 - May 2, 2027. We seek papers that interrogate the…",
+      "source": "philevents",
+      "source_keys": [
+        "philevents:622",
+        "philevents:608",
+        "philevents:590"
+      ]
+    },
+    {
+      "id": "264d62e143329064",
+      "title": "The Digital Worlds Workshop",
+      "field": "phil",
+      "type": "Workshop",
+      "deadline": "2027-02-01",
+      "deadline_auto": true,
+      "event_dates": "April 30, 2027 - May 2, 2027",
+      "place": "Unknown",
+      "url": "https://philevents.org/event/show/154313",
+      "tags": [
+        "continental"
+      ],
+      "note": "Venue: Unknown The philosophy departments at The University of Texas Rio Grande Valley and The University of North Dakota invite submissions for a virtual workshop to be conducted remotely from April 30 - May 2, 2027. We seek papers that…",
+      "source": "philevents",
+      "source_keys": [
+        "philevents:590"
+      ]
+    },
+    {
+      "id": "0b45a356c5dd62d8",
+      "title": "The Race, Politics, and Ethics Workshop",
+      "field": "phil",
+      "type": "Workshop",
+      "deadline": "2027-02-01",
+      "deadline_auto": true,
+      "event_dates": "February 1, 2027",
+      "place": "",
+      "url": "https://philevents.org/event/show/156929",
+      "tags": [
+        "social and political",
+        "gender/race/sexuality",
+        "philosophy of law"
+      ],
+      "note": "We are delighted to announce a call for papers at the third meeting of The Race, Politics, and Ethics (RPE) Workshop sponsored by the University of Michigan Law School. The meeting will take place in Ann Arbor on June 3-6, 2027. The RPE…",
+      "source": "philevents",
+      "source_keys": [
+        "philevents:613",
+        "philevents:640",
+        "philevents:600"
+      ]
+    },
+    {
+      "id": "2a90c28fe8fbdd10",
+      "title": "The Traveling Early Modern Philosophy Organization (TEMPO): 11th Annual Conference",
+      "field": "phil",
+      "type": "Conference",
+      "deadline": "2027-02-01",
+      "deadline_auto": true,
+      "event_dates": "February 1, 2027",
+      "place": "",
+      "url": "https://philevents.org/event/show/156169",
+      "tags": [
+        "history of Western philosophy"
+      ],
+      "note": "The Traveling Early Modern Philosophy Organization (TEMPO) is now accepting abstracts for our 11th annual conference, hosted by TEMPO at Rutgers University, New Brunswick. We will be meeting on Friday, April 30th and Saturday, May 1st…",
+      "source": "philevents",
+      "source_keys": [
+        "philevents:626"
+      ]
+    },
+    {
+      "id": "5e72d040c0142505",
+      "title": "Workshop: Governing the Planetary Commons",
+      "field": "phil",
+      "type": "Workshop",
+      "deadline": "2027-02-01",
+      "deadline_auto": true,
+      "event_dates": "March 11, 2027 - March 12, 2027",
+      "place": "1 Arts Road",
+      "url": "https://philevents.org/event/show/157409",
+      "tags": [
+        "applied ethics"
+      ],
+      "note": "Venue: 1 Arts Road Workshop: Governing the Planetary Commons A political and environmental philosophy workshop on territory, nature, and justice, with keynote talks from Adrian Walsh, Jeremy Moss, and visiting speaker Alejandra Mancilla…",
+      "source": "philevents",
+      "source_keys": [
+        "philevents:608"
+      ]
+    },
+    {
+      "id": "9eb2483e0c731309",
+      "title": "Artificial Companionship as Communication Infrastructure",
+      "field": "phil",
+      "type": "Conference",
+      "deadline": "2027-02-19",
+      "deadline_auto": true,
+      "event_dates": "February 17, 2027 - February 19, 2027",
+      "place": "Doktor-Ignaz-Seipel-Platz 2",
+      "url": "https://philevents.org/event/show/153157",
+      "tags": [
+        "applied ethics"
+      ],
+      "note": "Venue: Doktor-Ignaz-Seipel-Platz 2 Call for Papers: Artificial Companionship as Communication Infrastructure Vienna, 17–19 February 2027 Conference language: German Submission deadline: 15 September 2026 Generative AI systems are…",
+      "source": "philevents",
+      "source_keys": [
+        "philevents:608"
+      ]
+    },
+    {
+      "id": "a5897dc9b0bed05d",
+      "title": "Distributive Justice and Animals",
+      "field": "phil",
+      "type": "Conference",
+      "deadline": "2027-02-25",
+      "deadline_auto": true,
+      "event_dates": "February 25, 2027",
+      "place": "",
+      "url": "https://philevents.org/event/show/156725",
+      "tags": [
+        "applied ethics"
+      ],
+      "note": "1st London Interspecies Workshop Topic: Distributive Justice and Animals Small, pre-read, fully in-person 1.5-day workshop Confirmed speakers so far Clare Palmer (Texas A&M) Alasdair Cochrane (Sheffield) Carl Knight (Glasgow) Paula Casal…",
+      "source": "philevents",
+      "source_keys": [
+        "philevents:608"
+      ]
+    },
+    {
+      "id": "889c2905e6e41bad",
+      "title": "International Society for Military Ethics",
+      "field": "phil",
+      "type": "Conference",
+      "deadline": "2027-02-28",
+      "deadline_auto": true,
+      "event_dates": "March 1, 2027",
+      "place": "University of Colorado, Boulder, USA",
+      "url": "https://philevents.org/event/show/154005",
+      "tags": [
+        "applied ethics"
+      ],
+      "note": "Conference theme: Military Ethics in a Season of Geopolitical and Technological Disruption Conference dates: Thurs-Fri, 24-25 June 2027 , with optional evening social on 23 June 2027 Location: University of Colorado, Boulder, USA This…",
+      "source": "philevents",
+      "source_keys": [
+        "philevents:608"
+      ]
+    },
+    {
+      "id": "3dcb4e614f80d6e6",
+      "title": "null",
+      "field": "phil",
+      "type": "Journal issue",
+      "deadline": "2027-02-28",
+      "deadline_auto": true,
+      "event_dates": "February 28, 2027",
+      "place": "",
+      "url": "https://philevents.org/event/show/154157",
+      "tags": [
+        "applied ethics"
+      ],
+      "note": "Publication Name: Truth, Democracy, and Misinformation Call for Papers: ‘Truth, Democracy, and Misinformation’ Special Issue of Research in Ethical Issues in Organizations (Emerald) This special issue of Research in Ethical Issues in…",
+      "source": "philevents",
+      "source_keys": [
+        "philevents:608"
+      ]
+    },
+    {
+      "id": "cc5626739bd72a57",
+      "title": "Beyond Human Worlds: From the Anthropocene to the Symbiocene",
+      "field": "phil",
+      "type": "Conference",
+      "deadline": "2027-03-01",
+      "deadline_auto": true,
+      "event_dates": "March 1, 2027",
+      "place": "",
+      "url": "https://philevents.org/event/show/156589",
+      "tags": [
+        "applied ethics"
+      ],
+      "note": "“Beyond Human Worlds: From the Anthropocene to the Symbiocene” Hosted by the University of Alberta’s Philosophy Graduate Student Group (PGSG) in collaboration with the UofA’s Minorities and Philosophy (MAP) chapter. The 2027 University of…",
+      "source": "philevents",
+      "source_keys": [
+        "philevents:608"
+      ]
+    },
+    {
+      "id": "eb9694ccae7d0570",
+      "title": "null",
+      "field": "phil",
+      "type": "Journal issue",
+      "deadline": "2027-03-01",
+      "deadline_auto": true,
+      "event_dates": "March 1, 2027",
+      "place": "",
+      "url": "https://philevents.org/event/show/156449",
+      "tags": [
+        "applied ethics",
+        "gender/race/sexuality"
+      ],
+      "note": "Publication Name: Time in Health and Bioethics Call for Papers Time in Health and Bioethics Special Issue Online & Print Publication 2027 Guest Editors: Patricia Kingori, Professor of Global Health Ethics, University of Oxford; Federica…",
+      "source": "philevents",
+      "source_keys": [
+        "philevents:608",
+        "philevents:640"
+      ]
+    },
+    {
+      "id": "3b8590df9cc899f3",
+      "title": "null",
+      "field": "phil",
+      "type": "Edited volume",
+      "deadline": "2027-03-01",
+      "deadline_auto": true,
+      "event_dates": "March 1, 2027",
+      "place": "",
+      "url": "https://philevents.org/event/show/156497",
+      "tags": [
+        "applied ethics"
+      ],
+      "note": "Publication Name: Call for submissions for an edited volume on “War and the Environment” Call for Papers “ War and the Environment” Philosophy of Peace (Special Book Series published by Brill) The Concerned Philosophers for Peace welcome…",
+      "source": "philevents",
+      "source_keys": [
+        "philevents:608"
+      ]
+    },
+    {
+      "id": "60f1388f4d4ecd67",
+      "title": "18th International Conference on Deontic Logic and Normative Systems",
+      "field": "phil",
+      "type": "Conference",
+      "deadline": "2027-03-05",
+      "deadline_auto": true,
+      "event_dates": "June 29, 2027 - July 1, 2027",
+      "place": "Unknown",
+      "url": "https://philevents.org/event/show/152757",
+      "tags": [
+        "philosophy of law"
+      ],
+      "note": "Venue: Unknown Dear colleagues, We are pleased to announce that DEON 2027, the 18th International Conference on Deontic Logic and Normative Systems, will be held at Zhejiang University in Hangzhou, China, from 29 June to 1 July 2027 — the…",
+      "source": "philevents",
+      "source_keys": [
+        "philevents:600"
+      ]
+    },
+    {
+      "id": "0958e3321a75cb2c",
+      "title": "WoW 2027 – Seventh International Workshop on Welfare and Ethics",
+      "field": "phil",
+      "type": "Workshop",
+      "deadline": "2027-03-15",
+      "deadline_auto": true,
+      "event_dates": "March 15, 2027",
+      "place": "",
+      "url": "https://philevents.org/event/show/156561",
+      "tags": [
+        "applied ethics"
+      ],
+      "note": "WoW 2027 – Seventh International Workshop on Welfare and Ethics 2–3 June 2027 – Saarland University, Germany Information on the workshop Considerations about the nature of welfare, the value of welfare, its distribution, or welfare-based…",
+      "source": "philevents",
+      "source_keys": [
+        "philevents:608"
+      ]
+    },
+    {
+      "id": "b3e9ad88adb83cf1",
+      "title": "The Ethics of Empty Beliefs: Conversations with Buddhist Philosophy",
+      "field": "phil",
+      "type": "Conference",
+      "deadline": "2027-04-01",
+      "deadline_auto": true,
+      "event_dates": "June 28, 2027 - June 30, 2027",
+      "place": "Dominikanerbastei 16",
+      "url": "https://philevents.org/event/show/150093",
+      "tags": [
+        "Asian philosophy"
+      ],
+      "note": "Venue: Dominikanerbastei 16 As part of a Starting Grant funded by the European Research Council, I am pleased to invite proposals for participation in a conference on ‘The Ethics of Empty Beliefs: Conversations with Buddhist Philosophy’…",
+      "source": "philevents",
+      "source_keys": [
+        "philevents:581"
+      ]
+    },
+    {
+      "id": "f731f3acadff95ed",
+      "title": "‘The Ethics of Empty Beliefs: Conversations with Buddhist Philosophy’",
+      "field": "phil",
+      "type": "Conference",
+      "deadline": "2027-04-01",
+      "deadline_auto": true,
+      "event_dates": "June 28, 2027 - June 30, 2027",
+      "place": "Dominikanerbastei 16",
+      "url": "https://philevents.org/event/show/147681",
+      "tags": [
+        "Asian philosophy"
+      ],
+      "note": "Venue: Dominikanerbastei 16 As part of a Starting Grant funded by the European Research Council, I am pleased to invite proposals for participation in a conference on ‘The Ethics of Empty Beliefs: Conversations with Buddhist Philosophy’…",
+      "source": "philevents",
+      "source_keys": [
+        "philevents:581"
+      ]
+    },
+    {
+      "id": "62ba3b20c9a787a2",
+      "title": "null",
+      "field": "phil",
+      "type": "Journal issue",
+      "deadline": "2027-04-09",
+      "deadline_auto": true,
+      "event_dates": "April 9, 2027",
+      "place": "",
+      "url": "https://philevents.org/event/show/148085",
+      "tags": [
+        "gender/race/sexuality"
+      ],
+      "note": "Publication Name: Call for Papers: Hypatia Special Issue ‘Gender and Nation’ 'Gender and Nation' Special Issue of Hypatia (43.3), Summer 2028 Across the globe, nationalist projects are being renewed and intensified, mobilizing “gender” as…",
+      "source": "philevents",
+      "source_keys": [
+        "philevents:640"
+      ]
+    },
+    {
+      "id": "d4a93025993bdca0",
+      "title": "Phenomenology in Times of Crises",
+      "field": "phil",
+      "type": "Conference",
+      "deadline": "2027-04-18",
+      "deadline_auto": true,
+      "event_dates": "August 25, 2027 - August 27, 2027",
+      "place": "Universiteto g. 9",
+      "url": "https://philevents.org/event/show/155521",
+      "tags": [
+        "continental"
+      ],
+      "note": "Venue: Universiteto g. 9 Venue : Vilnius University, Faculty of Philosophy, Vilnius, Lithuania Date : 25-27 August 2027 Organized by : Vilnius University, The Faculty of Philosophy, Lithuanian Society for Phenomenology & Central and East…",
+      "source": "philevents",
+      "source_keys": [
+        "philevents:590"
+      ]
+    },
+    {
+      "id": "1db30b8c7ed5623c",
+      "title": "null",
+      "field": "phil",
+      "type": "Journal issue",
+      "deadline": "2027-06-15",
+      "deadline_auto": true,
+      "event_dates": "December 21, 2026",
+      "place": "",
+      "url": "https://philevents.org/event/show/156825",
+      "tags": [
+        "value theory",
+        "philosophical traditions",
+        "social and political",
+        "continental"
+      ],
+      "note": "Publication Name: The International Impact of Sartre Today -- Sartre Studies International Special Issue of Sartre Studies International Sartre’s work has been a reference point in different ways around the world, from throughout the…",
+      "source": "philevents",
+      "source_keys": [
+        "philevents:601",
+        "philevents:622",
+        "philevents:613",
+        "philevents:590"
+      ]
+    },
+    {
+      "id": "51827aa1ab7cea1b",
+      "title": "null",
+      "field": "phil",
+      "type": "Conference",
+      "deadline": "2027-06-30",
+      "deadline_auto": true,
+      "event_dates": "June 30, 2027",
+      "place": "",
+      "url": "https://philevents.org/event/show/156689",
+      "tags": [
+        "continental"
+      ],
+      "note": "Publication Name: Beyond the Golden Age: Primitivism, Technocriticism, and the Futures of Technology Beyond the Golden Age: Primitivism, Technocriticism, and the Futures of Technology Editors: Andrea Osti (University of Turin, Italy)…",
+      "source": "philevents",
+      "source_keys": [
+        "philevents:590"
+      ]
+    },
+    {
+      "id": "ee85181c7aa7fb9f",
+      "title": "\"Ricœur, Dead or Alive?\" Fonds Ricœur Monthly Seminar (ENS, Paris)",
+      "field": "phil",
+      "type": "Seminar",
+      "deadline": "",
+      "deadline_auto": false,
+      "event_dates": "October 27, 2026 - April 27, 2027",
+      "place": "École Normale Supérieure, 45 rue d'Ulm",
+      "url": "https://philevents.org/event/show/151981",
+      "tags": [
+        "value theory",
+        "philosophical traditions",
+        "social and political",
+        "continental"
+      ],
+      "note": "Venue: École Normale Supérieure, 45 rue d'Ulm Presentation of the Seminar The seminar \"Actualités de Ricœur\" (\"Ricœur Studies Today\") aims to offer a space for discussion and development for early-career research on Ricœur. Hosted at the…",
+      "source": "philevents",
+      "source_keys": [
+        "philevents:601",
+        "philevents:622",
+        "philevents:613",
+        "philevents:590"
+      ]
+    },
+    {
+      "id": "46ae26df60aab3a2",
+      "title": "102nd Annual Conference 2027 - Western Economic Association International",
+      "field": "econ",
+      "type": "Conference",
+      "deadline": "",
+      "deadline_auto": false,
+      "event_dates": "2027-06-27 - 2027-07-01",
+      "place": "Hilton Hawaiian Village, 2005, Kalia Road, Waikīkī, East Honolulu, Honolulu, Honolulu County, Hawaii, 96815, United States - Hilton Hawaiian Village, Hawaii, United States",
+      "url": "https://www.weai.org/events/102nd-annual-conference",
+      "tags": [],
+      "note": "Organised by Western Economic Association International WEAI. Deadline not listed",
+      "source": "econbiz",
+      "source_keys": [
+        "econbiz:2027"
+      ]
+    },
+    {
+      "id": "64ba1914f59f9118",
+      "title": "18th interdisciplinary PhD-Workshop – Perspectives On (Un-)Employment",
+      "field": "econ",
+      "type": "Workshop",
+      "deadline": "",
+      "deadline_auto": false,
+      "event_dates": "2027-01-21 - 2027-01-22",
+      "place": "Bundesagentur für Arbeit, 104, Regensburger Straße, Ludwigsfeld, Weiterer Innenstadtgürtel Süd, Nuremberg, Bavaria, 90478, Germany - Institute for Employment Research (IAB), Nuremberg, Germany",
+      "url": "https://iab.de/en/iab-veranstaltungen/18th-interdisciplinary-phd-workshop-perspectives-on-un-employment/",
+      "tags": [],
+      "note": "Organised by Institute for Employment Research - IAB; Friedrich-Alexander-Universität Erlangen-Nürnberg - FAU. Deadline not listed",
+      "source": "econbiz",
+      "source_keys": [
+        "econbiz:2027"
+      ]
+    },
+    {
+      "id": "4e28a555c4540b2e",
+      "title": "2026 Delhi Winter School",
+      "field": "econ",
+      "type": "Workshop",
+      "deadline": "",
+      "deadline_auto": false,
+      "event_dates": "2026-12-11 - 2026-12-13",
+      "place": "Sudhir Bose Marg, India - Department of Economics Delhi School of Economics University of Delhi Delhi 110007, India",
+      "url": "https://www.econometricsociety.org/regional-activities/schedule/2026/12/11/2026-Delhi-Winter-School",
+      "tags": [
+        "econometrics"
+      ],
+      "note": "Organised by Centre for Development Economics; Delhi School of Economics. Deadline not listed",
+      "source": "econbiz",
+      "source_keys": [
+        "econbiz:2026"
+      ]
+    },
+    {
+      "id": "6aa507430438efc4",
+      "title": "2026 ESA Southeast Asia Meeting",
+      "field": "econ",
+      "type": "Conference",
+      "deadline": "",
+      "deadline_auto": false,
+      "event_dates": "2026-12-17 - 2026-12-19",
+      "place": "Chulalongkorn University, 254, Phaya Thai Road, Chula, Wang Mai Subdistrict, Pathum Wan District, Bangkok, 10330, Thailand - Faculty of Economics, Chulalongkorn University; Bangkok ; Thailand",
+      "url": "https://www.econ.chula.ac.th/esa2026/",
+      "tags": [],
+      "note": "Organised by Economic Science Association ESA; Chulalongkorn University. Deadline not listed",
+      "source": "econbiz",
+      "source_keys": [
+        "econbiz:2026"
+      ]
+    },
+    {
+      "id": "1ca199c1f6401199",
+      "title": "2027 AAEA Annual Meeting",
+      "field": "econ",
+      "type": "Conference",
+      "deadline": "",
+      "deadline_auto": false,
+      "event_dates": "2027-07-25 - 2027-07-27",
+      "place": "Philadelphia Marriott Downtown, 1201, Market Street, Gayborhood, Center City, Philadelphia, Philadelphia County, Pennsylvania, 19107, United States - Philadelphia ; United States",
+      "url": "https://www.aaea.org/meetings/2027-aaea-annual-meeting",
+      "tags": [
+        "agricultural economics",
+        "applied economics"
+      ],
+      "note": "Organised by Agricultural and Applied Economics Association. Deadline not listed",
+      "source": "econbiz",
+      "source_keys": [
+        "econbiz:2027"
+      ]
+    },
+    {
+      "id": "22a5f5ed640149df",
+      "title": "2027 Africa Summer School of the Econometric Society",
+      "field": "econ",
+      "type": "Workshop",
+      "deadline": "",
+      "deadline_auto": false,
+      "event_dates": "2027-05-30 - 2027-06-01",
+      "place": "Makerere University, Mutebi Road, Katanga, Mulago, Kawempe, Kampala, Central Region, Uganda - Kampala ; Uganda",
+      "url": "https://www.econometricsociety.org/regional-activities/schedule/2027/05/30/2027-Africa-Summer-School",
+      "tags": [],
+      "note": "Organised by The Econometric Society; Makerere University School of Economics. Deadline not listed",
+      "source": "econbiz",
+      "source_keys": [
+        "econbiz:2027"
+      ]
+    },
+    {
+      "id": "7edce1f0ea7515a7",
+      "title": "2027 BHC Meeting - Business History Conference",
+      "field": "econ",
+      "type": "Conference",
+      "deadline": "",
+      "deadline_auto": false,
+      "event_dates": "2027-03-18 - 2027-03-20",
+      "place": "Sheraton María Isabel, 325, Avenida Paseo de la Reforma, Cuauhtémoc, Condesa, Mexico City, Cuauhtémoc, Mexico City, 06500, Mexico - Mexico City ; Mexico",
+      "url": "https://thebhc.org/2027-bhc-meeting",
+      "tags": [],
+      "note": "Organised by Business History Conference. Deadline not listed",
+      "source": "econbiz",
+      "source_keys": [
+        "econbiz:2027"
+      ]
+    },
+    {
+      "id": "5557e098372dde8e",
+      "title": "2027 CSW Asia Meeting",
+      "field": "econ",
+      "type": "Conference",
+      "deadline": "",
+      "deadline_auto": false,
+      "event_dates": "2027-01-14 - 2027-01-17",
+      "place": "Lahore University of Management Sciences, Sector V & U Outer Road Phase 2, Urban Lahore, Rehman Villas, Chung Khurad, Lahore Cantonment Tehsil, Lahore District, Lahore Division, Punjab, 54792, Pakistan - Lahore, Pakistan",
+      "url": "https://www.econometricsociety.org/regional-activities/schedule/2027/01/14/2027-CSW-Asia-Meeting-Lahore-Pakistan",
+      "tags": [
+        "econometrics"
+      ],
+      "note": "Organised by Lahore University of Management Sciences - LUMS; CERP. Deadline not listed",
+      "source": "econbiz",
+      "source_keys": [
+        "econbiz:2027"
+      ]
+    },
+    {
+      "id": "0749a39d58b6d765",
+      "title": "2027 GSCOPE (Graduate Student Conference on Philosophy and Education)",
+      "field": "phil",
+      "type": "Conference",
+      "deadline": "",
+      "deadline_auto": false,
+      "event_dates": "February 5, 2027",
+      "place": "525 W 120th St",
+      "url": "https://philevents.org/event/show/154589",
+      "tags": [
+        "social and political",
+        "applied ethics"
+      ],
+      "note": "Venue: 525 W 120th St Contact: gscope.committee@gmail.com The intention of this conference is to offer a space to think critically about pressing questions to do with the interrelated concepts of interdisciplinarity and education. These…",
+      "source": "philevents",
+      "source_keys": [
+        "philevents:613",
+        "philevents:608"
+      ]
+    },
+    {
+      "id": "7f6e36b2bf09a9b1",
+      "title": "2027 North American Winter Meeting of the Econometric Society",
+      "field": "econ",
+      "type": "Conference",
+      "deadline": "",
+      "deadline_auto": false,
+      "event_dates": "2027-01-03 - 2027-01-05",
+      "place": "Washington, United States - Washington, United States",
+      "url": "https://www.econometricsociety.org/regional-activities/schedule/2027/01/03/2027-North-American-Winter-Meeting-Washington-DC#home",
+      "tags": [
+        "econometrics"
+      ],
+      "note": "Organised by Econometric Society; ASSA Allied Social Sciences Association. Deadline not listed",
+      "source": "econbiz",
+      "source_keys": [
+        "econbiz:2027"
+      ]
+    },
+    {
+      "id": "f591d4c3fc315312",
+      "title": "20th RGS Doctoral Conference 2027",
+      "field": "econ",
+      "type": "Conference",
+      "deadline": "",
+      "deadline_auto": false,
+      "event_dates": "2027-03-08 - 2027-03-09",
+      "place": "University of Duisburg-Essen, B Area, Bismarckstraße, Wabenquartier, Neudorf-Nord, Duisburg-Mitte, Duisburg, North Rhine-Westphalia, 47057, Germany",
+      "url": "https://conference.rgs-econ.org/",
+      "tags": [],
+      "note": "Organised by RGS Econ. Deadline not listed",
+      "source": "econbiz",
+      "source_keys": [
+        "econbiz:2027"
+      ]
+    },
+    {
+      "id": "097955c69e5de9b6",
+      "title": "27th CEPR - JIE Conference on Applied Industrial Organization",
+      "field": "econ",
+      "type": "Conference",
+      "deadline": "",
+      "deadline_auto": false,
+      "event_dates": "2027-05-27 - 2027-05-28",
+      "place": "Tilburg, North Brabant, Netherlands - Tilburg, Netherlands",
+      "url": "https://cepr.org/events/event-series/cepr-annual-applied-industrial-organisation-conference/27th-cepr-jie-conference",
+      "tags": [],
+      "note": "Organised by Journal of Industrial Economics - JIE; Tilburg University. Deadline not listed",
+      "source": "econbiz",
+      "source_keys": [
+        "econbiz:2027"
+      ]
+    },
+    {
+      "id": "56a65b9aa2dae61f",
+      "title": "2nd East Tennessee Rural Biomedical Ethics Conference",
+      "field": "phil",
+      "type": "Conference",
+      "deadline": "",
+      "deadline_auto": false,
+      "event_dates": "January 9, 2027",
+      "place": "",
+      "url": "https://philevents.org/event/show/153605",
+      "tags": [
+        "social and political",
+        "applied ethics"
+      ],
+      "note": "Rural contexts present unique challenges for medical research and practice – and thus, unique challenges for biomedical ethics. The 2nd East Tennessee Rural Biomedical Ethics Conference will be held on Saturday, February 20th, 2027 via…",
+      "source": "philevents",
+      "source_keys": [
+        "philevents:613",
+        "philevents:608"
+      ]
+    },
+    {
+      "id": "5c8f3724da042f99",
+      "title": "2nd East Tennessee Rural Biomedical Ethics Conference",
+      "field": "phil",
+      "type": "Conference",
+      "deadline": "",
+      "deadline_auto": false,
+      "event_dates": "February 20, 2027",
+      "place": "Unknown",
+      "url": "https://philevents.org/event/show/153601",
+      "tags": [
+        "applied ethics"
+      ],
+      "note": "Venue: Unknown Rural contexts present unique challenges for medical research and practice – and thus, unique challenges for biomedical ethics. The 2nd East Tennessee Rural Biomedical Ethics Conference will be held on Saturday, February…",
+      "source": "philevents",
+      "source_keys": [
+        "philevents:608"
+      ]
+    },
+    {
+      "id": "a68995fdf2f4c108",
+      "title": "2nd Piraeus International Economics Conference",
+      "field": "econ",
+      "type": "Conference",
+      "deadline": "",
+      "deadline_auto": false,
+      "event_dates": "2027-06-22 - 2027-06-24",
+      "place": "Primary School of Spetses, Σπέτσες - Άγιοι Ανάργυροι, Kouzounos, Spetses, Municipality of Spetses, Regional Unit of Islands, Attica, 180 50, Greece - Anargyrios and Korgialenios School of Spetses, Spetses, Greece",
+      "url": "https://piec.gr/",
+      "tags": [],
+      "note": "Organised by Department of Economics, University of Piraeus; Joint Research Centre (JRC) of the European Commission. Deadline not listed",
+      "source": "econbiz",
+      "source_keys": [
+        "econbiz:2027"
+      ]
+    },
+    {
+      "id": "ccf45f7eb331c790",
+      "title": "31st EAERE Annual Conference",
+      "field": "econ",
+      "type": "Conference",
+      "deadline": "",
+      "deadline_auto": false,
+      "event_dates": "2027-06-28 - 2027-07-01",
+      "place": "Universidad Autónoma de Madrid (U.A.M.) Campus de Cantoblanco, Autovía de Colmenar, El Goloso, Fuencarral-El Pardo, Madrid, Community of Madrid, 28049, Spain - Madrid, Spain",
+      "url": "https://www.eaere.org/events/annual-conferences/eaere-31st-annual-conference/",
+      "tags": [],
+      "note": "Organised by European Association of Environmental and Resource Economists EAERE; Universidad Autónoma de Madrid – UAM. Deadline not listed",
+      "source": "econbiz",
+      "source_keys": [
+        "econbiz:2027"
+      ]
+    },
+    {
+      "id": "44629a7c3473ea6d",
+      "title": "36th Association for Practical and Professional Ethics Annual International Conference",
+      "field": "phil",
+      "type": "Conference",
+      "deadline": "",
+      "deadline_auto": false,
+      "event_dates": "March 4, 2027 - March 7, 2027",
+      "place": "Wyndham Grand Pittsburgh Downtown, 600 Commonwealth Place",
+      "url": "https://philevents.org/event/show/150009",
+      "tags": [
+        "applied ethics"
+      ],
+      "note": "Venue: Wyndham Grand Pittsburgh Downtown, 600 Commonwealth Place The 36th Annual International Conference will be held March 4-7, 2027 at the Wyndham Grand in Pittsburgh. The conference welcomes APPE members as well as nonmembers from a…",
+      "source": "philevents",
+      "source_keys": [
+        "philevents:608"
+      ]
+    },
+    {
+      "id": "e47ccf2f196184d2",
+      "title": "3rd CEPR Applied Micro-Economic History Workshop",
+      "field": "econ",
+      "type": "Workshop",
+      "deadline": "",
+      "deadline_auto": false,
+      "event_dates": "2027-02-25 - 2027-02-26",
+      "place": "Berlin, Germany - Berlin, Germany",
+      "url": "https://cepr.org/events/3rd-cepr-applied-micro-economic-history-workshop",
+      "tags": [],
+      "note": "Organised by Centre for Economic Policy Research - CEPR; Kiel Institute for the World Economy. Deadline not listed",
+      "source": "econbiz",
+      "source_keys": [
+        "econbiz:2027"
+      ]
+    },
+    {
+      "id": "7eb9918361e4da94",
+      "title": "47th International Symposium on Forecasting",
+      "field": "econ",
+      "type": "Workshop",
+      "deadline": "",
+      "deadline_auto": false,
+      "event_dates": "2027-06-20 - 2027-06-23",
+      "place": "Paphos Municipality, Paphos District, Cyprus",
+      "url": "https://isf.forecasters.org/",
+      "tags": [],
+      "note": "Organised by International Institute of Forecasters. Deadline not listed",
+      "source": "econbiz",
+      "source_keys": [
+        "econbiz:2027"
+      ]
+    },
+    {
+      "id": "0a419126f4de2d46",
+      "title": "48th IAEE International Conference - International Association for Energy Economics",
+      "field": "econ",
+      "type": "Conference",
+      "deadline": "",
+      "deadline_auto": false,
+      "event_dates": "2027-08-15 - 2027-08-18",
+      "place": "Nanjing City, Jiangsu, China - Mandarin Garden Hotel, Nanjing City, Jiangsu, China",
+      "url": "https://iaee.org/events/48th-iaee-international-conference",
+      "tags": [
+        "Energy"
+      ],
+      "note": "Organised by International Association for Energy Economics IAEE; College of Economics and Management Nanjing University of Aeronautics and Astronautics - NUAA. Deadline not listed",
+      "source": "econbiz",
+      "source_keys": [
+        "econbiz:2027"
+      ]
+    },
+    {
+      "id": "eab3ec4179d5866d",
+      "title": "4th Modern Finance Conference - MFC 2027",
+      "field": "econ",
+      "type": "Conference",
+      "deadline": "",
+      "deadline_auto": false,
+      "event_dates": "2027-09-09 - 2027-09-11",
+      "place": "1200-781, Estrela, Lisbon, Portugal - Hybrid, ISEG – Lisbon School of Economics & Management, Universidade de Lisboa, Rua do Quelhas 6",
+      "url": "https://mf-conference.com/mfc2027/",
+      "tags": [],
+      "note": "Organised by Modern Finance Institute. Deadline not listed",
+      "source": "econbiz",
+      "source_keys": [
+        "econbiz:2027"
+      ]
+    },
+    {
+      "id": "3c904dc74150b180",
+      "title": "64th Annual Meetings of the Public Choice Society 2027",
+      "field": "econ",
+      "type": "Conference",
+      "deadline": "",
+      "deadline_auto": false,
+      "event_dates": "2027-03-11 - 2027-03-13",
+      "place": "Le Méridien New Orleans, 333, Poydras Street, Central Business District, French Quarter, New Orleans, Orleans Parish, Louisiana, 70130, United States - New Orleans ; United States",
+      "url": "https://www.publicchoicesociety.org/2027-conference/",
+      "tags": [
+        "Political Economy"
+      ],
+      "note": "Organised by Public Choice Society - PCS. Deadline not listed",
+      "source": "econbiz",
+      "source_keys": [
+        "econbiz:2027"
+      ]
+    },
+    {
+      "id": "be8ba9da635efd0d",
+      "title": "71st Annual Conference of AARES - Australasian Agricultural and Resource Economics Society",
+      "field": "econ",
+      "type": "Conference",
+      "deadline": "",
+      "deadline_auto": false,
+      "event_dates": "2027-02-02 - 2027-02-05",
+      "place": "Rydges Melbourne, 186, Exhibition Street, East End Theatre District, Melbourne, Victoria, 3000, Australia - Melbourne, Australia",
+      "url": "https://www.aares2027.com/",
+      "tags": [
+        "agricultural economics"
+      ],
+      "note": "Organised by Australasian Agricultural & Resource Economics Society - AARES. Deadline not listed",
+      "source": "econbiz",
+      "source_keys": [
+        "econbiz:2027"
+      ]
+    },
+    {
+      "id": "525fd970b4bcd1bd",
+      "title": "8th International Young Finance Scholars Conference 2027",
+      "field": "econ",
+      "type": "Conference",
+      "deadline": "",
+      "deadline_auto": false,
+      "event_dates": "2027-04-08 - 2027-04-09",
+      "place": "online",
+      "url": "https://www.sussex.ac.uk/collaborate/events/iyfs-conference",
+      "tags": [],
+      "note": "Organised by University of Sussex Business School. Deadline not listed",
+      "source": "econbiz",
+      "source_keys": [
+        "econbiz:2027"
+      ]
+    },
+    {
+      "id": "8fe221d54cc9ea72",
+      "title": "91st Annual Meetings of the Midwest Economics Association",
+      "field": "econ",
+      "type": "Conference",
+      "deadline": "",
+      "deadline_auto": false,
+      "event_dates": "2027-04-02 - 2027-04-04",
+      "place": "Hyatt Regency Indianapolis, 101, West Washington Street, Indianapolis, Marion, Indiana, 46204, United States - Hyatt Regency, Indianapolis",
+      "url": "https://mea.sites.grinnell.edu/",
+      "tags": [
+        "Economics"
+      ],
+      "note": "Organised by Midwest Economics Association MEA. Deadline not listed",
+      "source": "econbiz",
+      "source_keys": [
+        "econbiz:2027"
+      ]
+    },
+    {
+      "id": "51057cfa8d9fbb15",
+      "title": "Asia-Pacific Conference on Economics and Finance ‘LIVE’",
+      "field": "econ",
+      "type": "Conference",
+      "deadline": "",
+      "deadline_auto": false,
+      "event_dates": "2026-12-10 - 2026-12-12",
+      "place": "Holiday Inn (Atrium), Outram Road, 317, Singapore, Singapore - online",
+      "url": "https://apef.ear.com.sg/",
+      "tags": [
+        "economics",
+        "finance"
+      ],
+      "note": "Organised by East Asia Research; Universiti Malaysia Sarawak (UNIMAS). Deadline not listed",
+      "source": "econbiz",
+      "source_keys": [
+        "econbiz:2026"
+      ]
+    },
+    {
+      "id": "fcf548c408d63d1d",
+      "title": "ASSA 2027 Annual Meeting of the American Economic Association",
+      "field": "econ",
+      "type": "Conference",
+      "deadline": "",
+      "deadline_auto": false,
+      "event_dates": "2027-01-03 - 2027-01-05",
+      "place": "Marriott Marquis, 901, Massachusetts Avenue Northwest, Downtown, Ward 2, Washington, District of Columbia, 20001, United States - Washingtion, United States",
+      "url": "https://www.aeaweb.org/conference/",
+      "tags": [],
+      "note": "Organised by American Economic Association AEA. Deadline not listed",
+      "source": "econbiz",
+      "source_keys": [
+        "econbiz:2027"
+      ]
+    },
+    {
+      "id": "eeb66ba9225c622e",
+      "title": "Atlanta Workshop on Public Policy and Child Well-being - PPCW",
+      "field": "econ",
+      "type": "Workshop",
+      "deadline": "",
+      "deadline_auto": false,
+      "event_dates": "2027-02-25 - 2027-02-26",
+      "place": "Atlanta, United States - Atlanta, United States",
+      "url": "https://www.lindseybullinger.com/workshop",
+      "tags": [],
+      "note": "Organised by Lindsey Bullinger. Deadline not listed",
+      "source": "econbiz",
+      "source_keys": [
+        "econbiz:2027"
+      ]
+    },
+    {
+      "id": "14de4d38ee329f8b",
+      "title": "Bank of Finland and CEPR Joint Conference on Navigating Monetary Policy by the Northern Lights",
+      "field": "econ",
+      "type": "Conference",
+      "deadline": "",
+      "deadline_auto": false,
+      "event_dates": "2026-12-17 - 2026-12-18",
+      "place": "Saariselkä, Inari, Northern Lapland, Lapland, Mainland Finland, 99830, Finland",
+      "url": "https://www.suomenpankki.fi/en/news-and-topical/events/calendar/events/conferences-and-workshops/2026/2026-12-17-18-cepr-bof/",
+      "tags": [],
+      "note": "Organised by Bank of Finland; BOF. Deadline not listed",
+      "source": "econbiz",
+      "source_keys": [
+        "econbiz:2026"
+      ]
+    },
+    {
+      "id": "6fa252fe5b9d9d45",
+      "title": "Byung-Chul Han and Contemporary Culture",
+      "field": "phil",
+      "type": "Conference",
+      "deadline": "",
+      "deadline_auto": false,
+      "event_dates": "January 18, 2027",
+      "place": "",
+      "url": "https://philevents.org/event/show/155237",
+      "tags": [
+        "philosophical traditions",
+        "Asian philosophy"
+      ],
+      "note": "Call for Papers: Byung-Chul Han and Contemporary Culture Online symposium, Friday 19 March 2027 Hosted by European University Cyprus Byung-Chul Han’s slim volumes of philosophy now circulate widely in English, with more than twenty books…",
+      "source": "philevents",
+      "source_keys": [
+        "philevents:622",
+        "philevents:581"
+      ]
+    },
+    {
+      "id": "feaf50de1c19c308",
+      "title": "Call for Papers: Society for Existential and Phenomenological Theory and Culture",
+      "field": "phil",
+      "type": "Conference",
+      "deadline": "",
+      "deadline_auto": false,
+      "event_dates": "January 7, 2027",
+      "place": "",
+      "url": "https://philevents.org/event/show/152641",
+      "tags": [
+        "philosophical traditions",
+        "continental"
+      ],
+      "note": "For twenty years, Back to the Things Themselves! ( BTTTT! ) has been an annual attempt to put aside the more conventional scholarly practice of textual exegesis and critique, and return to the lived world to divine the essential…",
+      "source": "philevents",
+      "source_keys": [
+        "philevents:622",
+        "philevents:590"
+      ]
+    },
+    {
+      "id": "ea80951aab36afd5",
+      "title": "CFA: “The Ethics of Sex Verification”",
+      "field": "phil",
+      "type": "Conference",
+      "deadline": "",
+      "deadline_auto": false,
+      "event_dates": "June 3, 2027 - June 4, 2027",
+      "place": "Unknown",
+      "url": "https://philevents.org/event/show/153853",
+      "tags": [
+        "gender/race/sexuality"
+      ],
+      "note": "Venue: Unknown Abstracts are invited for a workshop organised by Miroslav Imbrišević and Ask Vest Christiansen on the topic: “The Ethics of Sex Verification”. Venue: University of Aarhus/Denmark, in-person event (no online component)…",
+      "source": "philevents",
+      "source_keys": [
+        "philevents:640"
+      ]
+    },
+    {
+      "id": "ff7b3b81d19b51d7",
+      "title": "Compliance and Strategy in International Banking Conference",
+      "field": "econ",
+      "type": "Conference",
+      "deadline": "",
+      "deadline_auto": false,
+      "event_dates": "2026-12-10 - 2026-12-11",
+      "place": "Facoltà di Economia, 9, Via del Castro Laurenziano, Nomentano, Municipio Roma II, Rome, Roma Capitale, Lazio, 00161, Italy - Faculty of Economics – Sapienza University of Rome",
+      "url": "https://www.complianceandstrategyinbanking.eu/",
+      "tags": [],
+      "note": "Organised by Sapienza University of Rome; LUISS University. Deadline not listed",
+      "source": "econbiz",
+      "source_keys": [
+        "econbiz:2026"
+      ]
+    },
+    {
+      "id": "eb30597b87427275",
+      "title": "Continuous Assurance for Agentic Digital Twins",
+      "field": "phil",
+      "type": "Conference",
+      "deadline": "",
+      "deadline_auto": false,
+      "event_dates": "January 8, 2027",
+      "place": "",
+      "url": "https://philevents.org/event/show/156605",
+      "tags": [
+        "science/logic/mathematics",
+        "applied ethics"
+      ],
+      "note": "Digital twins are increasingly used to support decisions in safety-critical settings, such as air traffic control, and some now include AI agents that recommend or take actions within the twin. These systems change after they are…",
+      "source": "philevents",
+      "source_keys": [
+        "philevents:631",
+        "philevents:608"
+      ]
+    },
+    {
+      "id": "8a14a11c409bbc19",
+      "title": "CSAE Conference 2027: Economic Development in Africa",
+      "field": "econ",
+      "type": "Conference",
+      "deadline": "",
+      "deadline_auto": false,
+      "event_dates": "2027-03-21 - 2027-03-23",
+      "place": "St Catherine's College, Manor Place, Oxford, United Kingdom - Oxford, United Kingdom",
+      "url": "https://www.csae.ox.ac.uk/csae-conference-2027",
+      "tags": [
+        "development",
+        "agriculture",
+        "labour",
+        "health",
+        "education"
+      ],
+      "note": "Organised by Centre for the Study of African Economies CSAE, University of Oxford. Deadline not listed",
+      "source": "econbiz",
+      "source_keys": [
+        "econbiz:2027"
+      ]
+    },
+    {
+      "id": "560244d5b6381ebf",
+      "title": "Don’t represent me that way! The science and ethics of social prediction in machine learning",
+      "field": "phil",
+      "type": "Conference",
+      "deadline": "",
+      "deadline_auto": false,
+      "event_dates": "January 11, 2027",
+      "place": "",
+      "url": "https://philevents.org/event/show/157285",
+      "tags": [
+        "science/logic/mathematics",
+        "social and political",
+        "applied ethics"
+      ],
+      "note": "[Note: A previous version of this post contains an incorrect email address. Please use the corrected address provided below for all abstract submissions. We apologize for the inconvenience. If you have any enquiries about the workshop…",
+      "source": "philevents",
+      "source_keys": [
+        "philevents:631",
+        "philevents:613",
+        "philevents:608"
+      ]
+    },
+    {
+      "id": "9f26b839e8f76f9c",
+      "title": "Economy, Ecology, and the Critical Power of Imagining",
+      "field": "econ",
+      "type": "Conference",
+      "deadline": "",
+      "deadline_auto": false,
+      "event_dates": "2027-05-11 - 2027-05-13",
+      "place": "Humboldt University of Berlin, 6, Unter den Linden, Friedrichswerder, Dorotheenstadt, Mitte, Berlin, 10117, Germany - Berlin, Germany",
+      "url": "https://www.uni-jena.de/435006/cfp-narrating-eventness-economy-ecology-and-the-critical-power-of-imagining",
+      "tags": [],
+      "note": "Organised by Friedrich-Schiller-Universität Jena. Deadline not listed",
+      "source": "econbiz",
+      "source_keys": [
+        "econbiz:2027"
+      ]
+    },
+    {
+      "id": "95f0662e96b5ca16",
+      "title": "Efficient Causation in Ancient, Medieval, and Early Modern Philosophy",
+      "field": "phil",
+      "type": "Conference",
+      "deadline": "",
+      "deadline_auto": false,
+      "event_dates": "January 15, 2027",
+      "place": "",
+      "url": "https://philevents.org/event/show/156013",
+      "tags": [
+        "history of Western philosophy",
+        "philosophical traditions"
+      ],
+      "note": "A stone does not warm itself in the sun, a child is not self-begotten, and, as many have argued, the cosmos did not spring into existence from nothing. How do these changes come to be? The efficient cause is that from which a change or…",
+      "source": "philevents",
+      "source_keys": [
+        "philevents:626",
+        "philevents:622"
+      ]
+    },
+    {
+      "id": "5d3464852ed03c33",
+      "title": "Financial Management & Accounting Research Conference - FMARC 2027",
+      "field": "econ",
+      "type": "Conference",
+      "deadline": "",
+      "deadline_auto": false,
+      "event_dates": "2027-06-05 - 2027-06-08",
+      "place": "Ayia Napa, Agia Napa Municipality, Famagusta District, Cyprus, 5330, Cyprus",
+      "url": "https://www.fmarc.eu/",
+      "tags": [],
+      "note": "Organised by Cyprus University of Technology; King's College London. Deadline not listed",
+      "source": "econbiz",
+      "source_keys": [
+        "econbiz:2027"
+      ]
+    },
+    {
+      "id": "485db92e1dcc58b5",
+      "title": "Focusing Policy for Good: Promoting AI for Good for the Disability Community",
+      "field": "phil",
+      "type": "Conference",
+      "deadline": "",
+      "deadline_auto": false,
+      "event_dates": "February 26, 2027 - February 28, 2027",
+      "place": "5998 Alcala Parkway",
+      "url": "https://philevents.org/event/show/154561",
+      "tags": [
+        "applied ethics"
+      ],
+      "note": "Venue: 5998 Alcala Parkway Emerging technologies and the role of the humanities are at a critical junction; we will host a convening (February 26-28, 2027) focusing on artificial intelligence (AI) for good for the disability community.…",
+      "source": "philevents",
+      "source_keys": [
+        "philevents:608"
+      ]
+    },
+    {
+      "id": "d7130cd682be9196",
+      "title": "Foresight Practitioner Conference 2027",
+      "field": "econ",
+      "type": "Conference",
+      "deadline": "",
+      "deadline_auto": false,
+      "event_dates": "2027-03-05 - 2027-03-06",
+      "place": "Arlington, Arlington County, Virginia, United States",
+      "url": "https://forecasters.org/fpc",
+      "tags": [],
+      "note": "Organised by International Institute of Forecasters. Deadline not listed",
+      "source": "econbiz",
+      "source_keys": [
+        "econbiz:2027"
+      ]
+    },
+    {
+      "id": "cbfdbe95d9451f60",
+      "title": "Future Workshop: Mind You! On Diversity, Inclusion and Justice in Neuroethics",
+      "field": "phil",
+      "type": "Workshop",
+      "deadline": "",
+      "deadline_auto": false,
+      "event_dates": "March 11, 2027 - March 12, 2027",
+      "place": "Adenauerallee 131",
+      "url": "https://philevents.org/event/show/156465",
+      "tags": [
+        "applied ethics",
+        "gender/race/sexuality"
+      ],
+      "note": "Venue: Adenauerallee 131 Neuroethics aspires to address questions of broad human significance. Yet the perspectives informing its concepts, assumptions and ethical judgments do not always reflect the diversity of human experience. What…",
+      "source": "philevents",
+      "source_keys": [
+        "philevents:608",
+        "philevents:640"
+      ]
+    },
+    {
+      "id": "9e22b863d199e234",
+      "title": "Hannah Arendt Circle 2027",
+      "field": "phil",
+      "type": "Conference",
+      "deadline": "",
+      "deadline_auto": false,
+      "event_dates": "June 23, 2027 - June 25, 2027",
+      "place": "Unknown",
+      "url": "https://philevents.org/event/show/154297",
+      "tags": [
+        "continental"
+      ],
+      "note": "Venue: Unknown The Hannah Arendt Circle will meet in person at Paderborn University, Germany from June 23rd-June 25th 2027. Any and all interdisciplinary research relating to the life and work of Hannah Arendt is welcome for…",
+      "source": "philevents",
+      "source_keys": [
+        "philevents:590"
+      ]
+    },
+    {
+      "id": "3236fec5bc573ed3",
+      "title": "Health Economists’ Study Group Winter 2027 Meeting",
+      "field": "econ",
+      "type": "Conference",
+      "deadline": "",
+      "deadline_auto": false,
+      "event_dates": "2027-01-13 - 2027-01-15",
+      "place": "Queen Mary University of London, 327, Mile End Road, Stepney, London Borough of Tower Hamlets, Greater London, England, E1 4NS, United Kingdom - London, United Kingdom",
+      "url": "https://hesg.org.uk/meetings/winter-2027-queen-mary-university-of-london/",
+      "tags": [
+        "health economics"
+      ],
+      "note": "Organised by UK Health Economists’ Study Group; Queen Mary University of London. Deadline not listed",
+      "source": "econbiz",
+      "source_keys": [
+        "econbiz:2027"
+      ]
+    },
+    {
+      "id": "c0ab6497b96567a8",
+      "title": "IAMO Forum 2027 \"Controversies, Conflicts, and Social Divides in Agri-Food Transformations\"",
+      "field": "econ",
+      "type": "Conference",
+      "deadline": "",
+      "deadline_auto": false,
+      "event_dates": "2027-06-16 - 2027-06-18",
+      "place": "Leibniz-Institut für Agrarentwicklung in Transformationsökonomien, Theodor-Lieser-Straße, 2, Halle (Saale), Germany - Halle, Germany",
+      "url": "https://www.iamo.de/aktuelles/veranstaltungen/details/iamo-forum-2027-1",
+      "tags": [],
+      "note": "Organised by Leibniz Institute of Agricultural Development in Transition Economies - IAMO. Deadline not listed",
+      "source": "econbiz",
+      "source_keys": [
+        "econbiz:2027"
+      ]
+    },
+    {
+      "id": "709c390980626e81",
+      "title": "Inaugural IZA@LISER Conference in Labour Economics",
+      "field": "econ",
+      "type": "Conference",
+      "deadline": "",
+      "deadline_auto": false,
+      "event_dates": "2026-12-10 - 2026-12-11",
+      "place": "Centre culturel de rencontre Abbaye de Neumünster, Parvis de l'Abbaye, Grund, Luxembourg, Canton Luxembourg, 2427, Luxembourg - Grund, Luxembourg",
+      "url": "https://www.liser.lu/events/IZAatLISER2026",
+      "tags": [],
+      "note": "Organised by Luxembourg Institute of Socio-Economic Research (LISER). Deadline not listed",
+      "source": "econbiz",
+      "source_keys": [
+        "econbiz:2026"
+      ]
+    },
+    {
+      "id": "15e359b16e44b7a6",
+      "title": "Ludwig Erhard ifo Conference on Understanding Economic Policy 2027",
+      "field": "econ",
+      "type": "Conference",
+      "deadline": "",
+      "deadline_auto": false,
+      "event_dates": "2027-03-18 - 2027-03-19",
+      "place": "Fürth, Bavaria, Germany - Fürth ; Germany",
+      "url": "https://www.ifo.de/veranstaltung/2027-03-18/ludwig-erhard-ifo-conference-understanding-economic-policy-2027",
+      "tags": [],
+      "note": "Organised by Ludwig Erhard ifo Center for Social Market Economy. Deadline not listed",
+      "source": "econbiz",
+      "source_keys": [
+        "econbiz:2027"
+      ]
+    },
+    {
+      "id": "1ed5993f585aa070",
+      "title": "NCCC-134 Multi-state Research Coordinating Committee on Applied Commodity Price Analysis, Forecasting, and Market Risk Managemental Conference",
+      "field": "econ",
+      "type": "Conference",
+      "deadline": "",
+      "deadline_auto": false,
+      "event_dates": "2027-04-19 - 2027-04-20",
+      "place": "Chicago, Cook County, Illinois, United States - Chicago, Illinois, United States",
+      "url": "https://farmdoc.illinois.edu/nccc134/submissions",
+      "tags": [
+        "Agriculture"
+      ],
+      "note": "Organised by NCCC-134 Committee on Applied Commodity Price Analysis, Forecasting, and Market Risk Management, USA. Deadline not listed",
+      "source": "econbiz",
+      "source_keys": [
+        "econbiz:2027"
+      ]
+    },
+    {
+      "id": "675900e93e1f4992",
+      "title": "Neoplatonism and Islamicate Philosophy",
+      "field": "phil",
+      "type": "Conference",
+      "deadline": "",
+      "deadline_auto": false,
+      "event_dates": "December 14, 2026",
+      "place": "",
+      "url": "https://philevents.org/event/show/157277",
+      "tags": [
+        "metaphysics and epistemology",
+        "history of Western philosophy",
+        "philosophical traditions"
+      ],
+      "note": "We are pleased to announce a final call for abstracts for a panel on Neoplatonism and Islamicate Philosophy at the International Society for Neoplatonic Studies Annual Conference. As a result of the Graeco-Arabic translation movement…",
+      "source": "philevents",
+      "source_keys": [
+        "philevents:573",
+        "philevents:626",
+        "philevents:622"
+      ]
+    },
+    {
+      "id": "a3422ba33b80cbf6",
+      "title": "null",
+      "field": "phil",
+      "type": "Journal issue",
+      "deadline": "",
+      "deadline_auto": false,
+      "event_dates": "December 25, 2026",
+      "place": "",
+      "url": "https://philevents.org/event/show/154709",
+      "tags": [
+        "metaphysics and epistemology",
+        "philosophical traditions",
+        "continental"
+      ],
+      "note": "Publication Name: Deleuze and Laruelle - A Special Issue of Deleuze and Guattari Studies In a footnote in What Is Philosophy? (1991/2009), Gilles Deleuze and Félix Guattari write that François Laruelle “is engaged in one of the most…",
+      "source": "philevents",
+      "source_keys": [
+        "philevents:573",
+        "philevents:622",
+        "philevents:590"
+      ]
+    },
+    {
+      "id": "fc23e779c6eedc9a",
+      "title": "null",
+      "field": "phil",
+      "type": "Edited volume",
+      "deadline": "",
+      "deadline_auto": false,
+      "event_dates": "December 15, 2026",
+      "place": "",
+      "url": "https://philevents.org/event/show/156201",
+      "tags": [
+        "value theory",
+        "science/logic/mathematics",
+        "applied ethics"
+      ],
+      "note": "Publication Name: The Conditions of Intimacy. Human Relationships with AI and Robots We invite abstracts for a proposed edited volume examining the nature, conditions, and value of intimacy in relationships involving artificial…",
+      "source": "philevents",
+      "source_keys": [
+        "philevents:601",
+        "philevents:631",
+        "philevents:608"
+      ]
+    },
+    {
+      "id": "57432629ff24d6e4",
+      "title": "null",
+      "field": "phil",
+      "type": "Journal issue",
+      "deadline": "",
+      "deadline_auto": false,
+      "event_dates": "December 31, 2026",
+      "place": "",
+      "url": "https://philevents.org/event/show/147585",
+      "tags": [
+        "science/logic/mathematics"
+      ],
+      "note": "Publication Name: Rethinking the Explanatory Foundations of Sociological Theory Peter Hedström and Josef Ginnerskov would like to invite submissions to a special issue in Theory and Society on: Rethinking the Explanatory Foundations of…",
+      "source": "philevents",
+      "source_keys": [
+        "philevents:631"
+      ]
+    },
+    {
+      "id": "f07fcfa3358d74b0",
+      "title": "null",
+      "field": "phil",
+      "type": "Journal issue",
+      "deadline": "",
+      "deadline_auto": false,
+      "event_dates": "December 31, 2026",
+      "place": "",
+      "url": "https://philevents.org/event/show/147801",
+      "tags": [
+        "history of Western philosophy"
+      ],
+      "note": "Publication Name: Interpreting the New Heidegger This Special Issue of Philosophies welcomes original research articles that focus on material published in the Gesamtausgabe in 2013 or later. The articles will familiarize readers who may…",
+      "source": "philevents",
+      "source_keys": [
+        "philevents:626"
+      ]
+    },
+    {
+      "id": "bea6886f8d5c72b0",
+      "title": "null",
+      "field": "phil",
+      "type": "Conference",
+      "deadline": "",
+      "deadline_auto": false,
+      "event_dates": "January 16, 2027",
+      "place": "",
+      "url": "https://philevents.org/event/show/145382",
+      "tags": [
+        "history of Western philosophy"
+      ],
+      "note": "Publication Name: CFP Discipline Filosofiche, XXXVII, 1, 2027: Phenomenological Analyses of Emotions in their Ontological and Metaphysical Implications, ed. by Giuliana Mancuso DISCIPLINE FILOSOFICHE, XXXVII, 1, 2027: PHENOMENOLOGICAL…",
+      "source": "philevents",
+      "source_keys": [
+        "philevents:626"
+      ]
+    },
+    {
+      "id": "41f0eaca40cf3929",
+      "title": "PAA 2027 Annual Meeting - Population Association of America",
+      "field": "econ",
+      "type": "Conference",
+      "deadline": "",
+      "deadline_auto": false,
+      "event_dates": "2027-03-31 - 2027-04-03",
+      "place": "Seattle, King County, Washington, United States - Seattle, Washington, United States",
+      "url": "https://www.populationassociation.org/paa2027/home",
+      "tags": [],
+      "note": "Organised by Population Association of America PAA, USA. Deadline not listed",
+      "source": "econbiz",
+      "source_keys": [
+        "econbiz:2027"
+      ]
+    },
+    {
+      "id": "733d5015d4e43960",
+      "title": "Paris Conference on Digital Economics",
+      "field": "econ",
+      "type": "Conference",
+      "deadline": "",
+      "deadline_auto": false,
+      "event_dates": "2027-04-22 - 2027-04-23",
+      "place": "Place Marguerite Perey, La Vauve - École Polytechnique, Campus Urbain de Paris-Saclay, Palaiseau, Essonne, Ile-de-France, Metropolitan France, 91120, France - Telecom Paris, Institut Polytechnique de Paris, 19, place Marguerite Perey, 91120, Palaiseau, France",
+      "url": "https://www.digitaleconomics-paris.fr/conference-2027",
+      "tags": [],
+      "note": "Organised by Telecom Paris; Ecole Polytechnique. Deadline not listed",
+      "source": "econbiz",
+      "source_keys": [
+        "econbiz:2027"
+      ]
+    },
+    {
+      "id": "3d05a7c0dac17f2d",
+      "title": "Philosophy of Psychiatry & Lived Experience 2027",
+      "field": "phil",
+      "type": "Conference",
+      "deadline": "",
+      "deadline_auto": false,
+      "event_dates": "February 16, 2027",
+      "place": "",
+      "url": "https://philevents.org/event/show/157293",
+      "tags": [
+        "applied ethics"
+      ],
+      "note": "We are organising the seventh in our series of workshops in Philosophy of Psychiatry and Lived Experience. It will take place in-person at Oxford and online on 10-11 June 2027. If you are interested in presenting a paper please send an…",
+      "source": "philevents",
+      "source_keys": [
+        "philevents:608"
+      ]
+    },
+    {
+      "id": "d94ea841b84773f4",
+      "title": "PLP Graduate Forum Seminar Series 2026–27",
+      "field": "phil",
+      "type": "Seminar",
+      "deadline": "",
+      "deadline_auto": false,
+      "event_dates": "February 1, 2027 - June 30, 2027",
+      "place": "Unknown",
+      "url": "https://philevents.org/event/show/155197",
+      "tags": [
+        "social and political",
+        "philosophy of law"
+      ],
+      "note": "Venue: Unknown The PLP Graduate Forum Seminar Series showcases work in progress by doctoral students and early career scholars working at the intersection of legal, moral, and political philosophy. Each session is built around one paper…",
+      "source": "philevents",
+      "source_keys": [
+        "philevents:613",
+        "philevents:600"
+      ]
+    },
+    {
+      "id": "1f6c6e0534e46e89",
+      "title": "RES 2027 Annual Conference",
+      "field": "econ",
+      "type": "Conference",
+      "deadline": "",
+      "deadline_auto": false,
+      "event_dates": "2027-06-28 - 2027-06-30",
+      "place": "City of London, Greater London, England, United Kingdom - University of Reading ; London; United Kingdom",
+      "url": "https://res.org.uk/event-listing/res2027/",
+      "tags": [],
+      "note": "Organised by RES Royal Economic Society; University of Reading. Deadline not listed",
+      "source": "econbiz",
+      "source_keys": [
+        "econbiz:2027"
+      ]
+    },
+    {
+      "id": "9f9408e4647222ee",
+      "title": "Scottish Economic Society Annual Conference 2027",
+      "field": "econ",
+      "type": "Conference",
+      "deadline": "",
+      "deadline_auto": false,
+      "event_dates": "2027-04-12 - 2027-04-14",
+      "place": "Heriot-Watt University, Riccarton Mains Road, Currie, City of Edinburgh, Scotland, EH14 4AS, United Kingdom - James Watt Centre ; City of Edinburgh, Scotland ; United Kingdom",
+      "url": "https://ses27.oa-event.com/",
+      "tags": [],
+      "note": "Organised by Scottish Economic Society; James Watt Centre at Heriot-Watt University. Deadline not listed",
+      "source": "econbiz",
+      "source_keys": [
+        "econbiz:2027"
+      ]
+    },
+    {
+      "id": "f3a5ffc1d2929129",
+      "title": "Social Ontology and Collective Intentionality 2027",
+      "field": "phil",
+      "type": "Conference",
+      "deadline": "",
+      "deadline_auto": false,
+      "event_dates": "January 11, 2027",
+      "place": "",
+      "url": "https://philevents.org/event/show/155177",
+      "tags": [
+        "metaphysics and epistemology"
+      ],
+      "note": "The International Social Ontology Society annual conference The conference will be held in person in the Music Building on the campus of Ohio State University, Columbus, Ohio USA from July 27-30 (free air-conditioning). Social Ontology &…",
+      "source": "philevents",
+      "source_keys": [
+        "philevents:573"
+      ]
+    },
+    {
+      "id": "468fb331a12fb668",
+      "title": "Society for Philosophy in the Contemporary World Session at the 2027 APA Eastern Division Meeting",
+      "field": "phil",
+      "type": "Conference",
+      "deadline": "",
+      "deadline_auto": false,
+      "event_dates": "January 13, 2027 - January 17, 2027",
+      "place": "Hilton Boston Park Plaza, 50 Park Plaza",
+      "url": "https://philevents.org/event/show/150997",
+      "tags": [
+        "history of Western philosophy",
+        "philosophical traditions"
+      ],
+      "note": "Venue: Hilton Boston Park Plaza, 50 Park Plaza The Society for Philosophy in the Contemporary World will sponsor an affiliated-group session at the 2027 APA Eastern Division Meeting in Boston, Massachusetts. Please see the associated CFP…",
+      "source": "philevents",
+      "source_keys": [
+        "philevents:626",
+        "philevents:622"
+      ]
+    },
+    {
+      "id": "2842b887fce33e2b",
+      "title": "The 34th NBER - TCER - CEPR TRIO Conference",
+      "field": "econ",
+      "type": "Conference",
+      "deadline": "",
+      "deadline_auto": false,
+      "event_dates": "2027-03-06 - 2027-03-07",
+      "place": "Tokyo, Japan - University of Tokyo, Japan",
+      "url": "https://cepr.org/events/34th-nber-tcer-cepr-trio-conference",
+      "tags": [],
+      "note": "Organised by National Bureau of Economic Research - NBER; Tokyo Center for Economic Research - TCER. Deadline not listed",
+      "source": "econbiz",
+      "source_keys": [
+        "econbiz:2027"
+      ]
+    },
+    {
+      "id": "c7cc86b119267f79",
+      "title": "The Courage of Truth. Michel Foucault 1926-2026.",
+      "field": "phil",
+      "type": "Conference",
+      "deadline": "",
+      "deadline_auto": false,
+      "event_dates": "January 21, 2027 - January 22, 2027",
+      "place": "Unknown",
+      "url": "https://philevents.org/event/show/152269",
+      "tags": [
+        "history of Western philosophy",
+        "philosophical traditions"
+      ],
+      "note": "Venue: Unknown Born on 15 October 1926, Michel Foucault would be 100 years old today. An eclectic scholar and controversial figure on the French cultural scene, Foucault delivered his final lecture at the Collège de France in 1984…",
+      "source": "philevents",
+      "source_keys": [
+        "philevents:626",
+        "philevents:622"
+      ]
+    },
+    {
+      "id": "60536ac45afb93d4",
+      "title": "The Race, Politics, and Ethics Workshop",
+      "field": "phil",
+      "type": "Workshop",
+      "deadline": "",
+      "deadline_auto": false,
+      "event_dates": "June 3, 2027 - June 6, 2027",
+      "place": "University of Michigan Law School",
+      "url": "https://philevents.org/event/show/156925",
+      "tags": [
+        "gender/race/sexuality",
+        "philosophy of law"
+      ],
+      "note": "Venue: University of Michigan Law School We are delighted to announce a call for papers at the third meeting of The Race, Politics, and Ethics (RPE) Workshop sponsored by the University of Michigan Law School. The meeting will take place…",
+      "source": "philevents",
+      "source_keys": [
+        "philevents:640",
+        "philevents:600"
+      ]
+    },
+    {
+      "id": "8811991bf172ff0a",
+      "title": "The Truth of Contradiction: Rethinking the Absolute with Gregory S. Moss",
+      "field": "phil",
+      "type": "Conference",
+      "deadline": "",
+      "deadline_auto": false,
+      "event_dates": "Tomorrow",
+      "place": "Unknown",
+      "url": "https://philevents.org/event/show/156437",
+      "tags": [
+        "metaphysics and epistemology",
+        "philosophical traditions"
+      ],
+      "note": "Venue: Unknown Speakers at this event: Gregory S. Moss (Chinese University of Hong Kong) S e m i n a r d e s c r i p t i o n What is Absolute Truth? How can Absolute Knowledge be achieved? In the Western tradition, truth has long been…",
+      "source": "philevents",
+      "source_keys": [
+        "philevents:573",
+        "philevents:622"
+      ]
+    },
+    {
+      "id": "3031b4296d8e2b1b",
+      "title": "Thomas Carlyle and the Twenty-First Century: Reexamining Carlyle Amid Political, Economic, Technological, and Religious Change",
+      "field": "phil",
+      "type": "Conference",
+      "deadline": "",
+      "deadline_auto": false,
+      "event_dates": "January 10, 2027",
+      "place": "",
+      "url": "https://philevents.org/event/show/154877",
+      "tags": [
+        "history of Western philosophy",
+        "philosophical traditions",
+        "social and political"
+      ],
+      "note": "Carlyle Conference Call for Papers Thomas Carlyle and the Twenty-First Century Reexamining Carlyle Amid Political, Economic, Technological, and Religious Change University of New Hampshire May 28–29, 2027 Nearly a decade has passed since…",
+      "source": "philevents",
+      "source_keys": [
+        "philevents:626",
+        "philevents:622",
+        "philevents:613"
+      ]
+    },
+    {
+      "id": "e4acf34bde39f5ca",
+      "title": "UNSW Corporate Finance Workshop",
+      "field": "econ",
+      "type": "Workshop",
+      "deadline": "",
+      "deadline_auto": false,
+      "event_dates": "2027-06-15 - 2027-06-16",
+      "place": "Arden Street, Coogee, Eastern Suburbs, Sydney, New South Wales, 2034, Australia - Coogee Surf Life Saving Club, Sydney, Australia",
+      "url": "https://sites.google.com/view/unswcorpfinworkshop",
+      "tags": [],
+      "note": "Organised by UNSW Sydney, School of Banking and Finance. Deadline not listed",
+      "source": "econbiz",
+      "source_keys": [
+        "econbiz:2027"
+      ]
+    },
+    {
+      "id": "f3e121fa2c3c7a8e",
+      "title": "Utah Winter Business Economics Conference 2027",
+      "field": "econ",
+      "type": "Conference",
+      "deadline": "",
+      "deadline_auto": false,
+      "event_dates": "2027-02-25 - 2027-02-27",
+      "place": "Snowbird, United States",
+      "url": "https://marriner.eccles.utah.edu/utah-winter-economics-conference/",
+      "tags": [
+        "Business Economics"
+      ],
+      "note": "Organised by Marriner S. Eccles Institute of Economics and Quantitative Analysis at the David Eccles School of Business, Salt Lake City, USA. Deadline not listed",
+      "source": "econbiz",
+      "source_keys": [
+        "econbiz:2027"
+      ]
+    },
+    {
+      "id": "d211e3316b63d2aa",
+      "title": "Verein für Socialpolitik - VfS - Jahrestagung 2027",
+      "field": "econ",
+      "type": "Conference",
+      "deadline": "",
+      "deadline_auto": false,
+      "event_dates": "2027-09-26 - 2027-09-29",
+      "place": "AStA Uni Hannover, 1, Welfengarten, Nordstadt, North, Hanover, Region Hannover, Lower Saxony, 30167, Germany",
+      "url": "https://www.socialpolitik.de/de/termin/annual-conference-2027",
+      "tags": [],
+      "note": "Organised by VfS Verein für Socialpolitik; Universität Hannover. Deadline not listed",
+      "source": "econbiz",
+      "source_keys": [
+        "econbiz:2027"
+      ]
+    },
+    {
+      "id": "369a955bf0dc888c",
+      "title": "Zicklin Center Workshop in Normative Business Ethics",
+      "field": "phil",
+      "type": "Workshop",
+      "deadline": "",
+      "deadline_auto": false,
+      "event_dates": "September 25, 2026 - April 16, 2027",
+      "place": "3730 Walnut Street",
+      "url": "https://philevents.org/event/show/150221",
+      "tags": [
+        "value theory",
+        "social and political",
+        "applied ethics"
+      ],
+      "note": "Venue: 3730 Walnut Street Call for Abstracts for The Zicklin Center Normative Business Ethics Workshop Series Over the 2026-2027 academic year, the Zicklin Center for Governance and Business Ethics at the Wharton School, University of…",
+      "source": "philevents",
+      "source_keys": [
+        "philevents:601",
+        "philevents:613",
+        "philevents:608"
+      ]
+    }
+  ]
 }
