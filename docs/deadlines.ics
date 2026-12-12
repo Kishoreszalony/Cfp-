@@ -6,20 +6,6 @@ METHOD:PUBLISH
 X-WR-CALNAME:CFP desk deadlines
 X-WR-CALDESC:Upcoming call for papers deadlines in Philosophy and Economics
 BEGIN:VEVENT
-UID:06d4703e6b315a1d@cfp-desk
-DTSTAMP:20261211T000000Z
-DTSTART;VALUE=DATE:20261211
-DTEND;VALUE=DATE:20261212
-SUMMARY:2027 Philosophy of Social Science Roundtable [CFP]
-DESCRIPTION:Philosophy — Conference\nEvent dates: Today\nWe welcome exten
- ded abstracts (between 600-1200 words) for papers on any topic in the phil
- osophy of the social sciences\, especially those that allow interdisciplin
- ary research connections and that are consequential for practicing social
- …\nDeadline read automatically\; confirm on the call.\nCall: https://phi
- levents.org/event/show/153357
-URL:https://philevents.org/event/show/153357
-END:VEVENT
-BEGIN:VEVENT
 UID:b4d4726bd85641e9@cfp-desk
 DTSTAMP:20261213T000000Z
 DTSTART;VALUE=DATE:20261213
@@ -377,6 +363,36 @@ DESCRIPTION:Philosophy — Conference\nEvent dates: December 20\, 2026\nPub
  ccess · Biannual The…\nDeadline read automatically\; confirm on the cal
  l.\nCall: https://philevents.org/event/show/153269
 URL:https://philevents.org/event/show/153269
+END:VEVENT
+BEGIN:VEVENT
+UID:21d3f96fedc45a2b@cfp-desk
+DTSTAMP:20261224T000000Z
+DTSTART;VALUE=DATE:20261224
+DTEND;VALUE=DATE:20261225
+SUMMARY:null [CFP]
+DESCRIPTION:Philosophy — Conference\nEvent dates: December 24\, 2026\nPub
+ lication Name: Qualia Structure Summer School 2027 (Call for Applications)
+  The Qualia Structure Summer School 2027 is a two-week intensive program o
+ n the structure of consciousness\, hosted by the Embodied Cognitive Scienc
+ e Unit (ECSU)…\nDeadline read automatically\; confirm on the call.\nCall
+ : https://philevents.org/event/show/157469
+URL:https://philevents.org/event/show/157469
+END:VEVENT
+BEGIN:VEVENT
+UID:55d54431b5de73b0@cfp-desk
+DTSTAMP:20261225T000000Z
+DTSTART;VALUE=DATE:20261225
+DTEND;VALUE=DATE:20261226
+SUMMARY:Humor’s Contemporary Sociopolitical Help and Harm [CFP]
+DESCRIPTION:Philosophy — Conference\nEvent dates: January 8\, 2027 - Janu
+ ary 10\, 2027\nPlace: Daewoo Hall Annex\nVenue: Daewoo Hall Annex Internat
+ ional Conference suoported by the UIC Veritas Research Center Humor’s Co
+ ntemporary Sociopolitical Help and Harm __________________________________
+ ________________________________ Date: January 8 (Fri)\, 9…\nDeadline re
+ ad automatically\; confirm on the call.\nCall: https://philevents.org/even
+ t/show/155869
+LOCATION:Daewoo Hall Annex
+URL:https://philevents.org/event/show/155869
 END:VEVENT
 BEGIN:VEVENT
 UID:e1a1ffb816e3ea65@cfp-desk
@@ -800,6 +816,20 @@ DESCRIPTION:Philosophy — Workshop\nEvent dates: January 8\, 2027\nLPW is
 URL:https://philevents.org/event/show/152997
 END:VEVENT
 BEGIN:VEVENT
+UID:3ec0a7aba1e6569f@cfp-desk
+DTSTAMP:20270108T000000Z
+DTSTART;VALUE=DATE:20270108
+DTEND;VALUE=DATE:20270109
+SUMMARY:New Directions in Philosophy\, Politics\, and Economics [CFP]
+DESCRIPTION:Philosophy — Conference\nEvent dates: May 14\, 2027\nThe orga
+ nizers invite submissions by early career assistant professors\, postdocto
+ ral scholars\, and graduate students working at the intersection of philos
+ ophy\, politics\, and economics\, and the broader set of disciplines contr
+ ibuting to…\nDeadline read automatically\; confirm on the call.\nCall: h
+ ttps://philevents.org/event/show/157441
+URL:https://philevents.org/event/show/157441
+END:VEVENT
+BEGIN:VEVENT
 UID:2c311f4ec50c41b0@cfp-desk
 DTSTAMP:20270110T000000Z
 DTSTART;VALUE=DATE:20270110
@@ -1081,6 +1111,20 @@ DESCRIPTION:Philosophy — Conference\nEvent dates: January 15\, 2027\nPubl
 URL:https://philevents.org/event/show/156897
 END:VEVENT
 BEGIN:VEVENT
+UID:c40b6f71af7add9d@cfp-desk
+DTSTAMP:20270115T000000Z
+DTSTART;VALUE=DATE:20270115
+DTEND;VALUE=DATE:20270116
+SUMMARY:Political Theory North - 10-11 June 2027 [CFP]
+DESCRIPTION:Philosophy — Conference\nEvent dates: January 15\, 2027\nPoli
+ tical Theory North Conference Political Theory North invites submissions f
+ or its inaugural summer conference\, which aims to bring together politica
+ l theorists from across the UK and beyond in the North East of England. Th
+ e conference…\nDeadline read automatically\; confirm on the call.\nCall:
+  https://philevents.org/event/show/157429
+URL:https://philevents.org/event/show/157429
+END:VEVENT
+BEGIN:VEVENT
 UID:af338f470b800fcb@cfp-desk
 DTSTAMP:20270115T000000Z
 DTSTART;VALUE=DATE:20270115
@@ -1241,6 +1285,35 @@ DESCRIPTION:Philosophy — Conference\nEvent dates: January 18\, 2027\nPlac
  ents.org/event/show/156625
 LOCATION:University of Vienna\, Department of Philosophy
 URL:https://philevents.org/event/show/156625
+END:VEVENT
+BEGIN:VEVENT
+UID:dd623d1b295e7d74@cfp-desk
+DTSTAMP:20270120T000000Z
+DTSTART;VALUE=DATE:20270120
+DTEND;VALUE=DATE:20270121
+SUMMARY:20th Information Ethics Roundtable [CFP]
+DESCRIPTION:Philosophy — Conference\nEvent dates: January 20\, 2027\nPlea
+ se see full and updated details at https://blogs.uoregon.edu/ier2027/cfp/.
+  Key dates: Submissions due (papers/panels) : January 20\, 2027 by 11:59 P
+ M (Pacific Time). Notification of acceptance : February 12\, 2017. Full wo
+ rkshop paper…\nDeadline read automatically\; confirm on the call.\nCall:
+  https://philevents.org/event/show/157269
+URL:https://philevents.org/event/show/157269
+END:VEVENT
+BEGIN:VEVENT
+UID:01fdef8ab53a8949@cfp-desk
+DTSTAMP:20270120T000000Z
+DTSTART;VALUE=DATE:20270120
+DTEND;VALUE=DATE:20270121
+SUMMARY:Classifying the Mind: Ontological\, Epistemological\, and Methodolo
+ gical Issues in the Sciences of the Mind [CFP]
+DESCRIPTION:Philosophy — Conference\nEvent dates: January 20\, 2027\nClas
+ sifying the Mind: Ontological\, Epistemological\, and Methodological Issue
+ s in the Sciences of the Mind International hybrid conference\, 8–11 Apr
+ il 2027\, Faculty of Philosophy\, University of Bucharest (Romania) & onli
+ ne. The sciences of…\nDeadline read automatically\; confirm on the call.
+ \nCall: https://philevents.org/event/show/156809
+URL:https://philevents.org/event/show/156809
 END:VEVENT
 BEGIN:VEVENT
 UID:31e3ecef7370af5b@cfp-desk
@@ -1430,6 +1503,49 @@ DESCRIPTION:Philosophy — Workshop\nEvent dates: January 31\, 2027\nThe 20
  University)…\nDeadline read automatically\; confirm on the call.\nCall: 
  https://philevents.org/event/show/155753
 URL:https://philevents.org/event/show/155753
+END:VEVENT
+BEGIN:VEVENT
+UID:93f3db3babf73d92@cfp-desk
+DTSTAMP:20270131T000000Z
+DTSTART;VALUE=DATE:20270131
+DTEND;VALUE=DATE:20270201
+SUMMARY:Tolerance: Between Right and Virtue [CFP]
+DESCRIPTION:Philosophy — Conference\nEvent dates: January 31\, 2027\nDear
+  colleagues\, We now invite submissions for the upcoming Workshop “Toler
+ ance: Between Right and Virtue” \, to be held in Stuttgart\, Germany\, o
+ n May 14–15\, 2027 . The costs of accommodation will be covered\, and tr
+ avel expenses will be…\nDeadline read automatically\; confirm on the cal
+ l.\nCall: https://philevents.org/event/show/157477
+URL:https://philevents.org/event/show/157477
+END:VEVENT
+BEGIN:VEVENT
+UID:7a06cb8804e42242@cfp-desk
+DTSTAMP:20270201T000000Z
+DTSTART;VALUE=DATE:20270201
+DTEND;VALUE=DATE:20270202
+SUMMARY:2027 Berkeley Graduate Conference in Political Theory [CFP]
+DESCRIPTION:Philosophy — Conference\nEvent dates: February 1\, 2027\nWe a
+ re pleased to announce that the 2027 Berkeley Graduate Conference in Polit
+ ical Theory will be held in person on Saturday\, April 24th\, 2027\, at th
+ e University of California\, Berkeley. We welcome submissions from graduat
+ e students…\nDeadline read automatically\; confirm on the call.\nCall: h
+ ttps://philevents.org/event/show/157453
+URL:https://philevents.org/event/show/157453
+END:VEVENT
+BEGIN:VEVENT
+UID:24fd2d03ab283d89@cfp-desk
+DTSTAMP:20270201T000000Z
+DTSTART;VALUE=DATE:20270201
+DTEND;VALUE=DATE:20270202
+SUMMARY:2027 Berkeley Graduate Conference in Political Theory [CFP]
+DESCRIPTION:Philosophy — Conference\nEvent dates: April 24\, 2027\nPlace:
+  Social Sciences Building\nVenue: Social Sciences Building We are pleased 
+ to announce that the 2027 Berkeley Graduate Conference in Political Theory
+  will be held in person on Saturday\, April 24th\, 2027\, at the Universit
+ y of California\, Berkeley. We welcome…\nDeadline read automatically\; c
+ onfirm on the call.\nCall: https://philevents.org/event/show/157449
+LOCATION:Social Sciences Building
+URL:https://philevents.org/event/show/157449
 END:VEVENT
 BEGIN:VEVENT
 UID:ad5405d6ceee1148@cfp-desk

@@ -1,27 +1,8 @@
 {
-  "last_updated": "2026-12-11T15:32:32Z",
+  "last_updated": "2026-12-12T14:58:36Z",
   "failed_sources": [],
-  "item_count": 191,
+  "item_count": 196,
   "items": [
-    {
-      "id": "06d4703e6b315a1d",
-      "title": "2027 Philosophy of Social Science Roundtable",
-      "field": "phil",
-      "type": "Conference",
-      "deadline": "2026-12-11",
-      "deadline_auto": true,
-      "event_dates": "Today",
-      "place": "",
-      "url": "https://philevents.org/event/show/153357",
-      "tags": [
-        "science/logic/mathematics"
-      ],
-      "note": "We welcome extended abstracts (between 600-1200 words) for papers on any topic in the philosophy of the social sciences, especially those that allow interdisciplinary research connections and that are consequential for practicing social…",
-      "source": "philevents",
-      "source_keys": [
-        "philevents:631"
-      ]
-    },
     {
       "id": "b4d4726bd85641e9",
       "title": "Disclosure in Thought and Action Philosophical Perspectives on Political Narration and Democratic Prefiguration",
@@ -524,6 +505,44 @@
         "philevents:631",
         "philevents:613",
         "philevents:600"
+      ]
+    },
+    {
+      "id": "21d3f96fedc45a2b",
+      "title": "null",
+      "field": "phil",
+      "type": "Conference",
+      "deadline": "2026-12-24",
+      "deadline_auto": true,
+      "event_dates": "December 24, 2026",
+      "place": "",
+      "url": "https://philevents.org/event/show/157469",
+      "tags": [
+        "metaphysics and epistemology"
+      ],
+      "note": "Publication Name: Qualia Structure Summer School 2027 (Call for Applications) The Qualia Structure Summer School 2027 is a two-week intensive program on the structure of consciousness, hosted by the Embodied Cognitive Science Unit (ECSU)…",
+      "source": "philevents",
+      "source_keys": [
+        "philevents:573"
+      ]
+    },
+    {
+      "id": "55d54431b5de73b0",
+      "title": "Humor’s Contemporary Sociopolitical Help and Harm",
+      "field": "phil",
+      "type": "Conference",
+      "deadline": "2026-12-25",
+      "deadline_auto": true,
+      "event_dates": "January 8, 2027 - January 10, 2027",
+      "place": "Daewoo Hall Annex",
+      "url": "https://philevents.org/event/show/155869",
+      "tags": [
+        "value theory"
+      ],
+      "note": "Venue: Daewoo Hall Annex International Conference suoported by the UIC Veritas Research Center Humor’s Contemporary Sociopolitical Help and Harm __________________________________________________________________ Date: January 8 (Fri), 9…",
+      "source": "philevents",
+      "source_keys": [
+        "philevents:601"
       ]
     },
     {
@@ -1076,6 +1095,7 @@
       "url": "https://philevents.org/event/show/155173",
       "tags": [
         "metaphysics and epistemology",
+        "value theory",
         "social and political",
         "gender/race/sexuality"
       ],
@@ -1083,6 +1103,7 @@
       "source": "philevents",
       "source_keys": [
         "philevents:573",
+        "philevents:601",
         "philevents:613",
         "philevents:640"
       ]
@@ -1117,9 +1138,30 @@
       "place": "",
       "url": "https://philevents.org/event/show/152997",
       "tags": [
+        "value theory",
         "philosophy of law"
       ],
       "note": "LPW is an annual pre-read workshop designed to foster reflection on the nature of law and the philosophical issues underlying its different areas. Our aim is to promote work that connects legal philosophy with other branches of philosophy…",
+      "source": "philevents",
+      "source_keys": [
+        "philevents:601",
+        "philevents:600"
+      ]
+    },
+    {
+      "id": "3ec0a7aba1e6569f",
+      "title": "New Directions in Philosophy, Politics, and Economics",
+      "field": "phil",
+      "type": "Conference",
+      "deadline": "2027-01-08",
+      "deadline_auto": true,
+      "event_dates": "May 14, 2027",
+      "place": "",
+      "url": "https://philevents.org/event/show/157441",
+      "tags": [
+        "philosophy of law"
+      ],
+      "note": "The organizers invite submissions by early career assistant professors, postdoctoral scholars, and graduate students working at the intersection of philosophy, politics, and economics, and the broader set of disciplines contributing to…",
       "source": "philevents",
       "source_keys": [
         "philevents:600"
@@ -1157,6 +1199,7 @@
       "place": "",
       "url": "https://philevents.org/event/show/156733",
       "tags": [
+        "value theory",
         "philosophical traditions",
         "social and political",
         "gender/race/sexuality",
@@ -1165,6 +1208,7 @@
       "note": "Today, as so-called 'gender ideology' has become the focal point of resurgent far-right and fascist political projects around the world, queer and trans people have found themselves as one of the main embodied vehicles through which…",
       "source": "philevents",
       "source_keys": [
+        "philevents:601",
         "philevents:622",
         "philevents:613",
         "philevents:640",
@@ -1333,12 +1377,14 @@
       "place": "",
       "url": "https://philevents.org/event/show/157173",
       "tags": [
+        "metaphysics and epistemology",
         "science/logic/mathematics",
         "applied ethics"
       ],
       "note": "Call for Papers AI and Philosophy Philosophers Reflecting on AI LSU New Orleans April 8–9, 2027 The Department of History and Philosophy at LSU New Orleans invites submissions for its upcoming conference, AI and Philosophy. This is a…",
       "source": "philevents",
       "source_keys": [
+        "philevents:573",
         "philevents:631",
         "philevents:608"
       ]
@@ -1522,6 +1568,25 @@
       "source_keys": [
         "philevents:622",
         "philevents:581"
+      ]
+    },
+    {
+      "id": "c40b6f71af7add9d",
+      "title": "Political Theory North - 10-11 June 2027",
+      "field": "phil",
+      "type": "Conference",
+      "deadline": "2027-01-15",
+      "deadline_auto": true,
+      "event_dates": "January 15, 2027",
+      "place": "",
+      "url": "https://philevents.org/event/show/157429",
+      "tags": [
+        "social and political"
+      ],
+      "note": "Political Theory North Conference Political Theory North invites submissions for its inaugural summer conference, which aims to bring together political theorists from across the UK and beyond in the North East of England. The conference…",
+      "source": "philevents",
+      "source_keys": [
+        "philevents:613"
       ]
     },
     {
@@ -1742,6 +1807,44 @@
         "science/logic/mathematics"
       ],
       "note": "Call for Abstracts - 2027 Bi-Annual Meeting of the International Frege Society Dates: July 14-16, 2027 Location: University of Vienna, Department of Philosophy Submission deadline: January 18, 2027 The International Frege Society (IFS) is…",
+      "source": "philevents",
+      "source_keys": [
+        "philevents:631"
+      ]
+    },
+    {
+      "id": "dd623d1b295e7d74",
+      "title": "20th Information Ethics Roundtable",
+      "field": "phil",
+      "type": "Conference",
+      "deadline": "2027-01-20",
+      "deadline_auto": true,
+      "event_dates": "January 20, 2027",
+      "place": "",
+      "url": "https://philevents.org/event/show/157269",
+      "tags": [
+        "science/logic/mathematics"
+      ],
+      "note": "Please see full and updated details at https://blogs.uoregon.edu/ier2027/cfp/. Key dates: Submissions due (papers/panels) : January 20, 2027 by 11:59 PM (Pacific Time). Notification of acceptance : February 12, 2017. Full workshop paper…",
+      "source": "philevents",
+      "source_keys": [
+        "philevents:631"
+      ]
+    },
+    {
+      "id": "01fdef8ab53a8949",
+      "title": "Classifying the Mind: Ontological, Epistemological, and Methodological Issues in the Sciences of the Mind",
+      "field": "phil",
+      "type": "Conference",
+      "deadline": "2027-01-20",
+      "deadline_auto": true,
+      "event_dates": "January 20, 2027",
+      "place": "",
+      "url": "https://philevents.org/event/show/156809",
+      "tags": [
+        "science/logic/mathematics"
+      ],
+      "note": "Classifying the Mind: Ontological, Epistemological, and Methodological Issues in the Sciences of the Mind International hybrid conference, 8–11 April 2027, Faculty of Philosophy, University of Bucharest (Romania) & online. The sciences of…",
       "source": "philevents",
       "source_keys": [
         "philevents:631"
@@ -2008,6 +2111,65 @@
       "source": "philevents",
       "source_keys": [
         "philevents:613"
+      ]
+    },
+    {
+      "id": "93f3db3babf73d92",
+      "title": "Tolerance: Between Right and Virtue",
+      "field": "phil",
+      "type": "Conference",
+      "deadline": "2027-01-31",
+      "deadline_auto": true,
+      "event_dates": "January 31, 2027",
+      "place": "",
+      "url": "https://philevents.org/event/show/157477",
+      "tags": [
+        "social and political"
+      ],
+      "note": "Dear colleagues, We now invite submissions for the upcoming Workshop “Tolerance: Between Right and Virtue” , to be held in Stuttgart, Germany, on May 14–15, 2027 . The costs of accommodation will be covered, and travel expenses will be…",
+      "source": "philevents",
+      "source_keys": [
+        "philevents:613"
+      ]
+    },
+    {
+      "id": "7a06cb8804e42242",
+      "title": "2027 Berkeley Graduate Conference in Political Theory",
+      "field": "phil",
+      "type": "Conference",
+      "deadline": "2027-02-01",
+      "deadline_auto": true,
+      "event_dates": "February 1, 2027",
+      "place": "",
+      "url": "https://philevents.org/event/show/157453",
+      "tags": [
+        "social and political",
+        "philosophy of law"
+      ],
+      "note": "We are pleased to announce that the 2027 Berkeley Graduate Conference in Political Theory will be held in person on Saturday, April 24th, 2027, at the University of California, Berkeley. We welcome submissions from graduate students…",
+      "source": "philevents",
+      "source_keys": [
+        "philevents:613",
+        "philevents:600"
+      ]
+    },
+    {
+      "id": "24fd2d03ab283d89",
+      "title": "2027 Berkeley Graduate Conference in Political Theory",
+      "field": "phil",
+      "type": "Conference",
+      "deadline": "2027-02-01",
+      "deadline_auto": true,
+      "event_dates": "April 24, 2027",
+      "place": "Social Sciences Building",
+      "url": "https://philevents.org/event/show/157449",
+      "tags": [
+        "philosophy of law"
+      ],
+      "note": "Venue: Social Sciences Building We are pleased to announce that the 2027 Berkeley Graduate Conference in Political Theory will be held in person on Saturday, April 24th, 2027, at the University of California, Berkeley. We welcome…",
+      "source": "philevents",
+      "source_keys": [
+        "philevents:600"
       ]
     },
     {
@@ -3060,23 +3222,6 @@
       ]
     },
     {
-      "id": "ff7b3b81d19b51d7",
-      "title": "Compliance and Strategy in International Banking Conference",
-      "field": "econ",
-      "type": "Conference",
-      "deadline": "",
-      "deadline_auto": false,
-      "event_dates": "2026-12-10 - 2026-12-11",
-      "place": "Facoltà di Economia, 9, Via del Castro Laurenziano, Nomentano, Municipio Roma II, Rome, Roma Capitale, Lazio, 00161, Italy - Faculty of Economics – Sapienza University of Rome",
-      "url": "https://www.complianceandstrategyinbanking.eu/",
-      "tags": [],
-      "note": "Organised by Sapienza University of Rome; LUISS University. Deadline not listed",
-      "source": "econbiz",
-      "source_keys": [
-        "econbiz:2026"
-      ]
-    },
-    {
       "id": "eb30597b87427275",
       "title": "Continuous Assurance for Agentic Digital Twins",
       "field": "phil",
@@ -3087,12 +3232,14 @@
       "place": "",
       "url": "https://philevents.org/event/show/156605",
       "tags": [
+        "value theory",
         "science/logic/mathematics",
         "applied ethics"
       ],
       "note": "Digital twins are increasingly used to support decisions in safety-critical settings, such as air traffic control, and some now include AI agents that recommend or take actions within the twin. These systems change after they are…",
       "source": "philevents",
       "source_keys": [
+        "philevents:601",
         "philevents:631",
         "philevents:608"
       ]
@@ -3308,23 +3455,6 @@
       "source": "econbiz",
       "source_keys": [
         "econbiz:2027"
-      ]
-    },
-    {
-      "id": "709c390980626e81",
-      "title": "Inaugural IZA@LISER Conference in Labour Economics",
-      "field": "econ",
-      "type": "Conference",
-      "deadline": "",
-      "deadline_auto": false,
-      "event_dates": "2026-12-10 - 2026-12-11",
-      "place": "Centre culturel de rencontre Abbaye de Neumünster, Parvis de l'Abbaye, Grund, Luxembourg, Canton Luxembourg, 2427, Luxembourg - Grund, Luxembourg",
-      "url": "https://www.liser.lu/events/IZAatLISER2026",
-      "tags": [],
-      "note": "Organised by Luxembourg Institute of Socio-Economic Research (LISER). Deadline not listed",
-      "source": "econbiz",
-      "source_keys": [
-        "econbiz:2026"
       ]
     },
     {
@@ -3694,27 +3824,6 @@
       "source_keys": [
         "philevents:640",
         "philevents:600"
-      ]
-    },
-    {
-      "id": "8811991bf172ff0a",
-      "title": "The Truth of Contradiction: Rethinking the Absolute with Gregory S. Moss",
-      "field": "phil",
-      "type": "Conference",
-      "deadline": "",
-      "deadline_auto": false,
-      "event_dates": "Tomorrow",
-      "place": "Unknown",
-      "url": "https://philevents.org/event/show/156437",
-      "tags": [
-        "metaphysics and epistemology",
-        "philosophical traditions"
-      ],
-      "note": "Venue: Unknown Speakers at this event: Gregory S. Moss (Chinese University of Hong Kong) S e m i n a r d e s c r i p t i o n What is Absolute Truth? How can Absolute Knowledge be achieved? In the Western tradition, truth has long been…",
-      "source": "philevents",
-      "source_keys": [
-        "philevents:573",
-        "philevents:622"
       ]
     },
     {
