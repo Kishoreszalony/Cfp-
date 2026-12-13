@@ -29,12 +29,12 @@ DTSTART;VALUE=DATE:20261214
 DTEND;VALUE=DATE:20261215
 SUMMARY:Doing the Sciences of the Democracies: Evidences\, Interlocutors\, 
  and Standpoints [CFP]
-DESCRIPTION:Philosophy — Conference\nEvent dates: December 14\, 2026\nThe
-  ECPR research network The Sciences of the Democracies is calling for pape
- rs for our workshop\, titled “ Doing the Sciences of the Democracies: Ev
- idences\, Interlocutors\, and Standpoints ” for ECPR Joint Sessions of W
- orkshops at the…\nDeadline read automatically\; confirm on the call.\nCa
- ll: https://philevents.org/event/show/156529
+DESCRIPTION:Philosophy — Conference\nEvent dates: Tomorrow\nThe ECPR rese
+ arch network The Sciences of the Democracies is calling for papers for our
+  workshop\, titled “ Doing the Sciences of the Democracies: Evidences\, 
+ Interlocutors\, and Standpoints ” for ECPR Joint Sessions of Workshops a
+ t the…\nDeadline read automatically\; confirm on the call.\nCall: https:
+ //philevents.org/event/show/156529
 URL:https://philevents.org/event/show/156529
 END:VEVENT
 BEGIN:VEVENT
@@ -43,12 +43,12 @@ DTSTAMP:20261214T000000Z
 DTSTART;VALUE=DATE:20261214
 DTEND;VALUE=DATE:20261215
 SUMMARY:null [CFP]
-DESCRIPTION:Philosophy — Conference\nEvent dates: December 14\, 2026\nPub
- lication Name: Call for papers: Kinds of Intelligence Online Graduate Conf
- erence Call for papers: Kinds of Intelligence Online Graduate Conference (
- Saturday\, February 20\, 2027) The Kinds of Intelligence conference invite
- s…\nDeadline read automatically\; confirm on the call.\nCall: https://ph
- ilevents.org/event/show/155021
+DESCRIPTION:Philosophy — Conference\nEvent dates: Tomorrow\nPublication N
+ ame: Call for papers: Kinds of Intelligence Online Graduate Conference Cal
+ l for papers: Kinds of Intelligence Online Graduate Conference (Saturday\,
+  February 20\, 2027) The Kinds of Intelligence conference invites…\nDead
+ line read automatically\; confirm on the call.\nCall: https://philevents.o
+ rg/event/show/155021
 URL:https://philevents.org/event/show/155021
 END:VEVENT
 BEGIN:VEVENT
@@ -1287,20 +1287,6 @@ LOCATION:University of Vienna\, Department of Philosophy
 URL:https://philevents.org/event/show/156625
 END:VEVENT
 BEGIN:VEVENT
-UID:dd623d1b295e7d74@cfp-desk
-DTSTAMP:20270120T000000Z
-DTSTART;VALUE=DATE:20270120
-DTEND;VALUE=DATE:20270121
-SUMMARY:20th Information Ethics Roundtable [CFP]
-DESCRIPTION:Philosophy — Conference\nEvent dates: January 20\, 2027\nPlea
- se see full and updated details at https://blogs.uoregon.edu/ier2027/cfp/.
-  Key dates: Submissions due (papers/panels) : January 20\, 2027 by 11:59 P
- M (Pacific Time). Notification of acceptance : February 12\, 2017. Full wo
- rkshop paper…\nDeadline read automatically\; confirm on the call.\nCall:
-  https://philevents.org/event/show/157269
-URL:https://philevents.org/event/show/157269
-END:VEVENT
-BEGIN:VEVENT
 UID:01fdef8ab53a8949@cfp-desk
 DTSTAMP:20270120T000000Z
 DTSTART;VALUE=DATE:20270120
@@ -1548,20 +1534,6 @@ LOCATION:Social Sciences Building
 URL:https://philevents.org/event/show/157449
 END:VEVENT
 BEGIN:VEVENT
-UID:ad5405d6ceee1148@cfp-desk
-DTSTAMP:20270201T000000Z
-DTSTART;VALUE=DATE:20270201
-DTEND;VALUE=DATE:20270202
-SUMMARY:null [CFP]
-DESCRIPTION:Philosophy — Conference\nEvent dates: February 1\, 2027\nPubl
- ication Name: Brill’s Companion to Simone Weil’s Reception of Classica
- l Antiquity Project Overview Despite the recent resurgence of interest in 
- the philosophy of Simone Weil\, there has been no determined effort to exa
- mine the full…\nDeadline read automatically\; confirm on the call.\nCall
- : https://philevents.org/event/show/152749
-URL:https://philevents.org/event/show/152749
-END:VEVENT
-BEGIN:VEVENT
 UID:958719c879672934@cfp-desk
 DTSTAMP:20270201T000000Z
 DTSTART;VALUE=DATE:20270201
@@ -1574,6 +1546,20 @@ DESCRIPTION:Philosophy — Conference\nEvent dates: February 1\, 2027\nPubl
  sions\, indignation…\nDeadline read automatically\; confirm on the call.
  \nCall: https://philevents.org/event/show/151765
 URL:https://philevents.org/event/show/151765
+END:VEVENT
+BEGIN:VEVENT
+UID:ad5405d6ceee1148@cfp-desk
+DTSTAMP:20270201T000000Z
+DTSTART;VALUE=DATE:20270201
+DTEND;VALUE=DATE:20270202
+SUMMARY:null [CFP]
+DESCRIPTION:Philosophy — Conference\nEvent dates: February 1\, 2027\nPubl
+ ication Name: Brill’s Companion to Simone Weil’s Reception of Classica
+ l Antiquity Project Overview Despite the recent resurgence of interest in 
+ the philosophy of Simone Weil\, there has been no determined effort to exa
+ mine the full…\nDeadline read automatically\; confirm on the call.\nCall
+ : https://philevents.org/event/show/152749
+URL:https://philevents.org/event/show/152749
 END:VEVENT
 BEGIN:VEVENT
 UID:461201727d63ce0b@cfp-desk

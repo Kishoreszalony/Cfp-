@@ -1,7 +1,7 @@
 {
-  "last_updated": "2026-12-12T14:58:36Z",
+  "last_updated": "2026-12-13T13:43:03Z",
   "failed_sources": [],
-  "item_count": 196,
+  "item_count": 194,
   "items": [
     {
       "id": "b4d4726bd85641e9",
@@ -31,7 +31,7 @@
       "type": "Conference",
       "deadline": "2026-12-14",
       "deadline_auto": true,
-      "event_dates": "December 14, 2026",
+      "event_dates": "Tomorrow",
       "place": "",
       "url": "https://philevents.org/event/show/156529",
       "tags": [
@@ -52,7 +52,7 @@
       "type": "Conference",
       "deadline": "2026-12-14",
       "deadline_auto": true,
-      "event_dates": "December 14, 2026",
+      "event_dates": "Tomorrow",
       "place": "",
       "url": "https://philevents.org/event/show/155021",
       "tags": [
@@ -1333,13 +1333,11 @@
       "place": "",
       "url": "https://philevents.org/event/show/153901",
       "tags": [
-        "metaphysics and epistemology",
         "science/logic/mathematics"
       ],
       "note": "The 4th instalment of the Dimensions of Radical Embodiment Conference series will take place at the University of Bristol on 26-27th July 2027. The conference focuses on Radical Embodied Cognition, Ecological Psychology, and Enactivist…",
       "source": "philevents",
       "source_keys": [
-        "philevents:573",
         "philevents:631"
       ]
     },
@@ -1377,14 +1375,12 @@
       "place": "",
       "url": "https://philevents.org/event/show/157173",
       "tags": [
-        "metaphysics and epistemology",
         "science/logic/mathematics",
         "applied ethics"
       ],
       "note": "Call for Papers AI and Philosophy Philosophers Reflecting on AI LSU New Orleans April 8–9, 2027 The Department of History and Philosophy at LSU New Orleans invites submissions for its upcoming conference, AI and Philosophy. This is a…",
       "source": "philevents",
       "source_keys": [
-        "philevents:573",
         "philevents:631",
         "philevents:608"
       ]
@@ -1813,25 +1809,6 @@
       ]
     },
     {
-      "id": "dd623d1b295e7d74",
-      "title": "20th Information Ethics Roundtable",
-      "field": "phil",
-      "type": "Conference",
-      "deadline": "2027-01-20",
-      "deadline_auto": true,
-      "event_dates": "January 20, 2027",
-      "place": "",
-      "url": "https://philevents.org/event/show/157269",
-      "tags": [
-        "science/logic/mathematics"
-      ],
-      "note": "Please see full and updated details at https://blogs.uoregon.edu/ier2027/cfp/. Key dates: Submissions due (papers/panels) : January 20, 2027 by 11:59 PM (Pacific Time). Notification of acceptance : February 12, 2017. Full workshop paper…",
-      "source": "philevents",
-      "source_keys": [
-        "philevents:631"
-      ]
-    },
-    {
       "id": "01fdef8ab53a8949",
       "title": "Classifying the Mind: Ontological, Epistemological, and Methodological Issues in the Sciences of the Mind",
       "field": "phil",
@@ -2173,27 +2150,6 @@
       ]
     },
     {
-      "id": "ad5405d6ceee1148",
-      "title": "null",
-      "field": "phil",
-      "type": "Conference",
-      "deadline": "2027-02-01",
-      "deadline_auto": true,
-      "event_dates": "February 1, 2027",
-      "place": "",
-      "url": "https://philevents.org/event/show/152749",
-      "tags": [
-        "history of Western philosophy",
-        "philosophical traditions"
-      ],
-      "note": "Publication Name: Brill’s Companion to Simone Weil’s Reception of Classical Antiquity Project Overview Despite the recent resurgence of interest in the philosophy of Simone Weil, there has been no determined effort to examine the full…",
-      "source": "philevents",
-      "source_keys": [
-        "philevents:626",
-        "philevents:622"
-      ]
-    },
-    {
       "id": "958719c879672934",
       "title": "null",
       "field": "phil",
@@ -2208,6 +2164,27 @@
         "philosophical traditions"
       ],
       "note": "Publication Name: Ideas of Anger – Indignation, righteous anger, and resentment from the Renaissance to the Enlightenment Edited by Simone Guidi, Alice Orrù, Francesco Toto In the framework of the history of Western passions, indignation…",
+      "source": "philevents",
+      "source_keys": [
+        "philevents:626",
+        "philevents:622"
+      ]
+    },
+    {
+      "id": "ad5405d6ceee1148",
+      "title": "null",
+      "field": "phil",
+      "type": "Conference",
+      "deadline": "2027-02-01",
+      "deadline_auto": true,
+      "event_dates": "February 1, 2027",
+      "place": "",
+      "url": "https://philevents.org/event/show/152749",
+      "tags": [
+        "history of Western philosophy",
+        "philosophical traditions"
+      ],
+      "note": "Publication Name: Brill’s Companion to Simone Weil’s Reception of Classical Antiquity Project Overview Despite the recent resurgence of interest in the philosophy of Simone Weil, there has been no determined effort to examine the full…",
       "source": "philevents",
       "source_keys": [
         "philevents:626",
@@ -3090,26 +3067,6 @@
       ]
     },
     {
-      "id": "51057cfa8d9fbb15",
-      "title": "Asia-Pacific Conference on Economics and Finance ‘LIVE’",
-      "field": "econ",
-      "type": "Conference",
-      "deadline": "",
-      "deadline_auto": false,
-      "event_dates": "2026-12-10 - 2026-12-12",
-      "place": "Holiday Inn (Atrium), Outram Road, 317, Singapore, Singapore - online",
-      "url": "https://apef.ear.com.sg/",
-      "tags": [
-        "economics",
-        "finance"
-      ],
-      "note": "Organised by East Asia Research; Universiti Malaysia Sarawak (UNIMAS). Deadline not listed",
-      "source": "econbiz",
-      "source_keys": [
-        "econbiz:2026"
-      ]
-    },
-    {
       "id": "fcf548c408d63d1d",
       "title": "ASSA 2027 Annual Meeting of the American Economic Association",
       "field": "econ",
@@ -3458,6 +3415,25 @@
       ]
     },
     {
+      "id": "6aa9efe1e63460e0",
+      "title": "Inquiry Network WIP Talks (Spring 2027)",
+      "field": "phil",
+      "type": "Conference",
+      "deadline": "",
+      "deadline_auto": false,
+      "event_dates": "January 10, 2027",
+      "place": "",
+      "url": "https://philevents.org/event/show/157501",
+      "tags": [
+        "metaphysics and epistemology"
+      ],
+      "note": "The Inquiry Network WIP Talks feature presentations of work in progress related to inquiry, broadly understood. For example, presentations might discuss (but are not limited to): the epistemology of inquiry, the metaphysics of inquiry…",
+      "source": "philevents",
+      "source_keys": [
+        "philevents:573"
+      ]
+    },
+    {
       "id": "15e359b16e44b7a6",
       "title": "Ludwig Erhard ifo Conference on Understanding Economic Policy 2027",
       "field": "econ",
@@ -3500,7 +3476,7 @@
       "type": "Conference",
       "deadline": "",
       "deadline_auto": false,
-      "event_dates": "December 14, 2026",
+      "event_dates": "Tomorrow",
       "place": "",
       "url": "https://philevents.org/event/show/157277",
       "tags": [
@@ -3725,25 +3701,6 @@
       "source": "econbiz",
       "source_keys": [
         "econbiz:2027"
-      ]
-    },
-    {
-      "id": "f3a5ffc1d2929129",
-      "title": "Social Ontology and Collective Intentionality 2027",
-      "field": "phil",
-      "type": "Conference",
-      "deadline": "",
-      "deadline_auto": false,
-      "event_dates": "January 11, 2027",
-      "place": "",
-      "url": "https://philevents.org/event/show/155177",
-      "tags": [
-        "metaphysics and epistemology"
-      ],
-      "note": "The International Social Ontology Society annual conference The conference will be held in person in the Music Building on the campus of Ohio State University, Columbus, Ohio USA from July 27-30 (free air-conditioning). Social Ontology &…",
-      "source": "philevents",
-      "source_keys": [
-        "philevents:573"
       ]
     },
     {
