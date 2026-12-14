@@ -1,29 +1,8 @@
 {
-  "last_updated": "2026-12-13T13:43:03Z",
+  "last_updated": "2026-12-14T14:40:52Z",
   "failed_sources": [],
-  "item_count": 194,
+  "item_count": 195,
   "items": [
-    {
-      "id": "b4d4726bd85641e9",
-      "title": "Disclosure in Thought and Action Philosophical Perspectives on Political Narration and Democratic Prefiguration",
-      "field": "phil",
-      "type": "Conference",
-      "deadline": "2026-12-13",
-      "deadline_auto": true,
-      "event_dates": "January 21, 2027 - January 22, 2027",
-      "place": "Unknown",
-      "url": "https://philevents.org/event/show/150777",
-      "tags": [
-        "social and political",
-        "gender/race/sexuality"
-      ],
-      "note": "Venue: Unknown Democracy claims to struggle about public affairs through the power of language. Already in Plato’s Republic , political discourse takes two forms: as dialectical discourse, it draws on the power of logos ; as narrative…",
-      "source": "philevents",
-      "source_keys": [
-        "philevents:613",
-        "philevents:640"
-      ]
-    },
     {
       "id": "6ff2264457327cdf",
       "title": "Doing the Sciences of the Democracies: Evidences, Interlocutors, and Standpoints",
@@ -31,7 +10,7 @@
       "type": "Conference",
       "deadline": "2026-12-14",
       "deadline_auto": true,
-      "event_dates": "Tomorrow",
+      "event_dates": "Today",
       "place": "",
       "url": "https://philevents.org/event/show/156529",
       "tags": [
@@ -52,7 +31,7 @@
       "type": "Conference",
       "deadline": "2026-12-14",
       "deadline_auto": true,
-      "event_dates": "Tomorrow",
+      "event_dates": "Today",
       "place": "",
       "url": "https://philevents.org/event/show/155021",
       "tags": [
@@ -71,7 +50,7 @@
       "type": "Workshop",
       "deadline": "2026-12-15",
       "deadline_auto": true,
-      "event_dates": "December 15, 2026",
+      "event_dates": "Tomorrow",
       "place": "",
       "url": "https://philevents.org/event/show/154325",
       "tags": [
@@ -92,7 +71,7 @@
       "type": "Workshop",
       "deadline": "2026-12-15",
       "deadline_auto": true,
-      "event_dates": "December 15, 2026",
+      "event_dates": "Tomorrow",
       "place": "",
       "url": "https://philevents.org/event/show/154989",
       "tags": [
@@ -132,7 +111,7 @@
       "type": "Workshop",
       "deadline": "2026-12-15",
       "deadline_auto": true,
-      "event_dates": "December 15, 2026",
+      "event_dates": "Tomorrow",
       "place": "",
       "url": "https://philevents.org/event/show/156469",
       "tags": [
@@ -155,7 +134,7 @@
       "type": "Workshop",
       "deadline": "2026-12-15",
       "deadline_auto": true,
-      "event_dates": "December 15, 2026",
+      "event_dates": "Tomorrow",
       "place": "",
       "url": "https://philevents.org/event/show/155253",
       "tags": [
@@ -174,7 +153,7 @@
       "type": "Conference",
       "deadline": "2026-12-15",
       "deadline_auto": true,
-      "event_dates": "December 15, 2026",
+      "event_dates": "Tomorrow",
       "place": "",
       "url": "https://philevents.org/event/show/156137",
       "tags": [
@@ -214,7 +193,7 @@
       "type": "Journal issue",
       "deadline": "2026-12-15",
       "deadline_auto": true,
-      "event_dates": "December 15, 2026",
+      "event_dates": "Tomorrow",
       "place": "",
       "url": "https://philevents.org/event/show/155793",
       "tags": [
@@ -239,7 +218,7 @@
       "type": "Journal issue",
       "deadline": "2026-12-15",
       "deadline_auto": true,
-      "event_dates": "December 15, 2026",
+      "event_dates": "Tomorrow",
       "place": "",
       "url": "https://philevents.org/event/show/151001",
       "tags": [
@@ -258,7 +237,7 @@
       "type": "Edited volume",
       "deadline": "2026-12-15",
       "deadline_auto": true,
-      "event_dates": "December 15, 2026",
+      "event_dates": "Tomorrow",
       "place": "",
       "url": "https://philevents.org/event/show/154585",
       "tags": [
@@ -298,7 +277,7 @@
       "type": "Conference",
       "deadline": "2026-12-15",
       "deadline_auto": true,
-      "event_dates": "December 15, 2026",
+      "event_dates": "Tomorrow",
       "place": "",
       "url": "https://philevents.org/event/show/127430",
       "tags": [
@@ -1333,11 +1312,13 @@
       "place": "",
       "url": "https://philevents.org/event/show/153901",
       "tags": [
+        "metaphysics and epistemology",
         "science/logic/mathematics"
       ],
       "note": "The 4th instalment of the Dimensions of Radical Embodiment Conference series will take place at the University of Bristol on 26-27th July 2027. The conference focuses on Radical Embodied Cognition, Ecological Psychology, and Enactivist…",
       "source": "philevents",
       "source_keys": [
+        "philevents:573",
         "philevents:631"
       ]
     },
@@ -2150,6 +2131,25 @@
       ]
     },
     {
+      "id": "183311f07536ae74",
+      "title": "Modern Philosophy in the Rockies Workshop",
+      "field": "phil",
+      "type": "Workshop",
+      "deadline": "2027-02-01",
+      "deadline_auto": true,
+      "event_dates": "February 1, 2027",
+      "place": "",
+      "url": "https://philevents.org/event/show/157513",
+      "tags": [
+        "history of Western philosophy"
+      ],
+      "note": "Workshop: Modern Philosophy in the Rockies June 11–12, 2027 Metropolitan State University of Denver This two-day workshop aims to bring together historians of modern philosophy in our region—the Rockies and intermountain West—with…",
+      "source": "philevents",
+      "source_keys": [
+        "philevents:626"
+      ]
+    },
+    {
       "id": "958719c879672934",
       "title": "null",
       "field": "phil",
@@ -2189,6 +2189,27 @@
       "source_keys": [
         "philevents:626",
         "philevents:622"
+      ]
+    },
+    {
+      "id": "2c9900f7f39d156b",
+      "title": "Phenomenology East and West Summer School",
+      "field": "phil",
+      "type": "Workshop",
+      "deadline": "2027-02-01",
+      "deadline_auto": true,
+      "event_dates": "May 26, 2027 - May 29, 2027",
+      "place": "Unknown",
+      "url": "https://philevents.org/event/show/157557",
+      "tags": [
+        "Asian philosophy",
+        "continental"
+      ],
+      "note": "Venue: Unknown Call for Applications: Phenomenology East West Summer School, Cork, 26–29 May 2027 Applications are invited for the inaugural Phenomenology East West Summer School , to be held at University College Cork, Ireland, from 26…",
+      "source": "philevents",
+      "source_keys": [
+        "philevents:581",
+        "philevents:590"
       ]
     },
     {
@@ -2647,25 +2668,6 @@
       ]
     },
     {
-      "id": "4e28a555c4540b2e",
-      "title": "2026 Delhi Winter School",
-      "field": "econ",
-      "type": "Workshop",
-      "deadline": "",
-      "deadline_auto": false,
-      "event_dates": "2026-12-11 - 2026-12-13",
-      "place": "Sudhir Bose Marg, India - Department of Economics Delhi School of Economics University of Delhi Delhi 110007, India",
-      "url": "https://www.econometricsociety.org/regional-activities/schedule/2026/12/11/2026-Delhi-Winter-School",
-      "tags": [
-        "econometrics"
-      ],
-      "note": "Organised by Centre for Development Economics; Delhi School of Economics. Deadline not listed",
-      "source": "econbiz",
-      "source_keys": [
-        "econbiz:2026"
-      ]
-    },
-    {
       "id": "6aa507430438efc4",
       "title": "2026 ESA Southeast Asia Meeting",
       "field": "econ",
@@ -2840,12 +2842,14 @@
       "place": "",
       "url": "https://philevents.org/event/show/153605",
       "tags": [
+        "value theory",
         "social and political",
         "applied ethics"
       ],
       "note": "Rural contexts present unique challenges for medical research and practice – and thus, unique challenges for biomedical ethics. The 2nd East Tennessee Rural Biomedical Ethics Conference will be held on Saturday, February 20th, 2027 via…",
       "source": "philevents",
       "source_keys": [
+        "philevents:601",
         "philevents:613",
         "philevents:608"
       ]
@@ -3470,29 +3474,6 @@
       ]
     },
     {
-      "id": "675900e93e1f4992",
-      "title": "Neoplatonism and Islamicate Philosophy",
-      "field": "phil",
-      "type": "Conference",
-      "deadline": "",
-      "deadline_auto": false,
-      "event_dates": "Tomorrow",
-      "place": "",
-      "url": "https://philevents.org/event/show/157277",
-      "tags": [
-        "metaphysics and epistemology",
-        "history of Western philosophy",
-        "philosophical traditions"
-      ],
-      "note": "We are pleased to announce a final call for abstracts for a panel on Neoplatonism and Islamicate Philosophy at the International Society for Neoplatonic Studies Annual Conference. As a result of the Graeco-Arabic translation movement…",
-      "source": "philevents",
-      "source_keys": [
-        "philevents:573",
-        "philevents:626",
-        "philevents:622"
-      ]
-    },
-    {
       "id": "a3422ba33b80cbf6",
       "title": "null",
       "field": "phil",
@@ -3522,7 +3503,7 @@
       "type": "Edited volume",
       "deadline": "",
       "deadline_auto": false,
-      "event_dates": "December 15, 2026",
+      "event_dates": "Tomorrow",
       "place": "",
       "url": "https://philevents.org/event/show/156201",
       "tags": [
@@ -3593,6 +3574,25 @@
       "source": "philevents",
       "source_keys": [
         "philevents:626"
+      ]
+    },
+    {
+      "id": "4d1942933253a599",
+      "title": "Oakton College Conference on Indigenous Thought in the Americas: An Interdisciplinary Conference",
+      "field": "phil",
+      "type": "Edited volume",
+      "deadline": "",
+      "deadline_auto": false,
+      "event_dates": "February 10, 2027",
+      "place": "",
+      "url": "https://philevents.org/event/show/156045",
+      "tags": [
+        "philosophical traditions"
+      ],
+      "note": "Conference Description: Over the past several decades, the study of Indigenous thought has received increasing attention within philosophy and related disciplines. Recent books, edited volumes, journal articles, conference sessions, and…",
+      "source": "philevents",
+      "source_keys": [
+        "philevents:622"
       ]
     },
     {
@@ -3701,6 +3701,25 @@
       "source": "econbiz",
       "source_keys": [
         "econbiz:2027"
+      ]
+    },
+    {
+      "id": "f3a5ffc1d2929129",
+      "title": "Social Ontology and Collective Intentionality 2027",
+      "field": "phil",
+      "type": "Conference",
+      "deadline": "",
+      "deadline_auto": false,
+      "event_dates": "January 11, 2027",
+      "place": "",
+      "url": "https://philevents.org/event/show/155177",
+      "tags": [
+        "metaphysics and epistemology"
+      ],
+      "note": "The International Social Ontology Society annual conference The conference will be held in person in the Music Building on the campus of Ohio State University, Columbus, Ohio USA from July 27-30 (free air-conditioning). Social Ontology &…",
+      "source": "philevents",
+      "source_keys": [
+        "philevents:573"
       ]
     },
     {

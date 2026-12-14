@@ -6,35 +6,18 @@ METHOD:PUBLISH
 X-WR-CALNAME:CFP desk deadlines
 X-WR-CALDESC:Upcoming call for papers deadlines in Philosophy and Economics
 BEGIN:VEVENT
-UID:b4d4726bd85641e9@cfp-desk
-DTSTAMP:20261213T000000Z
-DTSTART;VALUE=DATE:20261213
-DTEND;VALUE=DATE:20261214
-SUMMARY:Disclosure in Thought and Action Philosophical Perspectives on Poli
- tical Narration and Democratic Prefiguration [CFP]
-DESCRIPTION:Philosophy — Conference\nEvent dates: January 21\, 2027 - Jan
- uary 22\, 2027\nPlace: Unknown\nVenue: Unknown Democracy claims to struggl
- e about public affairs through the power of language. Already in Plato’s
-  Republic \, political discourse takes two forms: as dialectical discourse
- \, it draws on the power of logos \; as narrative…\nDeadline read automa
- tically\; confirm on the call.\nCall: https://philevents.org/event/show/15
- 0777
-LOCATION:Unknown
-URL:https://philevents.org/event/show/150777
-END:VEVENT
-BEGIN:VEVENT
 UID:6ff2264457327cdf@cfp-desk
 DTSTAMP:20261214T000000Z
 DTSTART;VALUE=DATE:20261214
 DTEND;VALUE=DATE:20261215
 SUMMARY:Doing the Sciences of the Democracies: Evidences\, Interlocutors\, 
  and Standpoints [CFP]
-DESCRIPTION:Philosophy — Conference\nEvent dates: Tomorrow\nThe ECPR rese
- arch network The Sciences of the Democracies is calling for papers for our
-  workshop\, titled “ Doing the Sciences of the Democracies: Evidences\, 
- Interlocutors\, and Standpoints ” for ECPR Joint Sessions of Workshops a
- t the…\nDeadline read automatically\; confirm on the call.\nCall: https:
- //philevents.org/event/show/156529
+DESCRIPTION:Philosophy — Conference\nEvent dates: Today\nThe ECPR researc
+ h network The Sciences of the Democracies is calling for papers for our wo
+ rkshop\, titled “ Doing the Sciences of the Democracies: Evidences\, Int
+ erlocutors\, and Standpoints ” for ECPR Joint Sessions of Workshops at t
+ he…\nDeadline read automatically\; confirm on the call.\nCall: https://p
+ hilevents.org/event/show/156529
 URL:https://philevents.org/event/show/156529
 END:VEVENT
 BEGIN:VEVENT
@@ -43,12 +26,12 @@ DTSTAMP:20261214T000000Z
 DTSTART;VALUE=DATE:20261214
 DTEND;VALUE=DATE:20261215
 SUMMARY:null [CFP]
-DESCRIPTION:Philosophy — Conference\nEvent dates: Tomorrow\nPublication N
- ame: Call for papers: Kinds of Intelligence Online Graduate Conference Cal
- l for papers: Kinds of Intelligence Online Graduate Conference (Saturday\,
-  February 20\, 2027) The Kinds of Intelligence conference invites…\nDead
- line read automatically\; confirm on the call.\nCall: https://philevents.o
- rg/event/show/155021
+DESCRIPTION:Philosophy — Conference\nEvent dates: Today\nPublication Name
+ : Call for papers: Kinds of Intelligence Online Graduate Conference Call f
+ or papers: Kinds of Intelligence Online Graduate Conference (Saturday\, Fe
+ bruary 20\, 2027) The Kinds of Intelligence conference invites…\nDeadlin
+ e read automatically\; confirm on the call.\nCall: https://philevents.org/
+ event/show/155021
 URL:https://philevents.org/event/show/155021
 END:VEVENT
 BEGIN:VEVENT
@@ -57,12 +40,12 @@ DTSTAMP:20261215T000000Z
 DTSTART;VALUE=DATE:20261215
 DTEND;VALUE=DATE:20261216
 SUMMARY:1st Interpersonal Philosophy Network Workshop [CFP]
-DESCRIPTION:Philosophy — Workshop\nEvent dates: December 15\, 2026\n1st I
- nterpersonal Philosophy Network Workshop 2027 University of Lethbridge | 2
- -3 April 2027 The Interpersonal Philosophy Network (IPN) \, in collaborati
- on with the Critical Thinking & Civic Engagement Lab at the University of 
- Lethbridge…\nDeadline read automatically\; confirm on the call.\nCall: h
- ttps://philevents.org/event/show/154325
+DESCRIPTION:Philosophy — Workshop\nEvent dates: Tomorrow\n1st Interperson
+ al Philosophy Network Workshop 2027 University of Lethbridge | 2-3 April 2
+ 027 The Interpersonal Philosophy Network (IPN) \, in collaboration with th
+ e Critical Thinking & Civic Engagement Lab at the University of Lethbridge
+ …\nDeadline read automatically\; confirm on the call.\nCall: https://phi
+ levents.org/event/show/154325
 URL:https://philevents.org/event/show/154325
 END:VEVENT
 BEGIN:VEVENT
@@ -71,12 +54,12 @@ DTSTAMP:20261215T000000Z
 DTSTART;VALUE=DATE:20261215
 DTEND;VALUE=DATE:20261216
 SUMMARY:7th Annual NYU Philosophical Bioethics Workshop [CFP]
-DESCRIPTION:Philosophy — Workshop\nEvent dates: December 15\, 2026\nThe N
- ew York University Center for Bioethics is pleased to invite submissions o
- f abstracts for the 7th Annual Philosophical Bioethics Workshop\, to be he
- ld in person at NYU on Friday and Saturday\, April 23-24\, 2027. This year
- 's keynote…\nDeadline read automatically\; confirm on the call.\nCall: h
- ttps://philevents.org/event/show/154989
+DESCRIPTION:Philosophy — Workshop\nEvent dates: Tomorrow\nThe New York Un
+ iversity Center for Bioethics is pleased to invite submissions of abstract
+ s for the 7th Annual Philosophical Bioethics Workshop\, to be held in pers
+ on at NYU on Friday and Saturday\, April 23-24\, 2027. This year's keynote
+ …\nDeadline read automatically\; confirm on the call.\nCall: https://phi
+ levents.org/event/show/154989
 URL:https://philevents.org/event/show/154989
 END:VEVENT
 BEGIN:VEVENT
@@ -102,12 +85,12 @@ DTSTART;VALUE=DATE:20261215
 DTEND;VALUE=DATE:20261216
 SUMMARY:Future Workshop: Mind You! On Diversity\, Inclusion and Justice in 
  Neuroethics [CFP]
-DESCRIPTION:Philosophy — Workshop\nEvent dates: December 15\, 2026\nNeuro
- ethics aspires to address questions of broad human significance. Yet the p
- erspectives informing its concepts\, assumptions and ethical judgments do 
- not always reflect the diversity of human experience. What conceptions of 
- normality…\nDeadline read automatically\; confirm on the call.\nCall: ht
- tps://philevents.org/event/show/156469
+DESCRIPTION:Philosophy — Workshop\nEvent dates: Tomorrow\nNeuroethics asp
+ ires to address questions of broad human significance. Yet the perspective
+ s informing its concepts\, assumptions and ethical judgments do not always
+  reflect the diversity of human experience. What conceptions of normality
+ …\nDeadline read automatically\; confirm on the call.\nCall: https://phi
+ levents.org/event/show/156469
 URL:https://philevents.org/event/show/156469
 END:VEVENT
 BEGIN:VEVENT
@@ -116,12 +99,12 @@ DTSTAMP:20261215T000000Z
 DTSTART;VALUE=DATE:20261215
 DTEND;VALUE=DATE:20261216
 SUMMARY:Moral Methodology Workshop [CFP]
-DESCRIPTION:Philosophy — Workshop\nEvent dates: December 15\, 2026\nThe M
- oral Methodology Workshop will bring together philosophers working on ques
- tions related to methodology in ethical inquiry. While philosophical metho
- dology has received greater attention in recent years\, there remain metho
- dological…\nDeadline read automatically\; confirm on the call.\nCall: ht
- tps://philevents.org/event/show/155253
+DESCRIPTION:Philosophy — Workshop\nEvent dates: Tomorrow\nThe Moral Metho
+ dology Workshop will bring together philosophers working on questions rela
+ ted to methodology in ethical inquiry. While philosophical methodology has
+  received greater attention in recent years\, there remain methodological
+ …\nDeadline read automatically\; confirm on the call.\nCall: https://phi
+ levents.org/event/show/155253
 URL:https://philevents.org/event/show/155253
 END:VEVENT
 BEGIN:VEVENT
@@ -132,12 +115,12 @@ DTEND;VALUE=DATE:20261216
 SUMMARY:Nagoya Forum on the Philosophy of Engineering 2027: Engineering\, S
  cience\, and the Forms of Knowledge: Historical and Contemporary Perspecti
  ves [CFP]
-DESCRIPTION:Philosophy — Conference\nEvent dates: December 15\, 2026\nCal
- l for Abstracts Nagoya Forum on the Philosophy of Engineering 2027 Enginee
- ring\, Science\, and the Forms of Knowledge: Historical and Contemporary P
- erspectives Theme Engineering is often understood as the application of sc
- ientific…\nDeadline read automatically\; confirm on the call.\nCall: htt
- ps://philevents.org/event/show/156137
+DESCRIPTION:Philosophy — Conference\nEvent dates: Tomorrow\nCall for Abst
+ racts Nagoya Forum on the Philosophy of Engineering 2027 Engineering\, Sci
+ ence\, and the Forms of Knowledge: Historical and Contemporary Perspective
+ s Theme Engineering is often understood as the application of scientific
+ …\nDeadline read automatically\; confirm on the call.\nCall: https://phi
+ levents.org/event/show/156137
 URL:https://philevents.org/event/show/156137
 END:VEVENT
 BEGIN:VEVENT
@@ -162,12 +145,12 @@ DTSTAMP:20261215T000000Z
 DTSTART;VALUE=DATE:20261215
 DTEND;VALUE=DATE:20261216
 SUMMARY:null [CFP]
-DESCRIPTION:Philosophy — Journal issue\nEvent dates: December 15\, 2026\n
- Publication Name: Call for Papers (Special Issue) - Play and Phenomenology
- : World\, Symbol\, Resistance This special issue of Tijdschrift voor Filos
- ofie: Louvain Journal of Philosophy explores the philosophical significanc
- e of play within…\nDeadline read automatically\; confirm on the call.\nC
- all: https://philevents.org/event/show/155793
+DESCRIPTION:Philosophy — Journal issue\nEvent dates: Tomorrow\nPublicatio
+ n Name: Call for Papers (Special Issue) - Play and Phenomenology: World\, 
+ Symbol\, Resistance This special issue of Tijdschrift voor Filosofie: Louv
+ ain Journal of Philosophy explores the philosophical significance of play 
+ within…\nDeadline read automatically\; confirm on the call.\nCall: https
+ ://philevents.org/event/show/155793
 URL:https://philevents.org/event/show/155793
 END:VEVENT
 BEGIN:VEVENT
@@ -176,12 +159,12 @@ DTSTAMP:20261215T000000Z
 DTSTART;VALUE=DATE:20261215
 DTEND;VALUE=DATE:20261216
 SUMMARY:null [CFP]
-DESCRIPTION:Philosophy — Journal issue\nEvent dates: December 15\, 2026\n
- Publication Name: Synthese Topical Collection: Severity and Learning from 
- Error Synthese Topical Collection: Severity and Learning from Error Call f
- or Papers This Topical Collection examines how inquiry learns from error b
- y focusing on a…\nDeadline read automatically\; confirm on the call.\nCa
- ll: https://philevents.org/event/show/151001
+DESCRIPTION:Philosophy — Journal issue\nEvent dates: Tomorrow\nPublicatio
+ n Name: Synthese Topical Collection: Severity and Learning from Error Synt
+ hese Topical Collection: Severity and Learning from Error Call for Papers 
+ This Topical Collection examines how inquiry learns from error by focusing
+  on a…\nDeadline read automatically\; confirm on the call.\nCall: https:
+ //philevents.org/event/show/151001
 URL:https://philevents.org/event/show/151001
 END:VEVENT
 BEGIN:VEVENT
@@ -190,12 +173,12 @@ DTSTAMP:20261215T000000Z
 DTSTART;VALUE=DATE:20261215
 DTEND;VALUE=DATE:20261216
 SUMMARY:null [CFP]
-DESCRIPTION:Philosophy — Edited volume\nEvent dates: December 15\, 2026\n
- Publication Name: Materialisms Call for Chapters: MATERIALISMS An Edited V
- olume on Philosophical Materialisms Editors: Bora Erdağı and Utku Özmak
- as Affiliation(s): Kocaeli University and Duzce University Publisher: The 
- volume is currently…\nDeadline read automatically\; confirm on the call.
- \nCall: https://philevents.org/event/show/154585
+DESCRIPTION:Philosophy — Edited volume\nEvent dates: Tomorrow\nPublicatio
+ n Name: Materialisms Call for Chapters: MATERIALISMS An Edited Volume on P
+ hilosophical Materialisms Editors: Bora Erdağı and Utku Özmakas Affilia
+ tion(s): Kocaeli University and Duzce University Publisher: The volume is 
+ currently…\nDeadline read automatically\; confirm on the call.\nCall: ht
+ tps://philevents.org/event/show/154585
 URL:https://philevents.org/event/show/154585
 END:VEVENT
 BEGIN:VEVENT
@@ -219,12 +202,12 @@ DTSTAMP:20261215T000000Z
 DTSTART;VALUE=DATE:20261215
 DTEND;VALUE=DATE:20261216
 SUMMARY:TOMATO² [CFP]
-DESCRIPTION:Philosophy — Conference\nEvent dates: December 15\, 2026\nTOM
- ATO²—pronounced “tomāto\, tomɑto”—is T alks O n M orality A cro
- ss T he O cean\, a workshop aimed at promoting professional engagement bet
- ween ethicists on both sides of the Atlantic. We aim to provide travel and
-  lodging for all speakers…\nDeadline read automatically\; confirm on the
-  call.\nCall: https://philevents.org/event/show/127430
+DESCRIPTION:Philosophy — Conference\nEvent dates: Tomorrow\nTOMATO²—pr
+ onounced “tomāto\, tomɑto”—is T alks O n M orality A cross T he O 
+ cean\, a workshop aimed at promoting professional engagement between ethic
+ ists on both sides of the Atlantic. We aim to provide travel and lodging f
+ or all speakers…\nDeadline read automatically\; confirm on the call.\nCa
+ ll: https://philevents.org/event/show/127430
 URL:https://philevents.org/event/show/127430
 END:VEVENT
 BEGIN:VEVENT
@@ -1534,6 +1517,20 @@ LOCATION:Social Sciences Building
 URL:https://philevents.org/event/show/157449
 END:VEVENT
 BEGIN:VEVENT
+UID:183311f07536ae74@cfp-desk
+DTSTAMP:20270201T000000Z
+DTSTART;VALUE=DATE:20270201
+DTEND;VALUE=DATE:20270202
+SUMMARY:Modern Philosophy in the Rockies Workshop [CFP]
+DESCRIPTION:Philosophy — Workshop\nEvent dates: February 1\, 2027\nWorksh
+ op: Modern Philosophy in the Rockies June 11–12\, 2027 Metropolitan Stat
+ e University of Denver This two-day workshop aims to bring together histor
+ ians of modern philosophy in our region—the Rockies and intermountain We
+ st—with…\nDeadline read automatically\; confirm on the call.\nCall: ht
+ tps://philevents.org/event/show/157513
+URL:https://philevents.org/event/show/157513
+END:VEVENT
+BEGIN:VEVENT
 UID:958719c879672934@cfp-desk
 DTSTAMP:20270201T000000Z
 DTSTART;VALUE=DATE:20270201
@@ -1560,6 +1557,21 @@ DESCRIPTION:Philosophy — Conference\nEvent dates: February 1\, 2027\nPubl
  mine the full…\nDeadline read automatically\; confirm on the call.\nCall
  : https://philevents.org/event/show/152749
 URL:https://philevents.org/event/show/152749
+END:VEVENT
+BEGIN:VEVENT
+UID:2c9900f7f39d156b@cfp-desk
+DTSTAMP:20270201T000000Z
+DTSTART;VALUE=DATE:20270201
+DTEND;VALUE=DATE:20270202
+SUMMARY:Phenomenology East and West Summer School [CFP]
+DESCRIPTION:Philosophy — Workshop\nEvent dates: May 26\, 2027 - May 29\, 
+ 2027\nPlace: Unknown\nVenue: Unknown Call for Applications: Phenomenology 
+ East West Summer School\, Cork\, 26–29 May 2027 Applications are invited
+  for the inaugural Phenomenology East West Summer School \, to be held at 
+ University College Cork\, Ireland\, from 26…\nDeadline read automaticall
+ y\; confirm on the call.\nCall: https://philevents.org/event/show/157557
+LOCATION:Unknown
+URL:https://philevents.org/event/show/157557
 END:VEVENT
 BEGIN:VEVENT
 UID:461201727d63ce0b@cfp-desk
