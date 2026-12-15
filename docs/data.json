@@ -1,48 +1,8 @@
 {
-  "last_updated": "2026-12-14T14:40:52Z",
+  "last_updated": "2026-12-15T19:43:45Z",
   "failed_sources": [],
-  "item_count": 195,
+  "item_count": 196,
   "items": [
-    {
-      "id": "6ff2264457327cdf",
-      "title": "Doing the Sciences of the Democracies: Evidences, Interlocutors, and Standpoints",
-      "field": "phil",
-      "type": "Conference",
-      "deadline": "2026-12-14",
-      "deadline_auto": true,
-      "event_dates": "Today",
-      "place": "",
-      "url": "https://philevents.org/event/show/156529",
-      "tags": [
-        "value theory",
-        "social and political"
-      ],
-      "note": "The ECPR research network The Sciences of the Democracies is calling for papers for our workshop, titled “ Doing the Sciences of the Democracies: Evidences, Interlocutors, and Standpoints ” for ECPR Joint Sessions of Workshops at the…",
-      "source": "philevents",
-      "source_keys": [
-        "philevents:601",
-        "philevents:613"
-      ]
-    },
-    {
-      "id": "d5618fbcbb32dbde",
-      "title": "null",
-      "field": "phil",
-      "type": "Conference",
-      "deadline": "2026-12-14",
-      "deadline_auto": true,
-      "event_dates": "Today",
-      "place": "",
-      "url": "https://philevents.org/event/show/155021",
-      "tags": [
-        "metaphysics and epistemology"
-      ],
-      "note": "Publication Name: Call for papers: Kinds of Intelligence Online Graduate Conference Call for papers: Kinds of Intelligence Online Graduate Conference (Saturday, February 20, 2027) The Kinds of Intelligence conference invites…",
-      "source": "philevents",
-      "source_keys": [
-        "philevents:573"
-      ]
-    },
     {
       "id": "00bc94032fb3a891",
       "title": "1st Interpersonal Philosophy Network Workshop",
@@ -50,7 +10,7 @@
       "type": "Workshop",
       "deadline": "2026-12-15",
       "deadline_auto": true,
-      "event_dates": "Tomorrow",
+      "event_dates": "Today",
       "place": "",
       "url": "https://philevents.org/event/show/154325",
       "tags": [
@@ -71,7 +31,7 @@
       "type": "Workshop",
       "deadline": "2026-12-15",
       "deadline_auto": true,
-      "event_dates": "Tomorrow",
+      "event_dates": "Today",
       "place": "",
       "url": "https://philevents.org/event/show/154989",
       "tags": [
@@ -111,7 +71,7 @@
       "type": "Workshop",
       "deadline": "2026-12-15",
       "deadline_auto": true,
-      "event_dates": "Tomorrow",
+      "event_dates": "Today",
       "place": "",
       "url": "https://philevents.org/event/show/156469",
       "tags": [
@@ -134,7 +94,7 @@
       "type": "Workshop",
       "deadline": "2026-12-15",
       "deadline_auto": true,
-      "event_dates": "Tomorrow",
+      "event_dates": "Today",
       "place": "",
       "url": "https://philevents.org/event/show/155253",
       "tags": [
@@ -144,27 +104,6 @@
       "source": "philevents",
       "source_keys": [
         "philevents:601"
-      ]
-    },
-    {
-      "id": "6b617862fe2bf0ca",
-      "title": "Nagoya Forum on the Philosophy of Engineering 2027: Engineering, Science, and the Forms of Knowledge: Historical and Contemporary Perspectives",
-      "field": "phil",
-      "type": "Conference",
-      "deadline": "2026-12-15",
-      "deadline_auto": true,
-      "event_dates": "Tomorrow",
-      "place": "",
-      "url": "https://philevents.org/event/show/156137",
-      "tags": [
-        "metaphysics and epistemology",
-        "science/logic/mathematics"
-      ],
-      "note": "Call for Abstracts Nagoya Forum on the Philosophy of Engineering 2027 Engineering, Science, and the Forms of Knowledge: Historical and Contemporary Perspectives Theme Engineering is often understood as the application of scientific…",
-      "source": "philevents",
-      "source_keys": [
-        "philevents:573",
-        "philevents:631"
       ]
     },
     {
@@ -178,11 +117,13 @@
       "place": "Unknown",
       "url": "https://philevents.org/event/show/153537",
       "tags": [
+        "metaphysics and epistemology",
         "applied ethics"
       ],
       "note": "Venue: Unknown Speakers at this event: Camille Lépingle (Ecole Normale Supérieure de Lyon) We are delighted to announce the next series of UK XPHI Online. This is a monthly online workshop devoted to discussion of work in progress in…",
       "source": "philevents",
       "source_keys": [
+        "philevents:573",
         "philevents:608"
       ]
     },
@@ -193,7 +134,7 @@
       "type": "Journal issue",
       "deadline": "2026-12-15",
       "deadline_auto": true,
-      "event_dates": "Tomorrow",
+      "event_dates": "Today",
       "place": "",
       "url": "https://philevents.org/event/show/155793",
       "tags": [
@@ -218,7 +159,7 @@
       "type": "Journal issue",
       "deadline": "2026-12-15",
       "deadline_auto": true,
-      "event_dates": "Tomorrow",
+      "event_dates": "Today",
       "place": "",
       "url": "https://philevents.org/event/show/151001",
       "tags": [
@@ -228,27 +169,6 @@
       "source": "philevents",
       "source_keys": [
         "philevents:631"
-      ]
-    },
-    {
-      "id": "4cf9f5360c5f377c",
-      "title": "null",
-      "field": "phil",
-      "type": "Edited volume",
-      "deadline": "2026-12-15",
-      "deadline_auto": true,
-      "event_dates": "Tomorrow",
-      "place": "",
-      "url": "https://philevents.org/event/show/154585",
-      "tags": [
-        "history of Western philosophy",
-        "philosophical traditions"
-      ],
-      "note": "Publication Name: Materialisms Call for Chapters: MATERIALISMS An Edited Volume on Philosophical Materialisms Editors: Bora Erdağı and Utku Özmakas Affiliation(s): Kocaeli University and Duzce University Publisher: The volume is currently…",
-      "source": "philevents",
-      "source_keys": [
-        "philevents:626",
-        "philevents:622"
       ]
     },
     {
@@ -277,7 +197,7 @@
       "type": "Conference",
       "deadline": "2026-12-15",
       "deadline_auto": true,
-      "event_dates": "Tomorrow",
+      "event_dates": "Today",
       "place": "",
       "url": "https://philevents.org/event/show/127430",
       "tags": [
@@ -1158,12 +1078,14 @@
       "url": "https://philevents.org/event/show/155781",
       "tags": [
         "metaphysics and epistemology",
+        "value theory",
         "history of Western philosophy"
       ],
       "note": "Questions about human nature have persisted throughout the history of philosophy and continue to arise across many areas of contemporary philosophical inquiry. What is human nature? Is there a common or universal human nature? Which…",
       "source": "philevents",
       "source_keys": [
         "philevents:573",
+        "philevents:601",
         "philevents:626"
       ]
     },
@@ -1218,6 +1140,25 @@
       ]
     },
     {
+      "id": "d5618fbcbb32dbde",
+      "title": "null",
+      "field": "phil",
+      "type": "Conference",
+      "deadline": "2027-01-10",
+      "deadline_auto": true,
+      "event_dates": "December 21, 2026",
+      "place": "",
+      "url": "https://philevents.org/event/show/155021",
+      "tags": [
+        "metaphysics and epistemology"
+      ],
+      "note": "Publication Name: Call for papers: Kinds of Intelligence Online Graduate Conference Call for papers: Kinds of Intelligence Online Graduate Conference (Saturday, February 20, 2027) The Kinds of Intelligence conference invites…",
+      "source": "philevents",
+      "source_keys": [
+        "philevents:573"
+      ]
+    },
+    {
       "id": "769d68c227dd76ac",
       "title": "null",
       "field": "phil",
@@ -1251,11 +1192,13 @@
       "place": "",
       "url": "https://philevents.org/event/show/156293",
       "tags": [
+        "value theory",
         "applied ethics"
       ],
       "note": "The Department of Philosophy and the Institute for Informatics and Applied Technology at Gonzaga University are running the third Value and Responsibility in AI Technologies conference, 18-20 April 2027. Our 2027 theme is Principles to…",
       "source": "philevents",
       "source_keys": [
+        "philevents:601",
         "philevents:608"
       ]
     },
@@ -1356,12 +1299,14 @@
       "place": "",
       "url": "https://philevents.org/event/show/157173",
       "tags": [
+        "metaphysics and epistemology",
         "science/logic/mathematics",
         "applied ethics"
       ],
       "note": "Call for Papers AI and Philosophy Philosophers Reflecting on AI LSU New Orleans April 8–9, 2027 The Department of History and Philosophy at LSU New Orleans invites submissions for its upcoming conference, AI and Philosophy. This is a…",
       "source": "philevents",
       "source_keys": [
+        "philevents:573",
         "philevents:631",
         "philevents:608"
       ]
@@ -1508,22 +1453,22 @@
       ]
     },
     {
-      "id": "f6c2a5575e79e8d1",
-      "title": "null",
+      "id": "ac25897ca16cf1b3",
+      "title": "Notre Dame Summer Seminars in Philosophy of Religion",
       "field": "phil",
-      "type": "Journal issue",
+      "type": "Seminar",
       "deadline": "2027-01-15",
       "deadline_auto": true,
       "event_dates": "January 15, 2027",
       "place": "",
-      "url": "https://philevents.org/event/show/149717",
+      "url": "https://philevents.org/event/show/152145",
       "tags": [
-        "science/logic/mathematics"
+        "metaphysics and epistemology"
       ],
-      "note": "Publication Name: Synthese Topical Collection: Against the Grain: Developing the Prospects of Non-Naturalistic Metaphysics of Science Call for Papers Synthese Topical Collection: Against the Grain: Developing the Prospects of…",
+      "note": "Recent PhDs (no more than 3 years post PhD as of June 30, 2027) and current graduate students in philosophy, with interest in the philosophy of religion, are invited to apply to the 2027 Notre Dame Summer Seminar in Philosophy of…",
       "source": "philevents",
       "source_keys": [
-        "philevents:631"
+        "philevents:573"
       ]
     },
     {
@@ -1537,14 +1482,37 @@
       "place": "",
       "url": "https://philevents.org/event/show/156897",
       "tags": [
+        "metaphysics and epistemology",
         "philosophical traditions",
         "Asian philosophy"
       ],
       "note": "Publication Name: The Buddhist Mind and Modern Challenges: Reflections on Concepts, Crises and Concerns Edited by Krishna Pathak (Delhi) & Rolf Scheuermann (Heidelberrg) Call for Papers/Chapters for the Book: The Buddhist Mind and Modern…",
       "source": "philevents",
       "source_keys": [
+        "philevents:573",
         "philevents:622",
         "philevents:581"
+      ]
+    },
+    {
+      "id": "f6c2a5575e79e8d1",
+      "title": "null",
+      "field": "phil",
+      "type": "Journal issue",
+      "deadline": "2027-01-15",
+      "deadline_auto": true,
+      "event_dates": "January 15, 2027",
+      "place": "",
+      "url": "https://philevents.org/event/show/149717",
+      "tags": [
+        "metaphysics and epistemology",
+        "science/logic/mathematics"
+      ],
+      "note": "Publication Name: Synthese Topical Collection: Against the Grain: Developing the Prospects of Non-Naturalistic Metaphysics of Science Call for Papers Synthese Topical Collection: Against the Grain: Developing the Prospects of…",
+      "source": "philevents",
+      "source_keys": [
+        "philevents:573",
+        "philevents:631"
       ]
     },
     {
@@ -1790,6 +1758,44 @@
       ]
     },
     {
+      "id": "3786407f0f38425e",
+      "title": "2027 MAP-Penn Conference on Solidarity and Social Movements",
+      "field": "phil",
+      "type": "Conference",
+      "deadline": "2027-01-20",
+      "deadline_auto": true,
+      "event_dates": "January 20, 2027",
+      "place": "",
+      "url": "https://philevents.org/event/show/157249",
+      "tags": [
+        "science/logic/mathematics"
+      ],
+      "note": "The University of Pennsylvania’s chapter of Minorities and Philosophy (MAP) is pleased to announce our eleventh annual conference, the MAP-Penn Conference on Solidarity and Social Movements, to be held on April 9-10, 2027. Keynote…",
+      "source": "philevents",
+      "source_keys": [
+        "philevents:631"
+      ]
+    },
+    {
+      "id": "dd623d1b295e7d74",
+      "title": "20th Information Ethics Roundtable",
+      "field": "phil",
+      "type": "Conference",
+      "deadline": "2027-01-20",
+      "deadline_auto": true,
+      "event_dates": "January 20, 2027",
+      "place": "",
+      "url": "https://philevents.org/event/show/157269",
+      "tags": [
+        "science/logic/mathematics"
+      ],
+      "note": "Please see full and updated details at https://blogs.uoregon.edu/ier2027/cfp/. Key dates: Submissions due (papers/panels) : January 20, 2027 by 11:59 PM (Pacific Time). Notification of acceptance : February 12, 2017. Full workshop paper…",
+      "source": "philevents",
+      "source_keys": [
+        "philevents:631"
+      ]
+    },
+    {
       "id": "01fdef8ab53a8949",
       "title": "Classifying the Mind: Ontological, Epistemological, and Methodological Issues in the Sciences of the Mind",
       "field": "phil",
@@ -1827,6 +1833,25 @@
       "source_keys": [
         "philevents:626",
         "philevents:622"
+      ]
+    },
+    {
+      "id": "576cd4ecc9afd3f7",
+      "title": "9th international SURe (Scientific Understanding and Representation)",
+      "field": "phil",
+      "type": "Conference",
+      "deadline": "2027-01-21",
+      "deadline_auto": true,
+      "event_dates": "January 21, 2027",
+      "place": "",
+      "url": "https://philevents.org/event/show/155717",
+      "tags": [
+        "science/logic/mathematics"
+      ],
+      "note": "Anonymized abstracts are due January 21st, 2027 (up to 750 words, excluding reference list). Form and Submission link: https://forms.gle/RtznsLi77WHsNHPo9 Note: after completing the above google form, you will be redirected to a site to…",
+      "source": "philevents",
+      "source_keys": [
+        "philevents:631"
       ]
     },
     {
@@ -3503,7 +3528,7 @@
       "type": "Edited volume",
       "deadline": "",
       "deadline_auto": false,
-      "event_dates": "Tomorrow",
+      "event_dates": "Today",
       "place": "",
       "url": "https://philevents.org/event/show/156201",
       "tags": [
@@ -3640,11 +3665,13 @@
       "place": "",
       "url": "https://philevents.org/event/show/157293",
       "tags": [
+        "social and political",
         "applied ethics"
       ],
       "note": "We are organising the seventh in our series of workshops in Philosophy of Psychiatry and Lived Experience. It will take place in-person at Oxford and online on 10-11 June 2027. If you are interested in presenting a paper please send an…",
       "source": "philevents",
       "source_keys": [
+        "philevents:613",
         "philevents:608"
       ]
     },
@@ -3813,6 +3840,7 @@
       "place": "",
       "url": "https://philevents.org/event/show/154877",
       "tags": [
+        "value theory",
         "history of Western philosophy",
         "philosophical traditions",
         "social and political"
@@ -3820,6 +3848,7 @@
       "note": "Carlyle Conference Call for Papers Thomas Carlyle and the Twenty-First Century Reexamining Carlyle Amid Political, Economic, Technological, and Religious Change University of New Hampshire May 28–29, 2027 Nearly a decade has passed since…",
       "source": "philevents",
       "source_keys": [
+        "philevents:601",
         "philevents:626",
         "philevents:622",
         "philevents:613"
