@@ -1,214 +1,8 @@
 {
-  "last_updated": "2026-12-15T19:43:45Z",
+  "last_updated": "2026-12-16T11:51:31Z",
   "failed_sources": [],
-  "item_count": 196,
+  "item_count": 190,
   "items": [
-    {
-      "id": "00bc94032fb3a891",
-      "title": "1st Interpersonal Philosophy Network Workshop",
-      "field": "phil",
-      "type": "Workshop",
-      "deadline": "2026-12-15",
-      "deadline_auto": true,
-      "event_dates": "Today",
-      "place": "",
-      "url": "https://philevents.org/event/show/154325",
-      "tags": [
-        "metaphysics and epistemology",
-        "value theory"
-      ],
-      "note": "1st Interpersonal Philosophy Network Workshop 2027 University of Lethbridge | 2-3 April 2027 The Interpersonal Philosophy Network (IPN) , in collaboration with the Critical Thinking & Civic Engagement Lab at the University of Lethbridge…",
-      "source": "philevents",
-      "source_keys": [
-        "philevents:573",
-        "philevents:601"
-      ]
-    },
-    {
-      "id": "0f447f1deb4dd398",
-      "title": "7th Annual NYU Philosophical Bioethics Workshop",
-      "field": "phil",
-      "type": "Workshop",
-      "deadline": "2026-12-15",
-      "deadline_auto": true,
-      "event_dates": "Today",
-      "place": "",
-      "url": "https://philevents.org/event/show/154989",
-      "tags": [
-        "value theory",
-        "applied ethics"
-      ],
-      "note": "The New York University Center for Bioethics is pleased to invite submissions of abstracts for the 7th Annual Philosophical Bioethics Workshop, to be held in person at NYU on Friday and Saturday, April 23-24, 2027. This year's keynote…",
-      "source": "philevents",
-      "source_keys": [
-        "philevents:601",
-        "philevents:608"
-      ]
-    },
-    {
-      "id": "3eaba5b3cf0b5c2d",
-      "title": "A cross-cultural, qualitative study on HPV vaccination intention",
-      "field": "phil",
-      "type": "Conference",
-      "deadline": "2026-12-15",
-      "deadline_auto": true,
-      "event_dates": "January 13, 2027",
-      "place": "Unknown",
-      "url": "https://philevents.org/event/show/153541",
-      "tags": [
-        "applied ethics"
-      ],
-      "note": "Venue: Unknown Speakers at this event: Konrad Henne Maria Alejandra Petino Zappala (Ruhr-Universität Bochum) Nora Heinzelmann (University of Heidelberg) We are delighted to announce the next series of UK XPHI Online. This is a monthly…",
-      "source": "philevents",
-      "source_keys": [
-        "philevents:608"
-      ]
-    },
-    {
-      "id": "6d1487f27f1fed36",
-      "title": "Future Workshop: Mind You! On Diversity, Inclusion and Justice in Neuroethics",
-      "field": "phil",
-      "type": "Workshop",
-      "deadline": "2026-12-15",
-      "deadline_auto": true,
-      "event_dates": "Today",
-      "place": "",
-      "url": "https://philevents.org/event/show/156469",
-      "tags": [
-        "value theory",
-        "applied ethics",
-        "gender/race/sexuality"
-      ],
-      "note": "Neuroethics aspires to address questions of broad human significance. Yet the perspectives informing its concepts, assumptions and ethical judgments do not always reflect the diversity of human experience. What conceptions of normality…",
-      "source": "philevents",
-      "source_keys": [
-        "philevents:601",
-        "philevents:608",
-        "philevents:640"
-      ]
-    },
-    {
-      "id": "188f76eef60c2ea7",
-      "title": "Moral Methodology Workshop",
-      "field": "phil",
-      "type": "Workshop",
-      "deadline": "2026-12-15",
-      "deadline_auto": true,
-      "event_dates": "Today",
-      "place": "",
-      "url": "https://philevents.org/event/show/155253",
-      "tags": [
-        "value theory"
-      ],
-      "note": "The Moral Methodology Workshop will bring together philosophers working on questions related to methodology in ethical inquiry. While philosophical methodology has received greater attention in recent years, there remain methodological…",
-      "source": "philevents",
-      "source_keys": [
-        "philevents:601"
-      ]
-    },
-    {
-      "id": "e360707de9ef4753",
-      "title": "NARRABODY: Narrative and Body in Post-Stroke Selfhood. A Longitudinal Qualitative Study",
-      "field": "phil",
-      "type": "Conference",
-      "deadline": "2026-12-15",
-      "deadline_auto": true,
-      "event_dates": "January 13, 2027",
-      "place": "Unknown",
-      "url": "https://philevents.org/event/show/153537",
-      "tags": [
-        "metaphysics and epistemology",
-        "applied ethics"
-      ],
-      "note": "Venue: Unknown Speakers at this event: Camille Lépingle (Ecole Normale Supérieure de Lyon) We are delighted to announce the next series of UK XPHI Online. This is a monthly online workshop devoted to discussion of work in progress in…",
-      "source": "philevents",
-      "source_keys": [
-        "philevents:573",
-        "philevents:608"
-      ]
-    },
-    {
-      "id": "8710bf98d933b4b1",
-      "title": "null",
-      "field": "phil",
-      "type": "Journal issue",
-      "deadline": "2026-12-15",
-      "deadline_auto": true,
-      "event_dates": "Today",
-      "place": "",
-      "url": "https://philevents.org/event/show/155793",
-      "tags": [
-        "value theory",
-        "philosophical traditions",
-        "social and political",
-        "continental"
-      ],
-      "note": "Publication Name: Call for Papers (Special Issue) - Play and Phenomenology: World, Symbol, Resistance This special issue of Tijdschrift voor Filosofie: Louvain Journal of Philosophy explores the philosophical significance of play within…",
-      "source": "philevents",
-      "source_keys": [
-        "philevents:601",
-        "philevents:622",
-        "philevents:613",
-        "philevents:590"
-      ]
-    },
-    {
-      "id": "dec7f790c22e4412",
-      "title": "null",
-      "field": "phil",
-      "type": "Journal issue",
-      "deadline": "2026-12-15",
-      "deadline_auto": true,
-      "event_dates": "Today",
-      "place": "",
-      "url": "https://philevents.org/event/show/151001",
-      "tags": [
-        "science/logic/mathematics"
-      ],
-      "note": "Publication Name: Synthese Topical Collection: Severity and Learning from Error Synthese Topical Collection: Severity and Learning from Error Call for Papers This Topical Collection examines how inquiry learns from error by focusing on a…",
-      "source": "philevents",
-      "source_keys": [
-        "philevents:631"
-      ]
-    },
-    {
-      "id": "d2c84937843596fc",
-      "title": "Siracusa Winter Workshop on Plato’s Republic Book 4",
-      "field": "phil",
-      "type": "Workshop",
-      "deadline": "2026-12-15",
-      "deadline_auto": true,
-      "event_dates": "January 3, 2027 - January 8, 2027",
-      "place": "Unknown",
-      "url": "https://philevents.org/event/show/155209",
-      "tags": [
-        "history of Western philosophy"
-      ],
-      "note": "Venue: Unknown We are delighted to announce the details for the fourth Winter Workshop on Plato's Republic , to be held in Siracusa, Sicily from 3rd - 8th January 2027. We have added an extra day to this year's workshop to give…",
-      "source": "philevents",
-      "source_keys": [
-        "philevents:626"
-      ]
-    },
-    {
-      "id": "3fafbbc72de277ac",
-      "title": "TOMATO²",
-      "field": "phil",
-      "type": "Conference",
-      "deadline": "2026-12-15",
-      "deadline_auto": true,
-      "event_dates": "Today",
-      "place": "",
-      "url": "https://philevents.org/event/show/127430",
-      "tags": [
-        "value theory"
-      ],
-      "note": "TOMATO²—pronounced “tomāto, tomɑto”—is T alks O n M orality A cross T he O cean, a workshop aimed at promoting professional engagement between ethicists on both sides of the Atlantic. We aim to provide travel and lodging for all speakers…",
-      "source": "philevents",
-      "source_keys": [
-        "philevents:601"
-      ]
-    },
     {
       "id": "80127d3645f78cba",
       "title": "AI/Technology for Democratic Information-Flows Workshop (AI-DIF)",
@@ -1300,6 +1094,7 @@
       "url": "https://philevents.org/event/show/157173",
       "tags": [
         "metaphysics and epistemology",
+        "value theory",
         "science/logic/mathematics",
         "applied ethics"
       ],
@@ -1307,6 +1102,7 @@
       "source": "philevents",
       "source_keys": [
         "philevents:573",
+        "philevents:601",
         "philevents:631",
         "philevents:608"
       ]
@@ -1431,6 +1227,25 @@
       "source": "philevents",
       "source_keys": [
         "philevents:626"
+      ]
+    },
+    {
+      "id": "e8648f75cc55f2ce",
+      "title": "Mundane Religion — 2027 Graduate Student Conference",
+      "field": "phil",
+      "type": "Conference",
+      "deadline": "2027-01-15",
+      "deadline_auto": true,
+      "event_dates": "January 15, 2027",
+      "place": "",
+      "url": "https://philevents.org/event/show/156125",
+      "tags": [
+        "metaphysics and epistemology"
+      ],
+      "note": "What makes something seem boring or unremarkable? What makes it worthy of attention? How do everyday actions shape how we live, think, and understand ourselves? Syracuse University’s Department of Religion invites proposals for Mundane…",
+      "source": "philevents",
+      "source_keys": [
+        "philevents:573"
       ]
     },
     {
@@ -1895,6 +1710,25 @@
       ]
     },
     {
+      "id": "42205e1bc850b56a",
+      "title": "2027 Rotman Graduate Student Conference: Philosophical Issues in Scientific Uncertainty",
+      "field": "phil",
+      "type": "Conference",
+      "deadline": "2027-01-29",
+      "deadline_auto": true,
+      "event_dates": "January 29, 2027",
+      "place": "",
+      "url": "https://philevents.org/event/show/156173",
+      "tags": [
+        "science/logic/mathematics"
+      ],
+      "note": "This year’s conference theme is “Philosophical Issues in Scientific Uncertainty.” We invite submissions addressing ethical, epistemological, and conceptual questions that arise within and across the sciencesregarding uncertainty. Graduate…",
+      "source": "philevents",
+      "source_keys": [
+        "philevents:631"
+      ]
+    },
+    {
       "id": "0ea09947ae45550b",
       "title": "Graduate Student Workshop in Feminist Philosophy at Georgia State University",
       "field": "phil",
@@ -2338,6 +2172,27 @@
       "source": "philevents",
       "source_keys": [
         "philevents:608"
+      ]
+    },
+    {
+      "id": "a48c6f82a9283370",
+      "title": "null",
+      "field": "phil",
+      "type": "Conference",
+      "deadline": "2027-02-15",
+      "deadline_auto": true,
+      "event_dates": "February 15, 2027",
+      "place": "",
+      "url": "https://philevents.org/event/show/157217",
+      "tags": [
+        "history of Western philosophy",
+        "philosophical traditions"
+      ],
+      "note": "Publication Name: Idealism(s) before Idealism In his influential 1982 paper, “Idealism and Greek Philosophy: What Descartes Saw and Berkeley Missed”, Myles Burnyeat argued that idealism was an essentially modern philosophical invention…",
+      "source": "philevents",
+      "source_keys": [
+        "philevents:626",
+        "philevents:622"
       ]
     },
     {
@@ -3264,6 +3119,7 @@
       "place": "",
       "url": "https://philevents.org/event/show/157285",
       "tags": [
+        "value theory",
         "science/logic/mathematics",
         "social and political",
         "applied ethics"
@@ -3271,6 +3127,7 @@
       "note": "[Note: A previous version of this post contains an incorrect email address. Please use the corrected address provided below for all abstract submissions. We apologize for the inconvenience. If you have any enquiries about the workshop…",
       "source": "philevents",
       "source_keys": [
+        "philevents:601",
         "philevents:631",
         "philevents:613",
         "philevents:608"
@@ -3522,29 +3379,6 @@
       ]
     },
     {
-      "id": "fc23e779c6eedc9a",
-      "title": "null",
-      "field": "phil",
-      "type": "Edited volume",
-      "deadline": "",
-      "deadline_auto": false,
-      "event_dates": "Today",
-      "place": "",
-      "url": "https://philevents.org/event/show/156201",
-      "tags": [
-        "value theory",
-        "science/logic/mathematics",
-        "applied ethics"
-      ],
-      "note": "Publication Name: The Conditions of Intimacy. Human Relationships with AI and Robots We invite abstracts for a proposed edited volume examining the nature, conditions, and value of intimacy in relationships involving artificial…",
-      "source": "philevents",
-      "source_keys": [
-        "philevents:601",
-        "philevents:631",
-        "philevents:608"
-      ]
-    },
-    {
       "id": "57432629ff24d6e4",
       "title": "null",
       "field": "phil",
@@ -3599,6 +3433,25 @@
       "source": "philevents",
       "source_keys": [
         "philevents:626"
+      ]
+    },
+    {
+      "id": "2e1df78eb63b46a2",
+      "title": "null",
+      "field": "phil",
+      "type": "Journal issue",
+      "deadline": "",
+      "deadline_auto": false,
+      "event_dates": "March 31, 2027",
+      "place": "",
+      "url": "https://philevents.org/event/show/154557",
+      "tags": [
+        "applied ethics"
+      ],
+      "note": "Publication Name: AI for Good for the Disability Community, Topical Collection in AI & Ethics This topical collection invites contributions that critically examine whether and how AI can be used for good for people with disabilities, with…",
+      "source": "philevents",
+      "source_keys": [
+        "philevents:608"
       ]
     },
     {
@@ -3731,6 +3584,25 @@
       ]
     },
     {
+      "id": "6d5bd392ecedc6b8",
+      "title": "Sein und Zeit Today: Relevance and Resonance",
+      "field": "phil",
+      "type": "Conference",
+      "deadline": "",
+      "deadline_auto": false,
+      "event_dates": "February 17, 2027 - February 19, 2027",
+      "place": "Unknown",
+      "url": "https://philevents.org/event/show/149993",
+      "tags": [
+        "philosophical traditions"
+      ],
+      "note": "Venue: Unknown The conference Sein und Zeit Today: Relevance and Resonance is organized by the Centro Studi di Critica Heideggeriana (CSCH) on the occasion of the centenary of the publication of Being and Time by Martin Heidegger. The…",
+      "source": "philevents",
+      "source_keys": [
+        "philevents:622"
+      ]
+    },
+    {
       "id": "f3a5ffc1d2929129",
       "title": "Social Ontology and Collective Intentionality 2027",
       "field": "phil",
@@ -3741,12 +3613,14 @@
       "place": "",
       "url": "https://philevents.org/event/show/155177",
       "tags": [
-        "metaphysics and epistemology"
+        "metaphysics and epistemology",
+        "value theory"
       ],
       "note": "The International Social Ontology Society annual conference The conference will be held in person in the Music Building on the campus of Ohio State University, Columbus, Ohio USA from July 27-30 (free air-conditioning). Social Ontology &…",
       "source": "philevents",
       "source_keys": [
-        "philevents:573"
+        "philevents:573",
+        "philevents:601"
       ]
     },
     {
@@ -3760,12 +3634,14 @@
       "place": "Hilton Boston Park Plaza, 50 Park Plaza",
       "url": "https://philevents.org/event/show/150997",
       "tags": [
+        "value theory",
         "history of Western philosophy",
         "philosophical traditions"
       ],
       "note": "Venue: Hilton Boston Park Plaza, 50 Park Plaza The Society for Philosophy in the Contemporary World will sponsor an affiliated-group session at the 2027 APA Eastern Division Meeting in Boston, Massachusetts. Please see the associated CFP…",
       "source": "philevents",
       "source_keys": [
+        "philevents:601",
         "philevents:626",
         "philevents:622"
       ]

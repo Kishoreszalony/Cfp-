@@ -6,152 +6,6 @@ METHOD:PUBLISH
 X-WR-CALNAME:CFP desk deadlines
 X-WR-CALDESC:Upcoming call for papers deadlines in Philosophy and Economics
 BEGIN:VEVENT
-UID:00bc94032fb3a891@cfp-desk
-DTSTAMP:20261215T000000Z
-DTSTART;VALUE=DATE:20261215
-DTEND;VALUE=DATE:20261216
-SUMMARY:1st Interpersonal Philosophy Network Workshop [CFP]
-DESCRIPTION:Philosophy — Workshop\nEvent dates: Today\n1st Interpersonal 
- Philosophy Network Workshop 2027 University of Lethbridge | 2-3 April 2027
-  The Interpersonal Philosophy Network (IPN) \, in collaboration with the C
- ritical Thinking & Civic Engagement Lab at the University of Lethbridge…
- \nDeadline read automatically\; confirm on the call.\nCall: https://philev
- ents.org/event/show/154325
-URL:https://philevents.org/event/show/154325
-END:VEVENT
-BEGIN:VEVENT
-UID:0f447f1deb4dd398@cfp-desk
-DTSTAMP:20261215T000000Z
-DTSTART;VALUE=DATE:20261215
-DTEND;VALUE=DATE:20261216
-SUMMARY:7th Annual NYU Philosophical Bioethics Workshop [CFP]
-DESCRIPTION:Philosophy — Workshop\nEvent dates: Today\nThe New York Unive
- rsity Center for Bioethics is pleased to invite submissions of abstracts f
- or the 7th Annual Philosophical Bioethics Workshop\, to be held in person 
- at NYU on Friday and Saturday\, April 23-24\, 2027. This year's keynote…
- \nDeadline read automatically\; confirm on the call.\nCall: https://philev
- ents.org/event/show/154989
-URL:https://philevents.org/event/show/154989
-END:VEVENT
-BEGIN:VEVENT
-UID:3eaba5b3cf0b5c2d@cfp-desk
-DTSTAMP:20261215T000000Z
-DTSTART;VALUE=DATE:20261215
-DTEND;VALUE=DATE:20261216
-SUMMARY:A cross-cultural\, qualitative study on HPV vaccination intention [
- CFP]
-DESCRIPTION:Philosophy — Conference\nEvent dates: January 13\, 2027\nPlac
- e: Unknown\nVenue: Unknown Speakers at this event: Konrad Henne Maria Alej
- andra Petino Zappala (Ruhr-Universität Bochum) Nora Heinzelmann (Universi
- ty of Heidelberg) We are delighted to announce the next series of UK XPHI 
- Online. This is a monthly…\nDeadline read automatically\; confirm on the
-  call.\nCall: https://philevents.org/event/show/153541
-LOCATION:Unknown
-URL:https://philevents.org/event/show/153541
-END:VEVENT
-BEGIN:VEVENT
-UID:6d1487f27f1fed36@cfp-desk
-DTSTAMP:20261215T000000Z
-DTSTART;VALUE=DATE:20261215
-DTEND;VALUE=DATE:20261216
-SUMMARY:Future Workshop: Mind You! On Diversity\, Inclusion and Justice in 
- Neuroethics [CFP]
-DESCRIPTION:Philosophy — Workshop\nEvent dates: Today\nNeuroethics aspire
- s to address questions of broad human significance. Yet the perspectives i
- nforming its concepts\, assumptions and ethical judgments do not always re
- flect the diversity of human experience. What conceptions of normality…\
- nDeadline read automatically\; confirm on the call.\nCall: https://phileve
- nts.org/event/show/156469
-URL:https://philevents.org/event/show/156469
-END:VEVENT
-BEGIN:VEVENT
-UID:188f76eef60c2ea7@cfp-desk
-DTSTAMP:20261215T000000Z
-DTSTART;VALUE=DATE:20261215
-DTEND;VALUE=DATE:20261216
-SUMMARY:Moral Methodology Workshop [CFP]
-DESCRIPTION:Philosophy — Workshop\nEvent dates: Today\nThe Moral Methodol
- ogy Workshop will bring together philosophers working on questions related
-  to methodology in ethical inquiry. While philosophical methodology has re
- ceived greater attention in recent years\, there remain methodological…\
- nDeadline read automatically\; confirm on the call.\nCall: https://phileve
- nts.org/event/show/155253
-URL:https://philevents.org/event/show/155253
-END:VEVENT
-BEGIN:VEVENT
-UID:e360707de9ef4753@cfp-desk
-DTSTAMP:20261215T000000Z
-DTSTART;VALUE=DATE:20261215
-DTEND;VALUE=DATE:20261216
-SUMMARY:NARRABODY: Narrative and Body in Post-Stroke Selfhood. A Longitudin
- al Qualitative Study [CFP]
-DESCRIPTION:Philosophy — Conference\nEvent dates: January 13\, 2027\nPlac
- e: Unknown\nVenue: Unknown Speakers at this event: Camille Lépingle (Ecol
- e Normale Supérieure de Lyon) We are delighted to announce the next serie
- s of UK XPHI Online. This is a monthly online workshop devoted to discussi
- on of work in progress in…\nDeadline read automatically\; confirm on the
-  call.\nCall: https://philevents.org/event/show/153537
-LOCATION:Unknown
-URL:https://philevents.org/event/show/153537
-END:VEVENT
-BEGIN:VEVENT
-UID:8710bf98d933b4b1@cfp-desk
-DTSTAMP:20261215T000000Z
-DTSTART;VALUE=DATE:20261215
-DTEND;VALUE=DATE:20261216
-SUMMARY:null [CFP]
-DESCRIPTION:Philosophy — Journal issue\nEvent dates: Today\nPublication N
- ame: Call for Papers (Special Issue) - Play and Phenomenology: World\, Sym
- bol\, Resistance This special issue of Tijdschrift voor Filosofie: Louvain
-  Journal of Philosophy explores the philosophical significance of play wit
- hin…\nDeadline read automatically\; confirm on the call.\nCall: https://
- philevents.org/event/show/155793
-URL:https://philevents.org/event/show/155793
-END:VEVENT
-BEGIN:VEVENT
-UID:dec7f790c22e4412@cfp-desk
-DTSTAMP:20261215T000000Z
-DTSTART;VALUE=DATE:20261215
-DTEND;VALUE=DATE:20261216
-SUMMARY:null [CFP]
-DESCRIPTION:Philosophy — Journal issue\nEvent dates: Today\nPublication N
- ame: Synthese Topical Collection: Severity and Learning from Error Synthes
- e Topical Collection: Severity and Learning from Error Call for Papers Thi
- s Topical Collection examines how inquiry learns from error by focusing on
-  a…\nDeadline read automatically\; confirm on the call.\nCall: https://p
- hilevents.org/event/show/151001
-URL:https://philevents.org/event/show/151001
-END:VEVENT
-BEGIN:VEVENT
-UID:d2c84937843596fc@cfp-desk
-DTSTAMP:20261215T000000Z
-DTSTART;VALUE=DATE:20261215
-DTEND;VALUE=DATE:20261216
-SUMMARY:Siracusa Winter Workshop on Plato’s Republic Book 4 [CFP]
-DESCRIPTION:Philosophy — Workshop\nEvent dates: January 3\, 2027 - Januar
- y 8\, 2027\nPlace: Unknown\nVenue: Unknown We are delighted to announce th
- e details for the fourth Winter Workshop on Plato's Republic \, to be held
-  in Siracusa\, Sicily from 3rd - 8th January 2027. We have added an extra 
- day to this year's workshop to give…\nDeadline read automatically\; conf
- irm on the call.\nCall: https://philevents.org/event/show/155209
-LOCATION:Unknown
-URL:https://philevents.org/event/show/155209
-END:VEVENT
-BEGIN:VEVENT
-UID:3fafbbc72de277ac@cfp-desk
-DTSTAMP:20261215T000000Z
-DTSTART;VALUE=DATE:20261215
-DTEND;VALUE=DATE:20261216
-SUMMARY:TOMATO² [CFP]
-DESCRIPTION:Philosophy — Conference\nEvent dates: Today\nTOMATO²—prono
- unced “tomāto\, tomɑto”—is T alks O n M orality A cross T he O cea
- n\, a workshop aimed at promoting professional engagement between ethicist
- s on both sides of the Atlantic. We aim to provide travel and lodging for 
- all speakers…\nDeadline read automatically\; confirm on the call.\nCall:
-  https://philevents.org/event/show/127430
-URL:https://philevents.org/event/show/127430
-END:VEVENT
-BEGIN:VEVENT
 UID:80127d3645f78cba@cfp-desk
 DTSTAMP:20261218T000000Z
 DTSTART;VALUE=DATE:20261218
@@ -1005,6 +859,20 @@ DESCRIPTION:Philosophy — Conference\nEvent dates: January 15\, 2027\nCall
 URL:https://philevents.org/event/show/156253
 END:VEVENT
 BEGIN:VEVENT
+UID:e8648f75cc55f2ce@cfp-desk
+DTSTAMP:20270115T000000Z
+DTSTART;VALUE=DATE:20270115
+DTEND;VALUE=DATE:20270116
+SUMMARY:Mundane Religion — 2027 Graduate Student Conference [CFP]
+DESCRIPTION:Philosophy — Conference\nEvent dates: January 15\, 2027\nWhat
+  makes something seem boring or unremarkable? What makes it worthy of atte
+ ntion? How do everyday actions shape how we live\, think\, and understand 
+ ourselves? Syracuse University’s Department of Religion invites proposal
+ s for Mundane…\nDeadline read automatically\; confirm on the call.\nCall
+ : https://philevents.org/event/show/156125
+URL:https://philevents.org/event/show/156125
+END:VEVENT
+BEGIN:VEVENT
 UID:287e6572f0574331@cfp-desk
 DTSTAMP:20270115T000000Z
 DTSTART;VALUE=DATE:20270115
@@ -1339,6 +1207,21 @@ DESCRIPTION:Philosophy — Conference\nEvent dates: January 24\, 2027\nPubl
 URL:https://philevents.org/event/show/155813
 END:VEVENT
 BEGIN:VEVENT
+UID:42205e1bc850b56a@cfp-desk
+DTSTAMP:20270129T000000Z
+DTSTART;VALUE=DATE:20270129
+DTEND;VALUE=DATE:20270130
+SUMMARY:2027 Rotman Graduate Student Conference: Philosophical Issues in Sc
+ ientific Uncertainty [CFP]
+DESCRIPTION:Philosophy — Conference\nEvent dates: January 29\, 2027\nThis
+  year’s conference theme is “Philosophical Issues in Scientific Uncert
+ ainty.” We invite submissions addressing ethical\, epistemological\, and
+  conceptual questions that arise within and across the sciencesregarding u
+ ncertainty. Graduate…\nDeadline read automatically\; confirm on the call
+ .\nCall: https://philevents.org/event/show/156173
+URL:https://philevents.org/event/show/156173
+END:VEVENT
+BEGIN:VEVENT
 UID:0ea09947ae45550b@cfp-desk
 DTSTAMP:20270129T000000Z
 DTSTART;VALUE=DATE:20270129
@@ -1658,6 +1541,20 @@ DESCRIPTION:Philosophy — Workshop\nEvent dates: March 11\, 2027 - March 1
  7409
 LOCATION:1 Arts Road
 URL:https://philevents.org/event/show/157409
+END:VEVENT
+BEGIN:VEVENT
+UID:a48c6f82a9283370@cfp-desk
+DTSTAMP:20270215T000000Z
+DTSTART;VALUE=DATE:20270215
+DTEND;VALUE=DATE:20270216
+SUMMARY:null [CFP]
+DESCRIPTION:Philosophy — Conference\nEvent dates: February 15\, 2027\nPub
+ lication Name: Idealism(s) before Idealism In his influential 1982 paper\,
+  “Idealism and Greek Philosophy: What Descartes Saw and Berkeley Missed
+ ”\, Myles Burnyeat argued that idealism was an essentially modern philos
+ ophical invention…\nDeadline read automatically\; confirm on the call.\n
+ Call: https://philevents.org/event/show/157217
+URL:https://philevents.org/event/show/157217
 END:VEVENT
 BEGIN:VEVENT
 UID:9eb2483e0c731309@cfp-desk
