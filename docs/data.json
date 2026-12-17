@@ -1,5 +1,5 @@
 {
-  "last_updated": "2026-12-16T11:51:31Z",
+  "last_updated": "2026-12-17T06:19:36Z",
   "failed_sources": [],
   "item_count": 190,
   "items": [
@@ -10,7 +10,7 @@
       "type": "Workshop",
       "deadline": "2026-12-18",
       "deadline_auto": true,
-      "event_dates": "December 18, 2026",
+      "event_dates": "Tomorrow",
       "place": "",
       "url": "https://philevents.org/event/show/155545",
       "tags": [
@@ -33,7 +33,7 @@
       "type": "Workshop",
       "deadline": "2026-12-18",
       "deadline_auto": true,
-      "event_dates": "December 18, 2026",
+      "event_dates": "Tomorrow",
       "place": "",
       "url": "https://philevents.org/event/show/155477",
       "tags": [
@@ -198,6 +198,25 @@
         "philevents:631",
         "philevents:613",
         "philevents:600"
+      ]
+    },
+    {
+      "id": "f803ddcb116bcb77",
+      "title": "Non-ideal communication and the architecture of the common ground (NICTACG)",
+      "field": "phil",
+      "type": "Conference",
+      "deadline": "2026-12-21",
+      "deadline_auto": true,
+      "event_dates": "December 21, 2026",
+      "place": "",
+      "url": "https://philevents.org/event/show/155725",
+      "tags": [
+        "metaphysics and epistemology"
+      ],
+      "note": "In recent years, the “social” turn in philosophy of language has generated a growing body of work that challenges the standard Gricean–Stalnakerian picture of communication and its understanding of the common ground. This literature…",
+      "source": "philevents",
+      "source_keys": [
+        "philevents:573"
       ]
     },
     {
@@ -1108,6 +1127,25 @@
       ]
     },
     {
+      "id": "6054cd6481f97d8b",
+      "title": "11th Bielefeld-Southampton-Berlin (BiSoBer) Normativity Workshop",
+      "field": "phil",
+      "type": "Workshop",
+      "deadline": "2027-01-15",
+      "deadline_auto": true,
+      "event_dates": "January 15, 2027",
+      "place": "",
+      "url": "https://philevents.org/event/show/155285",
+      "tags": [
+        "metaphysics and epistemology"
+      ],
+      "note": "We invite submissions on normativity in and across different domains—moral, prudential, epistemic, aesthetic, legal, semantic, and so on – as well as on general questions concerning reasons, rationality, obligation, fittingness, value…",
+      "source": "philevents",
+      "source_keys": [
+        "philevents:573"
+      ]
+    },
+    {
       "id": "033971742595a57d",
       "title": "3rd Dortmund Disputes on Economic Justice",
       "field": "phil",
@@ -1413,6 +1451,29 @@
       ]
     },
     {
+      "id": "a7437d2a836cd4dd",
+      "title": "Who counts & how are they counted? Population categories and patient perspectives",
+      "field": "phil",
+      "type": "Conference",
+      "deadline": "2027-01-15",
+      "deadline_auto": true,
+      "event_dates": "January 15, 2027",
+      "place": "",
+      "url": "https://philevents.org/event/show/157641",
+      "tags": [
+        "science/logic/mathematics",
+        "applied ethics",
+        "gender/race/sexuality"
+      ],
+      "note": "Who counts & how are they counted? Population categories and patient perspectives International Philosophy of Medicine Roundtable Dalhousie University, Halifax, Canada Keynote Speakers Sarah Richardson (Harvard University) Alexander…",
+      "source": "philevents",
+      "source_keys": [
+        "philevents:631",
+        "philevents:608",
+        "philevents:640"
+      ]
+    },
+    {
       "id": "a007291e2df79dca",
       "title": "York University Seminar in Early Modern Philosophy",
       "field": "phil",
@@ -1707,25 +1768,6 @@
       "source_keys": [
         "philevents:626",
         "philevents:622"
-      ]
-    },
-    {
-      "id": "42205e1bc850b56a",
-      "title": "2027 Rotman Graduate Student Conference: Philosophical Issues in Scientific Uncertainty",
-      "field": "phil",
-      "type": "Conference",
-      "deadline": "2027-01-29",
-      "deadline_auto": true,
-      "event_dates": "January 29, 2027",
-      "place": "",
-      "url": "https://philevents.org/event/show/156173",
-      "tags": [
-        "science/logic/mathematics"
-      ],
-      "note": "This year’s conference theme is “Philosophical Issues in Scientific Uncertainty.” We invite submissions addressing ethical, epistemological, and conceptual questions that arise within and across the sciencesregarding uncertainty. Graduate…",
-      "source": "philevents",
-      "source_keys": [
-        "philevents:631"
       ]
     },
     {
@@ -3581,46 +3623,6 @@
       "source": "econbiz",
       "source_keys": [
         "econbiz:2027"
-      ]
-    },
-    {
-      "id": "6d5bd392ecedc6b8",
-      "title": "Sein und Zeit Today: Relevance and Resonance",
-      "field": "phil",
-      "type": "Conference",
-      "deadline": "",
-      "deadline_auto": false,
-      "event_dates": "February 17, 2027 - February 19, 2027",
-      "place": "Unknown",
-      "url": "https://philevents.org/event/show/149993",
-      "tags": [
-        "philosophical traditions"
-      ],
-      "note": "Venue: Unknown The conference Sein und Zeit Today: Relevance and Resonance is organized by the Centro Studi di Critica Heideggeriana (CSCH) on the occasion of the centenary of the publication of Being and Time by Martin Heidegger. The…",
-      "source": "philevents",
-      "source_keys": [
-        "philevents:622"
-      ]
-    },
-    {
-      "id": "f3a5ffc1d2929129",
-      "title": "Social Ontology and Collective Intentionality 2027",
-      "field": "phil",
-      "type": "Conference",
-      "deadline": "",
-      "deadline_auto": false,
-      "event_dates": "January 11, 2027",
-      "place": "",
-      "url": "https://philevents.org/event/show/155177",
-      "tags": [
-        "metaphysics and epistemology",
-        "value theory"
-      ],
-      "note": "The International Social Ontology Society annual conference The conference will be held in person in the Music Building on the campus of Ohio State University, Columbus, Ohio USA from July 27-30 (free air-conditioning). Social Ontology &…",
-      "source": "philevents",
-      "source_keys": [
-        "philevents:573",
-        "philevents:601"
       ]
     },
     {

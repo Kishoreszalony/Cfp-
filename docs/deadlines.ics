@@ -12,12 +12,12 @@ DTSTART;VALUE=DATE:20261218
 DTEND;VALUE=DATE:20261219
 SUMMARY:AI/Technology for Democratic Information-Flows Workshop (AI-DIF) [C
  FP]
-DESCRIPTION:Philosophy — Workshop\nEvent dates: December 18\, 2026\nCall 
- for Abstracts: AI/Technology for Democratic Information-Flows Workshop (AI
- -DIF Workshop) We are excited to announce a workshop on using AI/technolog
- y to promote democratic information flows\, to be held June 18-19\, 2027 a
- t the…\nDeadline read automatically\; confirm on the call.\nCall: https:
- //philevents.org/event/show/155545
+DESCRIPTION:Philosophy — Workshop\nEvent dates: Tomorrow\nCall for Abstra
+ cts: AI/Technology for Democratic Information-Flows Workshop (AI-DIF Works
+ hop) We are excited to announce a workshop on using AI/technology to promo
+ te democratic information flows\, to be held June 18-19\, 2027 at the…\n
+ Deadline read automatically\; confirm on the call.\nCall: https://phileven
+ ts.org/event/show/155545
 URL:https://philevents.org/event/show/155545
 END:VEVENT
 BEGIN:VEVENT
@@ -27,12 +27,12 @@ DTSTART;VALUE=DATE:20261218
 DTEND;VALUE=DATE:20261219
 SUMMARY:North American Summer School in Logic\, Language\, and Information 
  (NASSLLI) [CFP]
-DESCRIPTION:Philosophy — Workshop\nEvent dates: December 18\, 2026\nThe p
- hilosophy department at Kansas State University is happy to invite course 
- proposals for the 2027 North American Summer School in Logic\, Language\, 
- and Information (NASSLLI) to be held June 21-25\, 2027 at Kansas State Uni
- versity in…\nDeadline read automatically\; confirm on the call.\nCall: h
- ttps://philevents.org/event/show/155477
+DESCRIPTION:Philosophy — Workshop\nEvent dates: Tomorrow\nThe philosophy 
+ department at Kansas State University is happy to invite course proposals 
+ for the 2027 North American Summer School in Logic\, Language\, and Inform
+ ation (NASSLLI) to be held June 21-25\, 2027 at Kansas State University in
+ …\nDeadline read automatically\; confirm on the call.\nCall: https://phi
+ levents.org/event/show/155477
 URL:https://philevents.org/event/show/155477
 END:VEVENT
 BEGIN:VEVENT
@@ -141,6 +141,21 @@ DESCRIPTION:Philosophy — Conference\nEvent dates: December 20\, 2026\nPub
  ccess · Biannual The…\nDeadline read automatically\; confirm on the cal
  l.\nCall: https://philevents.org/event/show/153269
 URL:https://philevents.org/event/show/153269
+END:VEVENT
+BEGIN:VEVENT
+UID:f803ddcb116bcb77@cfp-desk
+DTSTAMP:20261221T000000Z
+DTSTART;VALUE=DATE:20261221
+DTEND;VALUE=DATE:20261222
+SUMMARY:Non-ideal communication and the architecture of the common ground (
+ NICTACG) [CFP]
+DESCRIPTION:Philosophy — Conference\nEvent dates: December 21\, 2026\nIn 
+ recent years\, the “social” turn in philosophy of language has generat
+ ed a growing body of work that challenges the standard Gricean–Stalnaker
+ ian picture of communication and its understanding of the common ground. T
+ his literature…\nDeadline read automatically\; confirm on the call.\nCal
+ l: https://philevents.org/event/show/155725
+URL:https://philevents.org/event/show/155725
 END:VEVENT
 BEGIN:VEVENT
 UID:21d3f96fedc45a2b@cfp-desk
@@ -769,6 +784,21 @@ DESCRIPTION:Philosophy — Conference\nEvent dates: January 12\, 2027\nCall
 URL:https://philevents.org/event/show/157173
 END:VEVENT
 BEGIN:VEVENT
+UID:6054cd6481f97d8b@cfp-desk
+DTSTAMP:20270115T000000Z
+DTSTART;VALUE=DATE:20270115
+DTEND;VALUE=DATE:20270116
+SUMMARY:11th Bielefeld-Southampton-Berlin (BiSoBer) Normativity Workshop [C
+ FP]
+DESCRIPTION:Philosophy — Workshop\nEvent dates: January 15\, 2027\nWe inv
+ ite submissions on normativity in and across different domains—moral\, p
+ rudential\, epistemic\, aesthetic\, legal\, semantic\, and so on – as we
+ ll as on general questions concerning reasons\, rationality\, obligation\,
+  fittingness\, value…\nDeadline read automatically\; confirm on the call
+ .\nCall: https://philevents.org/event/show/155285
+URL:https://philevents.org/event/show/155285
+END:VEVENT
+BEGIN:VEVENT
 UID:033971742595a57d@cfp-desk
 DTSTAMP:20270115T000000Z
 DTSTART;VALUE=DATE:20270115
@@ -989,6 +1019,21 @@ DESCRIPTION:Philosophy — Conference\nEvent dates: January 15\, 2027\nWe i
 URL:https://philevents.org/event/show/157185
 END:VEVENT
 BEGIN:VEVENT
+UID:a7437d2a836cd4dd@cfp-desk
+DTSTAMP:20270115T000000Z
+DTSTART;VALUE=DATE:20270115
+DTEND;VALUE=DATE:20270116
+SUMMARY:Who counts & how are they counted? Population categories and patien
+ t perspectives [CFP]
+DESCRIPTION:Philosophy — Conference\nEvent dates: January 15\, 2027\nWho 
+ counts & how are they counted? Population categories and patient perspecti
+ ves International Philosophy of Medicine Roundtable Dalhousie University\,
+  Halifax\, Canada Keynote Speakers Sarah Richardson (Harvard University) A
+ lexander…\nDeadline read automatically\; confirm on the call.\nCall: htt
+ ps://philevents.org/event/show/157641
+URL:https://philevents.org/event/show/157641
+END:VEVENT
+BEGIN:VEVENT
 UID:a007291e2df79dca@cfp-desk
 DTSTAMP:20270115T000000Z
 DTSTART;VALUE=DATE:20270115
@@ -1205,21 +1250,6 @@ DESCRIPTION:Philosophy — Conference\nEvent dates: January 24\, 2027\nPubl
  (MUJE)\, one…\nDeadline read automatically\; confirm on the call.\nCall:
   https://philevents.org/event/show/155813
 URL:https://philevents.org/event/show/155813
-END:VEVENT
-BEGIN:VEVENT
-UID:42205e1bc850b56a@cfp-desk
-DTSTAMP:20270129T000000Z
-DTSTART;VALUE=DATE:20270129
-DTEND;VALUE=DATE:20270130
-SUMMARY:2027 Rotman Graduate Student Conference: Philosophical Issues in Sc
- ientific Uncertainty [CFP]
-DESCRIPTION:Philosophy — Conference\nEvent dates: January 29\, 2027\nThis
-  year’s conference theme is “Philosophical Issues in Scientific Uncert
- ainty.” We invite submissions addressing ethical\, epistemological\, and
-  conceptual questions that arise within and across the sciencesregarding u
- ncertainty. Graduate…\nDeadline read automatically\; confirm on the call
- .\nCall: https://philevents.org/event/show/156173
-URL:https://philevents.org/event/show/156173
 END:VEVENT
 BEGIN:VEVENT
 UID:0ea09947ae45550b@cfp-desk
