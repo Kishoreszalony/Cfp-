@@ -12,12 +12,12 @@ DTSTART;VALUE=DATE:20261218
 DTEND;VALUE=DATE:20261219
 SUMMARY:AI/Technology for Democratic Information-Flows Workshop (AI-DIF) [C
  FP]
-DESCRIPTION:Philosophy — Workshop\nEvent dates: Tomorrow\nCall for Abstra
- cts: AI/Technology for Democratic Information-Flows Workshop (AI-DIF Works
- hop) We are excited to announce a workshop on using AI/technology to promo
- te democratic information flows\, to be held June 18-19\, 2027 at the…\n
- Deadline read automatically\; confirm on the call.\nCall: https://phileven
- ts.org/event/show/155545
+DESCRIPTION:Philosophy — Workshop\nEvent dates: Today\nCall for Abstracts
+ : AI/Technology for Democratic Information-Flows Workshop (AI-DIF Workshop
+ ) We are excited to announce a workshop on using AI/technology to promote 
+ democratic information flows\, to be held June 18-19\, 2027 at the…\nDea
+ dline read automatically\; confirm on the call.\nCall: https://philevents.
+ org/event/show/155545
 URL:https://philevents.org/event/show/155545
 END:VEVENT
 BEGIN:VEVENT
@@ -42,12 +42,12 @@ DTSTART;VALUE=DATE:20261219
 DTEND;VALUE=DATE:20261220
 SUMMARY:2027 University of Kentucky Graduate Philosophy Conference: Languag
  e and World [CFP]
-DESCRIPTION:Philosophy — Conference\nEvent dates: December 19\, 2026\nWe 
- invite you to submit to this year's installment of our annual graduate con
- ference\, held in person at the University of Kentucky in Lexington\, KY o
- n Saturday\, February 27\, 2027. Our conference theme is Language and Worl
- d. Conference…\nDeadline read automatically\; confirm on the call.\nCall
- : https://philevents.org/event/show/154081
+DESCRIPTION:Philosophy — Conference\nEvent dates: Tomorrow\nWe invite you
+  to submit to this year's installment of our annual graduate conference\, 
+ held in person at the University of Kentucky in Lexington\, KY on Saturday
+ \, February 27\, 2027. Our conference theme is Language and World. Confere
+ nce…\nDeadline read automatically\; confirm on the call.\nCall: https://
+ philevents.org/event/show/154081
 URL:https://philevents.org/event/show/154081
 END:VEVENT
 BEGIN:VEVENT
@@ -141,21 +141,6 @@ DESCRIPTION:Philosophy — Conference\nEvent dates: December 20\, 2026\nPub
  ccess · Biannual The…\nDeadline read automatically\; confirm on the cal
  l.\nCall: https://philevents.org/event/show/153269
 URL:https://philevents.org/event/show/153269
-END:VEVENT
-BEGIN:VEVENT
-UID:f803ddcb116bcb77@cfp-desk
-DTSTAMP:20261221T000000Z
-DTSTART;VALUE=DATE:20261221
-DTEND;VALUE=DATE:20261222
-SUMMARY:Non-ideal communication and the architecture of the common ground (
- NICTACG) [CFP]
-DESCRIPTION:Philosophy — Conference\nEvent dates: December 21\, 2026\nIn 
- recent years\, the “social” turn in philosophy of language has generat
- ed a growing body of work that challenges the standard Gricean–Stalnaker
- ian picture of communication and its understanding of the common ground. T
- his literature…\nDeadline read automatically\; confirm on the call.\nCal
- l: https://philevents.org/event/show/155725
-URL:https://philevents.org/event/show/155725
 END:VEVENT
 BEGIN:VEVENT
 UID:21d3f96fedc45a2b@cfp-desk
@@ -408,12 +393,12 @@ DTSTART;VALUE=DATE:20270104
 DTEND;VALUE=DATE:20270105
 SUMMARY:18th Biennial International Network for Economic Method (INEM) Conf
  erence [CFP]
-DESCRIPTION:Philosophy — Conference\nEvent dates: January 4\, 2027\nINEM2
- 027 Call for papers 18th Biennial International Network for Economic Metho
- d (INEM) Conference 26-28 May Helsinki\, Finland Call for Submissions We w
- elcome proposals for contributed papers and symposia in all areas of the p
- hilosophy…\nDeadline read automatically\; confirm on the call.\nCall: ht
- tps://philevents.org/event/show/157069
+DESCRIPTION:Philosophy — Conference\nEvent dates: January 11\, 2027\nINEM
+ 2027 Call for papers 18th Biennial International Network for Economic Meth
+ od (INEM) Conference 26-28 May Helsinki\, Finland Call for Submissions We 
+ welcome proposals for contributed papers and symposia in all areas of the 
+ philosophy…\nDeadline read automatically\; confirm on the call.\nCall: h
+ ttps://philevents.org/event/show/157069
 URL:https://philevents.org/event/show/157069
 END:VEVENT
 BEGIN:VEVENT
@@ -489,6 +474,21 @@ DESCRIPTION:Philosophy — Workshop\nEvent dates: January 5\, 2027\nThe Bos
 URL:https://philevents.org/event/show/154349
 END:VEVENT
 BEGIN:VEVENT
+UID:e50e81d868e77147@cfp-desk
+DTSTAMP:20270106T000000Z
+DTSTART;VALUE=DATE:20270106
+DTEND;VALUE=DATE:20270107
+SUMMARY:Mathematical explanations from the Pythagoreans to the Old Academy 
+ and Early Peripatos [CFP]
+DESCRIPTION:Philosophy — Conference\nEvent dates: January 6\, 2027\nCall 
+ for Abstracts Mathematical Explanations from the Pythagoreans to the Old A
+ cademy and Early Peripatos\, University of Tübingen\, April 6–8\, 2027 
+ We are pleased to announce an open call for abstracts for our conference M
+ athematical…\nDeadline read automatically\; confirm on the call.\nCall: 
+ https://philevents.org/event/show/157685
+URL:https://philevents.org/event/show/157685
+END:VEVENT
+BEGIN:VEVENT
 UID:a23f69368c73b65c@cfp-desk
 DTSTAMP:20270106T000000Z
 DTSTART;VALUE=DATE:20270106
@@ -503,20 +503,6 @@ DESCRIPTION:Philosophy — Conference\nEvent dates: January 21\, 2027 - Jan
  lly\; confirm on the call.\nCall: https://philevents.org/event/show/153713
 LOCATION:Unknown
 URL:https://philevents.org/event/show/153713
-END:VEVENT
-BEGIN:VEVENT
-UID:960e5937dc501e7a@cfp-desk
-DTSTAMP:20270107T000000Z
-DTSTART;VALUE=DATE:20270107
-DTEND;VALUE=DATE:20270108
-SUMMARY:null [CFP]
-DESCRIPTION:Philosophy — Conference\nEvent dates: January 7\, 2027\nPubli
- cation Name: Call for Papers - PAMBA 2027 CALL FOR PAPERS The Philosophy o
- f Animal Minds and Behaviour Association (PAMBA) invites submissions of ab
- stracts for its 2027 biennial meeting\, which will be held at the Universi
- ty of…\nDeadline read automatically\; confirm on the call.\nCall: https:
- //philevents.org/event/show/153509
-URL:https://philevents.org/event/show/153509
 END:VEVENT
 BEGIN:VEVENT
 UID:b20cb67db4abd07b@cfp-desk
@@ -782,6 +768,20 @@ DESCRIPTION:Philosophy — Conference\nEvent dates: January 12\, 2027\nCall
  . This is a…\nDeadline read automatically\; confirm on the call.\nCall: 
  https://philevents.org/event/show/157173
 URL:https://philevents.org/event/show/157173
+END:VEVENT
+BEGIN:VEVENT
+UID:960e5937dc501e7a@cfp-desk
+DTSTAMP:20270114T000000Z
+DTSTART;VALUE=DATE:20270114
+DTEND;VALUE=DATE:20270115
+SUMMARY:null [CFP]
+DESCRIPTION:Philosophy — Conference\nEvent dates: January 14\, 2027\nPubl
+ ication Name: Call for Papers - PAMBA 2027 CALL FOR PAPERS The Philosophy 
+ of Animal Minds and Behaviour Association (PAMBA) invites submissions of a
+ bstracts for its 2027 biennial meeting\, which will be held at the Univers
+ ity of…\nDeadline read automatically\; confirm on the call.\nCall: https
+ ://philevents.org/event/show/153509
+URL:https://philevents.org/event/show/153509
 END:VEVENT
 BEGIN:VEVENT
 UID:6054cd6481f97d8b@cfp-desk
@@ -1571,20 +1571,6 @@ DESCRIPTION:Philosophy — Workshop\nEvent dates: March 11\, 2027 - March 1
  7409
 LOCATION:1 Arts Road
 URL:https://philevents.org/event/show/157409
-END:VEVENT
-BEGIN:VEVENT
-UID:a48c6f82a9283370@cfp-desk
-DTSTAMP:20270215T000000Z
-DTSTART;VALUE=DATE:20270215
-DTEND;VALUE=DATE:20270216
-SUMMARY:null [CFP]
-DESCRIPTION:Philosophy — Conference\nEvent dates: February 15\, 2027\nPub
- lication Name: Idealism(s) before Idealism In his influential 1982 paper\,
-  “Idealism and Greek Philosophy: What Descartes Saw and Berkeley Missed
- ”\, Myles Burnyeat argued that idealism was an essentially modern philos
- ophical invention…\nDeadline read automatically\; confirm on the call.\n
- Call: https://philevents.org/event/show/157217
-URL:https://philevents.org/event/show/157217
 END:VEVENT
 BEGIN:VEVENT
 UID:9eb2483e0c731309@cfp-desk

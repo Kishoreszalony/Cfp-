@@ -1,7 +1,7 @@
 {
-  "last_updated": "2026-12-17T06:19:36Z",
+  "last_updated": "2026-12-18T05:42:43Z",
   "failed_sources": [],
-  "item_count": 190,
+  "item_count": 192,
   "items": [
     {
       "id": "80127d3645f78cba",
@@ -10,7 +10,7 @@
       "type": "Workshop",
       "deadline": "2026-12-18",
       "deadline_auto": true,
-      "event_dates": "Tomorrow",
+      "event_dates": "Today",
       "place": "",
       "url": "https://philevents.org/event/show/155545",
       "tags": [
@@ -52,7 +52,7 @@
       "type": "Conference",
       "deadline": "2026-12-19",
       "deadline_auto": true,
-      "event_dates": "December 19, 2026",
+      "event_dates": "Tomorrow",
       "place": "",
       "url": "https://philevents.org/event/show/154081",
       "tags": [
@@ -198,25 +198,6 @@
         "philevents:631",
         "philevents:613",
         "philevents:600"
-      ]
-    },
-    {
-      "id": "f803ddcb116bcb77",
-      "title": "Non-ideal communication and the architecture of the common ground (NICTACG)",
-      "field": "phil",
-      "type": "Conference",
-      "deadline": "2026-12-21",
-      "deadline_auto": true,
-      "event_dates": "December 21, 2026",
-      "place": "",
-      "url": "https://philevents.org/event/show/155725",
-      "tags": [
-        "metaphysics and epistemology"
-      ],
-      "note": "In recent years, the “social” turn in philosophy of language has generated a growing body of work that challenges the standard Gricean–Stalnakerian picture of communication and its understanding of the common ground. This literature…",
-      "source": "philevents",
-      "source_keys": [
-        "philevents:573"
       ]
     },
     {
@@ -575,7 +556,7 @@
       "type": "Conference",
       "deadline": "2027-01-04",
       "deadline_auto": true,
-      "event_dates": "January 4, 2027",
+      "event_dates": "January 11, 2027",
       "place": "",
       "url": "https://philevents.org/event/show/157069",
       "tags": [
@@ -699,6 +680,29 @@
       ]
     },
     {
+      "id": "e50e81d868e77147",
+      "title": "Mathematical explanations from the Pythagoreans to the Old Academy and Early Peripatos",
+      "field": "phil",
+      "type": "Conference",
+      "deadline": "2027-01-06",
+      "deadline_auto": true,
+      "event_dates": "January 6, 2027",
+      "place": "",
+      "url": "https://philevents.org/event/show/157685",
+      "tags": [
+        "metaphysics and epistemology",
+        "history of Western philosophy",
+        "philosophical traditions"
+      ],
+      "note": "Call for Abstracts Mathematical Explanations from the Pythagoreans to the Old Academy and Early Peripatos, University of Tübingen, April 6–8, 2027 We are pleased to announce an open call for abstracts for our conference Mathematical…",
+      "source": "philevents",
+      "source_keys": [
+        "philevents:573",
+        "philevents:626",
+        "philevents:622"
+      ]
+    },
+    {
       "id": "a23f69368c73b65c",
       "title": "Politics of Commitment. Militant Subjectivity and Democratic Contestation",
       "field": "phil",
@@ -715,25 +719,6 @@
       "source": "philevents",
       "source_keys": [
         "philevents:613"
-      ]
-    },
-    {
-      "id": "960e5937dc501e7a",
-      "title": "null",
-      "field": "phil",
-      "type": "Conference",
-      "deadline": "2027-01-07",
-      "deadline_auto": true,
-      "event_dates": "January 7, 2027",
-      "place": "",
-      "url": "https://philevents.org/event/show/153509",
-      "tags": [
-        "metaphysics and epistemology"
-      ],
-      "note": "Publication Name: Call for Papers - PAMBA 2027 CALL FOR PAPERS The Philosophy of Animal Minds and Behaviour Association (PAMBA) invites submissions of abstracts for its 2027 biennial meeting, which will be held at the University of…",
-      "source": "philevents",
-      "source_keys": [
-        "philevents:573"
       ]
     },
     {
@@ -1124,6 +1109,25 @@
         "philevents:601",
         "philevents:631",
         "philevents:608"
+      ]
+    },
+    {
+      "id": "960e5937dc501e7a",
+      "title": "null",
+      "field": "phil",
+      "type": "Conference",
+      "deadline": "2027-01-14",
+      "deadline_auto": true,
+      "event_dates": "January 14, 2027",
+      "place": "",
+      "url": "https://philevents.org/event/show/153509",
+      "tags": [
+        "metaphysics and epistemology"
+      ],
+      "note": "Publication Name: Call for Papers - PAMBA 2027 CALL FOR PAPERS The Philosophy of Animal Minds and Behaviour Association (PAMBA) invites submissions of abstracts for its 2027 biennial meeting, which will be held at the University of…",
+      "source": "philevents",
+      "source_keys": [
+        "philevents:573"
       ]
     },
     {
@@ -2217,27 +2221,6 @@
       ]
     },
     {
-      "id": "a48c6f82a9283370",
-      "title": "null",
-      "field": "phil",
-      "type": "Conference",
-      "deadline": "2027-02-15",
-      "deadline_auto": true,
-      "event_dates": "February 15, 2027",
-      "place": "",
-      "url": "https://philevents.org/event/show/157217",
-      "tags": [
-        "history of Western philosophy",
-        "philosophical traditions"
-      ],
-      "note": "Publication Name: Idealism(s) before Idealism In his influential 1982 paper, “Idealism and Greek Philosophy: What Descartes Saw and Berkeley Missed”, Myles Burnyeat argued that idealism was an essentially modern philosophical invention…",
-      "source": "philevents",
-      "source_keys": [
-        "philevents:626",
-        "philevents:622"
-      ]
-    },
-    {
       "id": "9eb2483e0c731309",
       "title": "Artificial Companionship as Communication Infrastructure",
       "field": "phil",
@@ -2919,6 +2902,25 @@
       ]
     },
     {
+      "id": "9af77c6cc68ec4fd",
+      "title": "5th Annual World Logic Day",
+      "field": "phil",
+      "type": "Conference",
+      "deadline": "",
+      "deadline_auto": false,
+      "event_dates": "Yesterday - December 26, 2026",
+      "place": "Unknown",
+      "url": "https://philevents.org/event/show/157665",
+      "tags": [
+        "science/logic/mathematics"
+      ],
+      "note": "Venue: Unknown Dear Colleagues and Researchers, On the occasion of World Logic Day, The British University is pleased to invite you to participate in our fifth consecutive annual online workshop titled \"Logic & Computer Science: An…",
+      "source": "philevents",
+      "source_keys": [
+        "philevents:631"
+      ]
+    },
+    {
       "id": "3c904dc74150b180",
       "title": "64th Annual Meetings of the Public Choice Society 2027",
       "field": "econ",
@@ -3398,6 +3400,25 @@
       ]
     },
     {
+      "id": "f803ddcb116bcb77",
+      "title": "Non-ideal communication and the architecture of the common ground (NICTACG)",
+      "field": "phil",
+      "type": "Conference",
+      "deadline": "",
+      "deadline_auto": false,
+      "event_dates": "December 31, 2026",
+      "place": "",
+      "url": "https://philevents.org/event/show/155725",
+      "tags": [
+        "metaphysics and epistemology"
+      ],
+      "note": "UPDATE: The submission deadline was extended to December 31st! In recent years, the “social” turn in philosophy of language has generated a growing body of work that challenges the standard Gricean–Stalnakerian picture of communication…",
+      "source": "philevents",
+      "source_keys": [
+        "philevents:573"
+      ]
+    },
+    {
       "id": "a3422ba33b80cbf6",
       "title": "null",
       "field": "phil",
@@ -3747,6 +3768,25 @@
       "source": "econbiz",
       "source_keys": [
         "econbiz:2027"
+      ]
+    },
+    {
+      "id": "3d77b629ad67c9c7",
+      "title": "Uppsala Metaethics Workshop",
+      "field": "phil",
+      "type": "Workshop",
+      "deadline": "",
+      "deadline_auto": false,
+      "event_dates": "January 15, 2027",
+      "place": "Uppsala University",
+      "url": "https://philevents.org/event/show/156157",
+      "tags": [
+        "metaphysics and epistemology"
+      ],
+      "note": "Call for Abstracts: Uppsala Metaethics Workshop Invited speakers : Sarah McGrath (Princeton) and Jamie Dreier (Brown) Dates: May 25-26 Location: Uppsala University Organizers: Andrea Crepoli (Uppsala University), Åke Gafvelin (Uppsala…",
+      "source": "philevents",
+      "source_keys": [
+        "philevents:573"
       ]
     },
     {
