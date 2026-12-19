@@ -1,50 +1,8 @@
 {
-  "last_updated": "2026-12-18T05:42:43Z",
+  "last_updated": "2026-12-19T05:33:08Z",
   "failed_sources": [],
-  "item_count": 192,
+  "item_count": 207,
   "items": [
-    {
-      "id": "80127d3645f78cba",
-      "title": "AI/Technology for Democratic Information-Flows Workshop (AI-DIF)",
-      "field": "phil",
-      "type": "Workshop",
-      "deadline": "2026-12-18",
-      "deadline_auto": true,
-      "event_dates": "Today",
-      "place": "",
-      "url": "https://philevents.org/event/show/155545",
-      "tags": [
-        "value theory",
-        "science/logic/mathematics",
-        "social and political"
-      ],
-      "note": "Call for Abstracts: AI/Technology for Democratic Information-Flows Workshop (AI-DIF Workshop) We are excited to announce a workshop on using AI/technology to promote democratic information flows, to be held June 18-19, 2027 at the…",
-      "source": "philevents",
-      "source_keys": [
-        "philevents:601",
-        "philevents:631",
-        "philevents:613"
-      ]
-    },
-    {
-      "id": "6ff8d48ac25a01f6",
-      "title": "North American Summer School in Logic, Language, and Information (NASSLLI)",
-      "field": "phil",
-      "type": "Workshop",
-      "deadline": "2026-12-18",
-      "deadline_auto": true,
-      "event_dates": "Tomorrow",
-      "place": "",
-      "url": "https://philevents.org/event/show/155477",
-      "tags": [
-        "science/logic/mathematics"
-      ],
-      "note": "The philosophy department at Kansas State University is happy to invite course proposals for the 2027 North American Summer School in Logic, Language, and Information (NASSLLI) to be held June 21-25, 2027 at Kansas State University in…",
-      "source": "philevents",
-      "source_keys": [
-        "philevents:631"
-      ]
-    },
     {
       "id": "30d116c5191f7ac1",
       "title": "2027 University of Kentucky Graduate Philosophy Conference: Language and World",
@@ -52,7 +10,7 @@
       "type": "Conference",
       "deadline": "2026-12-19",
       "deadline_auto": true,
-      "event_dates": "Tomorrow",
+      "event_dates": "Today",
       "place": "",
       "url": "https://philevents.org/event/show/154081",
       "tags": [
@@ -71,7 +29,7 @@
       "type": "Conference",
       "deadline": "2026-12-20",
       "deadline_auto": true,
-      "event_dates": "December 20, 2026",
+      "event_dates": "Tomorrow",
       "place": "",
       "url": "https://philevents.org/event/show/154277",
       "tags": [
@@ -115,7 +73,7 @@
       "type": "Conference",
       "deadline": "2026-12-20",
       "deadline_auto": true,
-      "event_dates": "December 20, 2026",
+      "event_dates": "Tomorrow",
       "place": "",
       "url": "https://philevents.org/event/show/154965",
       "tags": [
@@ -182,7 +140,7 @@
       "type": "Conference",
       "deadline": "2026-12-20",
       "deadline_auto": true,
-      "event_dates": "December 20, 2026",
+      "event_dates": "Tomorrow",
       "place": "",
       "url": "https://philevents.org/event/show/153269",
       "tags": [
@@ -1160,11 +1118,13 @@
       "place": "Dortmund, Germany",
       "url": "https://philevents.org/event/show/153829",
       "tags": [
+        "value theory",
         "social and political"
       ],
       "note": "3rd Dortmund Disputes on Economic Justice Date: June 3 and 4, 2027. Location: Dortmund, Germany Keynotes: Christopher Freiman (West Virginia University), Ingrid Robeyns (Utrecht University) The annual ‘Dortmund Disputes on Economic…",
       "source": "philevents",
       "source_keys": [
+        "philevents:601",
         "philevents:613"
       ]
     },
@@ -1320,12 +1280,14 @@
       "place": "",
       "url": "https://philevents.org/event/show/152145",
       "tags": [
-        "metaphysics and epistemology"
+        "metaphysics and epistemology",
+        "value theory"
       ],
       "note": "Recent PhDs (no more than 3 years post PhD as of June 30, 2027) and current graduate students in philosophy, with interest in the philosophy of religion, are invited to apply to the 2027 Notre Dame Summer Seminar in Philosophy of…",
       "source": "philevents",
       "source_keys": [
-        "philevents:573"
+        "philevents:573",
+        "philevents:601"
       ]
     },
     {
@@ -1392,6 +1354,46 @@
       ]
     },
     {
+      "id": "259dc375a9f43b73",
+      "title": "Republicanism in Central and Eastern Europe: Methodology and History",
+      "field": "phil",
+      "type": "Conference",
+      "deadline": "2027-01-15",
+      "deadline_auto": true,
+      "event_dates": "January 15, 2027",
+      "place": "Faculty of Law and Administration, University of Lodz",
+      "url": "https://philevents.org/event/show/157769",
+      "tags": [
+        "philosophical traditions",
+        "social and political"
+      ],
+      "note": "Partners from the Visegrad Fund Project Republicanism as Shared Heritage of Visegrad Countries including Charles University, Ludovika University and Catholic University in Ružomberok hereby announce the call for papers for the conference…",
+      "source": "philevents",
+      "source_keys": [
+        "philevents:622",
+        "philevents:613"
+      ]
+    },
+    {
+      "id": "840626d5b5e4b64e",
+      "title": "Seventh Groningen Metaethics Workshop",
+      "field": "phil",
+      "type": "Workshop",
+      "deadline": "2027-01-15",
+      "deadline_auto": true,
+      "event_dates": "January 15, 2027",
+      "place": "",
+      "url": "https://philevents.org/event/show/154953",
+      "tags": [
+        "value theory"
+      ],
+      "note": "The seventh Groningen Metaethics Workshop will take place on Wednesday 7 April 2027 at the University of Groningen, the Netherlands. Our keynote speaker will be Stephen Finlay (University of Illinois Urbana-Champaign). There will be five…",
+      "source": "philevents",
+      "source_keys": [
+        "philevents:601"
+      ]
+    },
+    {
       "id": "af338f470b800fcb",
       "title": "SPT 2027 (Society for Philosophy and Technology)",
       "field": "phil",
@@ -1402,11 +1404,13 @@
       "place": "",
       "url": "https://philevents.org/event/show/155949",
       "tags": [
+        "value theory",
         "science/logic/mathematics"
       ],
       "note": "SPT 2027 focuses on the philosophical issues of artificial intelligence and welcomes paper submissions from all areas of the philosophy of technology. All submissions are welcome that engage in philosophical reflections on relevant…",
       "source": "philevents",
       "source_keys": [
+        "philevents:601",
         "philevents:631"
       ]
     },
@@ -1465,6 +1469,7 @@
       "place": "",
       "url": "https://philevents.org/event/show/157641",
       "tags": [
+        "value theory",
         "science/logic/mathematics",
         "applied ethics",
         "gender/race/sexuality"
@@ -1472,6 +1477,7 @@
       "note": "Who counts & how are they counted? Population categories and patient perspectives International Philosophy of Medicine Roundtable Dalhousie University, Halifax, Canada Keynote Speakers Sarah Richardson (Harvard University) Alexander…",
       "source": "philevents",
       "source_keys": [
+        "philevents:601",
         "philevents:631",
         "philevents:608",
         "philevents:640"
@@ -1587,6 +1593,7 @@
       "place": "",
       "url": "https://philevents.org/event/show/156909",
       "tags": [
+        "metaphysics and epistemology",
         "history of Western philosophy",
         "philosophical traditions",
         "continental"
@@ -1594,6 +1601,7 @@
       "note": "The Analytic/Continental Divide (ACD) is more often than not taken as a datum, and has rarely been the object of systematic engagement. However, this assumption starts to lose strength. The ACD can be described in terms of different…",
       "source": "philevents",
       "source_keys": [
+        "philevents:573",
         "philevents:626",
         "philevents:622",
         "philevents:590"
@@ -1772,6 +1780,25 @@
       "source_keys": [
         "philevents:626",
         "philevents:622"
+      ]
+    },
+    {
+      "id": "42205e1bc850b56a",
+      "title": "2027 Rotman Graduate Student Conference: Philosophical Issues in Scientific Uncertainty",
+      "field": "phil",
+      "type": "Conference",
+      "deadline": "2027-01-29",
+      "deadline_auto": true,
+      "event_dates": "January 29, 2027",
+      "place": "",
+      "url": "https://philevents.org/event/show/156173",
+      "tags": [
+        "science/logic/mathematics"
+      ],
+      "note": "This year’s conference theme is “Philosophical Issues in Scientific Uncertainty.” We invite submissions addressing ethical, epistemological, and conceptual questions that arise within and across the sciencesregarding uncertainty. Graduate…",
+      "source": "philevents",
+      "source_keys": [
+        "philevents:631"
       ]
     },
     {
@@ -2221,6 +2248,25 @@
       ]
     },
     {
+      "id": "a48c6f82a9283370",
+      "title": "null",
+      "field": "phil",
+      "type": "Conference",
+      "deadline": "2027-02-15",
+      "deadline_auto": true,
+      "event_dates": "February 15, 2027",
+      "place": "",
+      "url": "https://philevents.org/event/show/157217",
+      "tags": [
+        "philosophical traditions"
+      ],
+      "note": "Publication Name: Idealism(s) before Idealism In his influential 1982 paper, “Idealism and Greek Philosophy: What Descartes Saw and Berkeley Missed”, Myles Burnyeat argued that idealism was an essentially modern philosophical invention…",
+      "source": "philevents",
+      "source_keys": [
+        "philevents:622"
+      ]
+    },
+    {
       "id": "9eb2483e0c731309",
       "title": "Artificial Companionship as Communication Infrastructure",
       "field": "phil",
@@ -2470,6 +2516,25 @@
       ]
     },
     {
+      "id": "5936036c60d85d0c",
+      "title": "Phenomenologies of Need",
+      "field": "phil",
+      "type": "Conference",
+      "deadline": "2027-04-30",
+      "deadline_auto": true,
+      "event_dates": "September 2, 2027 - September 3, 2027",
+      "place": "Unknown",
+      "url": "https://philevents.org/event/show/157697",
+      "tags": [
+        "continental"
+      ],
+      "note": "Venue: Unknown Needs permeate virtually every dimension of human existence. From hunger and thirst to recognition, affection, orientation, and belonging, they disclose our embodied existence, our dependence on others, and our material…",
+      "source": "philevents",
+      "source_keys": [
+        "philevents:590"
+      ]
+    },
+    {
       "id": "1db30b8c7ed5623c",
       "title": "null",
       "field": "phil",
@@ -2556,6 +2621,46 @@
       ]
     },
     {
+      "id": "f20b5069cf347013",
+      "title": "12th Conference of the European Survey Research Association 2027",
+      "field": "econ",
+      "type": "Conference",
+      "deadline": "",
+      "deadline_auto": false,
+      "event_dates": "2027-07-19 - 2027-07-23",
+      "place": "Paris, Ile-de-France, Metropolitan France, France - Paris, France",
+      "url": "https://www.europeansurveyresearch.org/conference/paris-2027/",
+      "tags": [],
+      "note": "Organised by European Survey Research Association; Progedo (CNRS). Deadline not listed",
+      "source": "econbiz",
+      "source_keys": [
+        "econbiz:2027"
+      ]
+    },
+    {
+      "id": "379ed28cb283f29f",
+      "title": "13th International Conference on Sovereign Bond Markets in a Fiscally Unstable World",
+      "field": "econ",
+      "type": "Conference",
+      "deadline": "",
+      "deadline_auto": false,
+      "event_dates": "2027-06-07 - 2027-06-08",
+      "place": "IE University, 259, Paseo de la Castellana, La Paz, Fuencarral, Fuencarral-El Pardo, Madrid, Community of Madrid, 28046, Spain - Madrid, Spain",
+      "url": "https://safe-frankfurt.de/news-media/events/event-view/13th-international-conference-on-sovereign-bond-markets.html",
+      "tags": [
+        "sovereign bond markets",
+        "monetary policy",
+        "regulation",
+        "fiscal policy",
+        "foreign exchange"
+      ],
+      "note": "Organised by Europäische Zentralbank; IE University. Deadline not listed",
+      "source": "econbiz",
+      "source_keys": [
+        "econbiz:2027"
+      ]
+    },
+    {
       "id": "64ba1914f59f9118",
       "title": "18th interdisciplinary PhD-Workshop – Perspectives On (Un-)Employment",
       "field": "econ",
@@ -2567,6 +2672,23 @@
       "url": "https://iab.de/en/iab-veranstaltungen/18th-interdisciplinary-phd-workshop-perspectives-on-un-employment/",
       "tags": [],
       "note": "Organised by Institute for Employment Research - IAB; Friedrich-Alexander-Universität Erlangen-Nürnberg - FAU. Deadline not listed",
+      "source": "econbiz",
+      "source_keys": [
+        "econbiz:2027"
+      ]
+    },
+    {
+      "id": "493b09784b654893",
+      "title": "1st Congress on Feminist Economics",
+      "field": "econ",
+      "type": "Conference",
+      "deadline": "",
+      "deadline_auto": false,
+      "event_dates": "2027-06-16 - 2027-06-18",
+      "place": "Saltillo, Coahuila, 25000, Mexico - Hybrid: in person at the Faculty of Economics, Universidad Autónoma de Coahuila, Saltillo, Coahuila, Mexico",
+      "url": "https://sites.google.com/view/congresoeconomiafeminista",
+      "tags": [],
+      "note": "Organised by Faculty of Economics and Center for Socioeconomic Research Universidad Autónoma de Coahuila (UAdeC). Deadline not listed",
       "source": "econbiz",
       "source_keys": [
         "econbiz:2027"
@@ -2657,6 +2779,23 @@
         "econometrics"
       ],
       "note": "Organised by Lahore University of Management Sciences - LUMS; CERP. Deadline not listed",
+      "source": "econbiz",
+      "source_keys": [
+        "econbiz:2027"
+      ]
+    },
+    {
+      "id": "507ead8f970d3c8a",
+      "title": "2027 CSWEP Eastern Economic Association (EEA) - 53rd Annual Conference",
+      "field": "econ",
+      "type": "Conference",
+      "deadline": "",
+      "deadline_auto": false,
+      "event_dates": "2027-02-11 - 2027-02-14",
+      "place": "New York, United States - Sheraton Times Square ; New York, United States",
+      "url": "https://www.aeaweb.org/about-aea/committees/cswep/news-and-events/regional/east",
+      "tags": [],
+      "note": "Organised by Committee on the Status of Women in the Economics Profession. Deadline not listed",
       "source": "econbiz",
       "source_keys": [
         "econbiz:2027"
@@ -2849,6 +2988,25 @@
       ]
     },
     {
+      "id": "ae67d1a1fe90bf05",
+      "title": "42nd Meeting of the European Economic Association and the 78th European Meeting of the Econometric Society",
+      "field": "econ",
+      "type": "Conference",
+      "deadline": "",
+      "deadline_auto": false,
+      "event_dates": "2027-08-23 - 2027-08-27",
+      "place": "1938/4, náměstí Winstona Churchilla, obvod Praha 3, Prague, 130 00, Czechia - Prague University of Economics and Business",
+      "url": "https://www.eea-esem-congresses.org/",
+      "tags": [
+        "econometrics"
+      ],
+      "note": "Organised by European Economic Association; Econometric Society. Deadline not listed",
+      "source": "econbiz",
+      "source_keys": [
+        "econbiz:2027"
+      ]
+    },
+    {
       "id": "7eb9918361e4da94",
       "title": "47th International Symposium on Forecasting",
       "field": "econ",
@@ -2908,7 +3066,7 @@
       "type": "Conference",
       "deadline": "",
       "deadline_auto": false,
-      "event_dates": "Yesterday - December 26, 2026",
+      "event_dates": "December 17, 2026 - December 26, 2026",
       "place": "Unknown",
       "url": "https://philevents.org/event/show/157665",
       "tags": [
@@ -2918,6 +3076,23 @@
       "source": "philevents",
       "source_keys": [
         "philevents:631"
+      ]
+    },
+    {
+      "id": "fe7a23bcc984eb99",
+      "title": "61st Annual Meetings of the Canadian Economics Association",
+      "field": "econ",
+      "type": "Conference",
+      "deadline": "",
+      "deadline_auto": false,
+      "event_dates": "2027-05-27 - 2027-05-29",
+      "place": "Wilfrid Laurier University, 75, University Avenue West, Northdale, Waterloo, Region of Waterloo, Southwestern Ontario, Ontario, N2L 3C5, Canada - Ontario ; Canada",
+      "url": "https://www.economics.ca/CEA-2027",
+      "tags": [],
+      "note": "Organised by Canadian Economics Association; Lazaridis School of Business & Economics at Wilfrid Laurier University. Deadline not listed",
+      "source": "econbiz",
+      "source_keys": [
+        "econbiz:2027"
       ]
     },
     {
@@ -2953,6 +3128,23 @@
         "agricultural economics"
       ],
       "note": "Organised by Australasian Agricultural & Resource Economics Society - AARES. Deadline not listed",
+      "source": "econbiz",
+      "source_keys": [
+        "econbiz:2027"
+      ]
+    },
+    {
+      "id": "3dbfe176f27dfb1b",
+      "title": "75th Congress of the French Economic Association",
+      "field": "econ",
+      "type": "Conference",
+      "deadline": "",
+      "deadline_auto": false,
+      "event_dates": "2027-06-23 - 2027-06-25",
+      "place": "61, Avenue de la Forêt Noire, Quartier des XV, Orangerie-Conseil des XV, Strasbourg, Bas-Rhin, Great East, Metropolitan France, 67000, France - Strasbourg ; France",
+      "url": "https://afse2027.sciencesconf.org/",
+      "tags": [],
+      "note": "Organised by French Economic Association (AFSE); Bureau d'Economie Théorique et Appliqué (BETA). Deadline not listed",
       "source": "econbiz",
       "source_keys": [
         "econbiz:2027"
@@ -3026,23 +3218,6 @@
       "source": "econbiz",
       "source_keys": [
         "econbiz:2027"
-      ]
-    },
-    {
-      "id": "14de4d38ee329f8b",
-      "title": "Bank of Finland and CEPR Joint Conference on Navigating Monetary Policy by the Northern Lights",
-      "field": "econ",
-      "type": "Conference",
-      "deadline": "",
-      "deadline_auto": false,
-      "event_dates": "2026-12-17 - 2026-12-18",
-      "place": "Saariselkä, Inari, Northern Lapland, Lapland, Mainland Finland, 99830, Finland",
-      "url": "https://www.suomenpankki.fi/en/news-and-topical/events/calendar/events/conferences-and-workshops/2026/2026-12-17-18-cepr-bof/",
-      "tags": [],
-      "note": "Organised by Bank of Finland; BOF. Deadline not listed",
-      "source": "econbiz",
-      "source_keys": [
-        "econbiz:2026"
       ]
     },
     {
@@ -3364,6 +3539,23 @@
       ]
     },
     {
+      "id": "0b0b227f9b7cbb26",
+      "title": "KlimaWirtschaftsForum e.V.",
+      "field": "econ",
+      "type": "Conference",
+      "deadline": "",
+      "deadline_auto": false,
+      "event_dates": "2027-03-02 - 2027-03-04",
+      "place": "82, Kastanienallee, Kollwitzkiez, Prenzlauer Berg, Pankow, Berlin, 10435, Germany - GLS Campus Berlin, Germany",
+      "url": "https://klimawirtschaftsforum.com/",
+      "tags": [],
+      "note": "Organised by KlimaWirtschaftsForum e.V.; Technische Universität Berlin. Deadline not listed",
+      "source": "econbiz",
+      "source_keys": [
+        "econbiz:2027"
+      ]
+    },
+    {
       "id": "15e359b16e44b7a6",
       "title": "Ludwig Erhard ifo Conference on Understanding Economic Policy 2027",
       "field": "econ",
@@ -3412,7 +3604,7 @@
       "tags": [
         "metaphysics and epistemology"
       ],
-      "note": "UPDATE: The submission deadline was extended to December 31st! In recent years, the “social” turn in philosophy of language has generated a growing body of work that challenges the standard Gricean–Stalnakerian picture of communication…",
+      "note": "UPDATE: The submission deadline was extended to January 4th! In recent years, the “social” turn in philosophy of language has generated a growing body of work that challenges the standard Gricean–Stalnakerian picture of communication and…",
       "source": "philevents",
       "source_keys": [
         "philevents:573"
@@ -3439,6 +3631,27 @@
         "philevents:573",
         "philevents:622",
         "philevents:590"
+      ]
+    },
+    {
+      "id": "bea6886f8d5c72b0",
+      "title": "null",
+      "field": "phil",
+      "type": "Conference",
+      "deadline": "",
+      "deadline_auto": false,
+      "event_dates": "January 16, 2027",
+      "place": "",
+      "url": "https://philevents.org/event/show/145382",
+      "tags": [
+        "metaphysics and epistemology",
+        "history of Western philosophy"
+      ],
+      "note": "Publication Name: CFP Discipline Filosofiche, XXXVII, 1, 2027: Phenomenological Analyses of Emotions in their Ontological and Metaphysical Implications, ed. by Giuliana Mancuso DISCIPLINE FILOSOFICHE, XXXVII, 1, 2027: PHENOMENOLOGICAL…",
+      "source": "philevents",
+      "source_keys": [
+        "philevents:573",
+        "philevents:626"
       ]
     },
     {
@@ -3480,44 +3693,6 @@
       ]
     },
     {
-      "id": "bea6886f8d5c72b0",
-      "title": "null",
-      "field": "phil",
-      "type": "Conference",
-      "deadline": "",
-      "deadline_auto": false,
-      "event_dates": "January 16, 2027",
-      "place": "",
-      "url": "https://philevents.org/event/show/145382",
-      "tags": [
-        "history of Western philosophy"
-      ],
-      "note": "Publication Name: CFP Discipline Filosofiche, XXXVII, 1, 2027: Phenomenological Analyses of Emotions in their Ontological and Metaphysical Implications, ed. by Giuliana Mancuso DISCIPLINE FILOSOFICHE, XXXVII, 1, 2027: PHENOMENOLOGICAL…",
-      "source": "philevents",
-      "source_keys": [
-        "philevents:626"
-      ]
-    },
-    {
-      "id": "2e1df78eb63b46a2",
-      "title": "null",
-      "field": "phil",
-      "type": "Journal issue",
-      "deadline": "",
-      "deadline_auto": false,
-      "event_dates": "March 31, 2027",
-      "place": "",
-      "url": "https://philevents.org/event/show/154557",
-      "tags": [
-        "applied ethics"
-      ],
-      "note": "Publication Name: AI for Good for the Disability Community, Topical Collection in AI & Ethics This topical collection invites contributions that critically examine whether and how AI can be used for good for people with disabilities, with…",
-      "source": "philevents",
-      "source_keys": [
-        "philevents:608"
-      ]
-    },
-    {
       "id": "4d1942933253a599",
       "title": "Oakton College Conference on Indigenous Thought in the Americas: An Interdisciplinary Conference",
       "field": "phil",
@@ -3534,6 +3709,23 @@
       "source": "philevents",
       "source_keys": [
         "philevents:622"
+      ]
+    },
+    {
+      "id": "36c49d133bc1d899",
+      "title": "Oligo Workshop 2027",
+      "field": "econ",
+      "type": "Workshop",
+      "deadline": "",
+      "deadline_auto": false,
+      "event_dates": "2027-06-02 - 2027-06-04",
+      "place": "Corvinus University of Budapest, 8, Fővám tér, Belső-Ferencváros, 9th district, Budapest, 1093, Hungary - Budapest, Hungary",
+      "url": "https://sites.google.com/view/oligoworkshop2027",
+      "tags": [],
+      "note": "Organised by Corvinus University of Budapest. Deadline not listed",
+      "source": "econbiz",
+      "source_keys": [
+        "econbiz:2027"
       ]
     },
     {
@@ -3630,6 +3822,23 @@
       ]
     },
     {
+      "id": "9d2f0562d9bec915",
+      "title": "RWI/WZB PROSOCIAL Workshop",
+      "field": "econ",
+      "type": "Workshop",
+      "deadline": "",
+      "deadline_auto": false,
+      "event_dates": "2027-09-07 - 2027-09-08",
+      "place": "Berlin Social Science Center, 50, Reichpietschufer, Lützowviertel, Tiergarten, Mitte, Berlin, 10785, Germany - WZB Berlin, Germany",
+      "url": "https://www.wzb.eu/de/node/92339",
+      "tags": [],
+      "note": "Organised by WZB Wissenschaftszentrum für Sozialforschung Berlin; RWI Essen. Deadline not listed",
+      "source": "econbiz",
+      "source_keys": [
+        "econbiz:2027"
+      ]
+    },
+    {
       "id": "9f9408e4647222ee",
       "title": "Scottish Economic Society Annual Conference 2027",
       "field": "econ",
@@ -3667,6 +3876,23 @@
         "philevents:601",
         "philevents:626",
         "philevents:622"
+      ]
+    },
+    {
+      "id": "89ab0090b7bf0b44",
+      "title": "Sustainability Standards Conference",
+      "field": "econ",
+      "type": "Conference",
+      "deadline": "",
+      "deadline_auto": false,
+      "event_dates": "2027-05-11",
+      "place": "HoF, 3, Theodor-W.-Adorno-Platz, Westend Nord, Innenstadt 2, Frankfurt, Hesse, 60323, Germany - Goethe University, Frankfurt, Germany",
+      "url": "https://safe-frankfurt.de/news-media/events/event-view/sustainability-standards-conference.html",
+      "tags": [],
+      "note": "Organised by Leibniz Institute for Financial Research SAFE; International Sustainability Standards Board (ISSB). Deadline not listed",
+      "source": "econbiz",
+      "source_keys": [
+        "econbiz:2027"
       ]
     },
     {
@@ -3820,6 +4046,57 @@
       "url": "https://www.socialpolitik.de/de/termin/annual-conference-2027",
       "tags": [],
       "note": "Organised by VfS Verein für Socialpolitik; Universität Hannover. Deadline not listed",
+      "source": "econbiz",
+      "source_keys": [
+        "econbiz:2027"
+      ]
+    },
+    {
+      "id": "ec7c71464e306d7e",
+      "title": "Workshop for early career researchers: Systems under Pressure. New Perspectives from Financial History",
+      "field": "econ",
+      "type": "Workshop",
+      "deadline": "",
+      "deadline_auto": false,
+      "event_dates": "2027-04-28",
+      "place": "HoF, 3, Theodor-W.-Adorno-Platz, Westend Nord, Innenstadt 2, Frankfurt, Hesse, 60323, Germany - Frankfurt, Germany",
+      "url": "https://safe-frankfurt.de/news-media/events/event-view/workshop-for-early-career-researchers-systems-under-pressure-new-perspectives-from-financial-history.html",
+      "tags": [],
+      "note": "Organised by Leibniz Institute for Financial Research SAFE; House of Finance. Deadline not listed",
+      "source": "econbiz",
+      "source_keys": [
+        "econbiz:2027"
+      ]
+    },
+    {
+      "id": "ef4e477d7ad26e71",
+      "title": "Workshop in Empirical Macroeconomics",
+      "field": "econ",
+      "type": "Workshop",
+      "deadline": "",
+      "deadline_auto": false,
+      "event_dates": "2027-03-18 - 2027-03-19",
+      "place": "Bendern, Gamprin, Unterland, 9487, Liechtenstein - Lichtenstein Institut",
+      "url": "https://liechtenstein-institut.li/en/news/call-for-papers-workshop-empirical-macroeconomics-2027",
+      "tags": [],
+      "note": "Organised by Liechtenstein Institute; University of Innsbruck. Deadline not listed",
+      "source": "econbiz",
+      "source_keys": [
+        "econbiz:2027"
+      ]
+    },
+    {
+      "id": "8f6e68e9a1df31f5",
+      "title": "Workshop on Behavioral Public Economics: Theory and Policy",
+      "field": "econ",
+      "type": "Workshop",
+      "deadline": "",
+      "deadline_auto": false,
+      "event_dates": "2027-05-27 - 2027-05-28",
+      "place": "Graz University of Technology, Inffeldgasse, Münzgraben, Katastralgemeinde Jakomini, Jakomini, Graz, Styria, 8010, Austria - Graz, Austria",
+      "url": "https://bpe2027.web.app/",
+      "tags": [],
+      "note": "Organised by University of Graz, Austria. Deadline not listed",
       "source": "econbiz",
       "source_keys": [
         "econbiz:2027"

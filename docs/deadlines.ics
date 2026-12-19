@@ -6,48 +6,18 @@ METHOD:PUBLISH
 X-WR-CALNAME:CFP desk deadlines
 X-WR-CALDESC:Upcoming call for papers deadlines in Philosophy and Economics
 BEGIN:VEVENT
-UID:80127d3645f78cba@cfp-desk
-DTSTAMP:20261218T000000Z
-DTSTART;VALUE=DATE:20261218
-DTEND;VALUE=DATE:20261219
-SUMMARY:AI/Technology for Democratic Information-Flows Workshop (AI-DIF) [C
- FP]
-DESCRIPTION:Philosophy — Workshop\nEvent dates: Today\nCall for Abstracts
- : AI/Technology for Democratic Information-Flows Workshop (AI-DIF Workshop
- ) We are excited to announce a workshop on using AI/technology to promote 
- democratic information flows\, to be held June 18-19\, 2027 at the…\nDea
- dline read automatically\; confirm on the call.\nCall: https://philevents.
- org/event/show/155545
-URL:https://philevents.org/event/show/155545
-END:VEVENT
-BEGIN:VEVENT
-UID:6ff8d48ac25a01f6@cfp-desk
-DTSTAMP:20261218T000000Z
-DTSTART;VALUE=DATE:20261218
-DTEND;VALUE=DATE:20261219
-SUMMARY:North American Summer School in Logic\, Language\, and Information 
- (NASSLLI) [CFP]
-DESCRIPTION:Philosophy — Workshop\nEvent dates: Tomorrow\nThe philosophy 
- department at Kansas State University is happy to invite course proposals 
- for the 2027 North American Summer School in Logic\, Language\, and Inform
- ation (NASSLLI) to be held June 21-25\, 2027 at Kansas State University in
- …\nDeadline read automatically\; confirm on the call.\nCall: https://phi
- levents.org/event/show/155477
-URL:https://philevents.org/event/show/155477
-END:VEVENT
-BEGIN:VEVENT
 UID:30d116c5191f7ac1@cfp-desk
 DTSTAMP:20261219T000000Z
 DTSTART;VALUE=DATE:20261219
 DTEND;VALUE=DATE:20261220
 SUMMARY:2027 University of Kentucky Graduate Philosophy Conference: Languag
  e and World [CFP]
-DESCRIPTION:Philosophy — Conference\nEvent dates: Tomorrow\nWe invite you
-  to submit to this year's installment of our annual graduate conference\, 
- held in person at the University of Kentucky in Lexington\, KY on Saturday
- \, February 27\, 2027. Our conference theme is Language and World. Confere
- nce…\nDeadline read automatically\; confirm on the call.\nCall: https://
- philevents.org/event/show/154081
+DESCRIPTION:Philosophy — Conference\nEvent dates: Today\nWe invite you to
+  submit to this year's installment of our annual graduate conference\, hel
+ d in person at the University of Kentucky in Lexington\, KY on Saturday\, 
+ February 27\, 2027. Our conference theme is Language and World. Conference
+ …\nDeadline read automatically\; confirm on the call.\nCall: https://phi
+ levents.org/event/show/154081
 URL:https://philevents.org/event/show/154081
 END:VEVENT
 BEGIN:VEVENT
@@ -56,12 +26,12 @@ DTSTAMP:20261220T000000Z
 DTSTART;VALUE=DATE:20261220
 DTEND;VALUE=DATE:20261221
 SUMMARY:Boston University 2027 Graduate Conference [CFP]
-DESCRIPTION:Philosophy — Conference\nEvent dates: December 20\, 2026\nFra
- gility\, vulnerability\, fallibility – historically\, these concepts hav
- e been understood as shortcomings or even faults\; but in recent years\, p
- hilosophers have increasingly suggested that the attempt to theorize our w
- ay out of these…\nDeadline read automatically\; confirm on the call.\nCa
- ll: https://philevents.org/event/show/154277
+DESCRIPTION:Philosophy — Conference\nEvent dates: Tomorrow\nFragility\, v
+ ulnerability\, fallibility – historically\, these concepts have been und
+ erstood as shortcomings or even faults\; but in recent years\, philosopher
+ s have increasingly suggested that the attempt to theorize our way out of 
+ these…\nDeadline read automatically\; confirm on the call.\nCall: https:
+ //philevents.org/event/show/154277
 URL:https://philevents.org/event/show/154277
 END:VEVENT
 BEGIN:VEVENT
@@ -88,12 +58,12 @@ DTEND;VALUE=DATE:20261221
 SUMMARY:Destination Management and Mobility Justice for Sustainable Human a
  nd More-than-human Futures: Approaching Florence (and Destinations Beyond)
   in Motion [CFP]
-DESCRIPTION:Philosophy — Conference\nEvent dates: December 20\, 2026\nKey
- note Speaker: Mimi Sheller Worcester Polytechnic Institute\, USA In this i
- nterdisciplinary conference\, we seek to examine critical issues in the fi
- eld of global Destination Management and Tourism Mobilities in pursuit of 
- means\, modes…\nDeadline read automatically\; confirm on the call.\nCall
- : https://philevents.org/event/show/154965
+DESCRIPTION:Philosophy — Conference\nEvent dates: Tomorrow\nKeynote Speak
+ er: Mimi Sheller Worcester Polytechnic Institute\, USA In this interdiscip
+ linary conference\, we seek to examine critical issues in the field of glo
+ bal Destination Management and Tourism Mobilities in pursuit of means\, mo
+ des…\nDeadline read automatically\; confirm on the call.\nCall: https://
+ philevents.org/event/show/154965
 URL:https://philevents.org/event/show/154965
 END:VEVENT
 BEGIN:VEVENT
@@ -134,12 +104,12 @@ DTSTAMP:20261220T000000Z
 DTSTART;VALUE=DATE:20261220
 DTEND;VALUE=DATE:20261221
 SUMMARY:null [CFP]
-DESCRIPTION:Philosophy — Conference\nEvent dates: December 20\, 2026\nPub
- lication Name: Journal of Law\, Society\, and Authority (JLSA) | Volume 16
- \, Issue 1 — March 2027 CALL FOR PAPERS Journal of Law\, Society\, and A
- uthority (JLSA) Volume 16\, Issue 1 — March 2027 Peer-reviewed · Open A
- ccess · Biannual The…\nDeadline read automatically\; confirm on the cal
- l.\nCall: https://philevents.org/event/show/153269
+DESCRIPTION:Philosophy — Conference\nEvent dates: Tomorrow\nPublication N
+ ame: Journal of Law\, Society\, and Authority (JLSA) | Volume 16\, Issue 1
+  — March 2027 CALL FOR PAPERS Journal of Law\, Society\, and Authority (
+ JLSA) Volume 16\, Issue 1 — March 2027 Peer-reviewed · Open Access · B
+ iannual The…\nDeadline read automatically\; confirm on the call.\nCall: 
+ https://philevents.org/event/show/153269
 URL:https://philevents.org/event/show/153269
 END:VEVENT
 BEGIN:VEVENT
@@ -975,6 +945,37 @@ DESCRIPTION:Philosophy — Conference\nEvent dates: January 15\, 2027\nPoli
 URL:https://philevents.org/event/show/157429
 END:VEVENT
 BEGIN:VEVENT
+UID:259dc375a9f43b73@cfp-desk
+DTSTAMP:20270115T000000Z
+DTSTART;VALUE=DATE:20270115
+DTEND;VALUE=DATE:20270116
+SUMMARY:Republicanism in Central and Eastern Europe: Methodology and Histor
+ y [CFP]
+DESCRIPTION:Philosophy — Conference\nEvent dates: January 15\, 2027\nPlac
+ e: Faculty of Law and Administration\, University of Lodz\nPartners from t
+ he Visegrad Fund Project Republicanism as Shared Heritage of Visegrad Coun
+ tries including Charles University\, Ludovika University and Catholic Univ
+ ersity in Ružomberok hereby announce the call for papers for the conferen
+ ce…\nDeadline read automatically\; confirm on the call.\nCall: https://p
+ hilevents.org/event/show/157769
+LOCATION:Faculty of Law and Administration\, University of Lodz
+URL:https://philevents.org/event/show/157769
+END:VEVENT
+BEGIN:VEVENT
+UID:840626d5b5e4b64e@cfp-desk
+DTSTAMP:20270115T000000Z
+DTSTART;VALUE=DATE:20270115
+DTEND;VALUE=DATE:20270116
+SUMMARY:Seventh Groningen Metaethics Workshop [CFP]
+DESCRIPTION:Philosophy — Workshop\nEvent dates: January 15\, 2027\nThe se
+ venth Groningen Metaethics Workshop will take place on Wednesday 7 April 2
+ 027 at the University of Groningen\, the Netherlands. Our keynote speaker 
+ will be Stephen Finlay (University of Illinois Urbana-Champaign). There wi
+ ll be five…\nDeadline read automatically\; confirm on the call.\nCall: h
+ ttps://philevents.org/event/show/154953
+URL:https://philevents.org/event/show/154953
+END:VEVENT
+BEGIN:VEVENT
 UID:af338f470b800fcb@cfp-desk
 DTSTAMP:20270115T000000Z
 DTSTART;VALUE=DATE:20270115
@@ -1250,6 +1251,21 @@ DESCRIPTION:Philosophy — Conference\nEvent dates: January 24\, 2027\nPubl
  (MUJE)\, one…\nDeadline read automatically\; confirm on the call.\nCall:
   https://philevents.org/event/show/155813
 URL:https://philevents.org/event/show/155813
+END:VEVENT
+BEGIN:VEVENT
+UID:42205e1bc850b56a@cfp-desk
+DTSTAMP:20270129T000000Z
+DTSTART;VALUE=DATE:20270129
+DTEND;VALUE=DATE:20270130
+SUMMARY:2027 Rotman Graduate Student Conference: Philosophical Issues in Sc
+ ientific Uncertainty [CFP]
+DESCRIPTION:Philosophy — Conference\nEvent dates: January 29\, 2027\nThis
+  year’s conference theme is “Philosophical Issues in Scientific Uncert
+ ainty.” We invite submissions addressing ethical\, epistemological\, and
+  conceptual questions that arise within and across the sciencesregarding u
+ ncertainty. Graduate…\nDeadline read automatically\; confirm on the call
+ .\nCall: https://philevents.org/event/show/156173
+URL:https://philevents.org/event/show/156173
 END:VEVENT
 BEGIN:VEVENT
 UID:0ea09947ae45550b@cfp-desk
@@ -1573,6 +1589,20 @@ LOCATION:1 Arts Road
 URL:https://philevents.org/event/show/157409
 END:VEVENT
 BEGIN:VEVENT
+UID:a48c6f82a9283370@cfp-desk
+DTSTAMP:20270215T000000Z
+DTSTART;VALUE=DATE:20270215
+DTEND;VALUE=DATE:20270216
+SUMMARY:null [CFP]
+DESCRIPTION:Philosophy — Conference\nEvent dates: February 15\, 2027\nPub
+ lication Name: Idealism(s) before Idealism In his influential 1982 paper\,
+  “Idealism and Greek Philosophy: What Descartes Saw and Berkeley Missed
+ ”\, Myles Burnyeat argued that idealism was an essentially modern philos
+ ophical invention…\nDeadline read automatically\; confirm on the call.\n
+ Call: https://philevents.org/event/show/157217
+URL:https://philevents.org/event/show/157217
+END:VEVENT
+BEGIN:VEVENT
 UID:9eb2483e0c731309@cfp-desk
 DTSTAMP:20270219T000000Z
 DTSTART;VALUE=DATE:20270219
@@ -1769,6 +1799,22 @@ DESCRIPTION:Philosophy — Conference\nEvent dates: August 25\, 2027 - Augu
  ent/show/155521
 LOCATION:Universiteto g. 9
 URL:https://philevents.org/event/show/155521
+END:VEVENT
+BEGIN:VEVENT
+UID:5936036c60d85d0c@cfp-desk
+DTSTAMP:20270430T000000Z
+DTSTART;VALUE=DATE:20270430
+DTEND;VALUE=DATE:20270501
+SUMMARY:Phenomenologies of Need [CFP]
+DESCRIPTION:Philosophy — Conference\nEvent dates: September 2\, 2027 - Se
+ ptember 3\, 2027\nPlace: Unknown\nVenue: Unknown Needs permeate virtually 
+ every dimension of human existence. From hunger and thirst to recognition\
+ , affection\, orientation\, and belonging\, they disclose our embodied exi
+ stence\, our dependence on others\, and our material…\nDeadline read aut
+ omatically\; confirm on the call.\nCall: https://philevents.org/event/show
+ /157697
+LOCATION:Unknown
+URL:https://philevents.org/event/show/157697
 END:VEVENT
 BEGIN:VEVENT
 UID:1db30b8c7ed5623c@cfp-desk
