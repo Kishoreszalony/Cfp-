@@ -1,27 +1,8 @@
 {
-  "last_updated": "2026-12-19T05:33:08Z",
+  "last_updated": "2026-12-20T05:27:41Z",
   "failed_sources": [],
-  "item_count": 207,
+  "item_count": 209,
   "items": [
-    {
-      "id": "30d116c5191f7ac1",
-      "title": "2027 University of Kentucky Graduate Philosophy Conference: Language and World",
-      "field": "phil",
-      "type": "Conference",
-      "deadline": "2026-12-19",
-      "deadline_auto": true,
-      "event_dates": "Today",
-      "place": "",
-      "url": "https://philevents.org/event/show/154081",
-      "tags": [
-        "metaphysics and epistemology"
-      ],
-      "note": "We invite you to submit to this year's installment of our annual graduate conference, held in person at the University of Kentucky in Lexington, KY on Saturday, February 27, 2027. Our conference theme is Language and World. Conference…",
-      "source": "philevents",
-      "source_keys": [
-        "philevents:573"
-      ]
-    },
     {
       "id": "bf4bc53dbefff67d",
       "title": "Boston University 2027 Graduate Conference",
@@ -29,7 +10,7 @@
       "type": "Conference",
       "deadline": "2026-12-20",
       "deadline_auto": true,
-      "event_dates": "Tomorrow",
+      "event_dates": "Today",
       "place": "",
       "url": "https://philevents.org/event/show/154277",
       "tags": [
@@ -73,7 +54,7 @@
       "type": "Conference",
       "deadline": "2026-12-20",
       "deadline_auto": true,
-      "event_dates": "Tomorrow",
+      "event_dates": "Today",
       "place": "",
       "url": "https://philevents.org/event/show/154965",
       "tags": [
@@ -96,7 +77,7 @@
       "type": "Conference",
       "deadline": "2026-12-20",
       "deadline_auto": true,
-      "event_dates": "December 21, 2026",
+      "event_dates": "Tomorrow",
       "place": "",
       "url": "https://philevents.org/event/show/157157",
       "tags": [
@@ -131,31 +112,6 @@
       "source": "philevents",
       "source_keys": [
         "philevents:581"
-      ]
-    },
-    {
-      "id": "12ff704a46c427c8",
-      "title": "null",
-      "field": "phil",
-      "type": "Conference",
-      "deadline": "2026-12-20",
-      "deadline_auto": true,
-      "event_dates": "Tomorrow",
-      "place": "",
-      "url": "https://philevents.org/event/show/153269",
-      "tags": [
-        "value theory",
-        "science/logic/mathematics",
-        "social and political",
-        "philosophy of law"
-      ],
-      "note": "Publication Name: Journal of Law, Society, and Authority (JLSA) | Volume 16, Issue 1 — March 2027 CALL FOR PAPERS Journal of Law, Society, and Authority (JLSA) Volume 16, Issue 1 — March 2027 Peer-reviewed · Open Access · Biannual The…",
-      "source": "philevents",
-      "source_keys": [
-        "philevents:601",
-        "philevents:631",
-        "philevents:613",
-        "philevents:600"
       ]
     },
     {
@@ -902,7 +858,7 @@
       "type": "Conference",
       "deadline": "2027-01-10",
       "deadline_auto": true,
-      "event_dates": "December 21, 2026",
+      "event_dates": "Tomorrow",
       "place": "",
       "url": "https://philevents.org/event/show/155021",
       "tags": [
@@ -1139,6 +1095,7 @@
       "place": "Georgia State University; Atlanta, Georgia",
       "url": "https://philevents.org/event/show/154981",
       "tags": [
+        "value theory",
         "social and political",
         "applied ethics",
         "philosophy of law"
@@ -1146,6 +1103,7 @@
       "note": "Call for Papers Civil Discourse in a Polarized World Hosted by the Jean Beer Blumenfeld Center for Ethics; The Philosophy, Politics, and Economics Program; The Department of Philosophy; and the Center for Ethics Student Forum; all at…",
       "source": "philevents",
       "source_keys": [
+        "philevents:601",
         "philevents:613",
         "philevents:608",
         "philevents:600"
@@ -1637,12 +1595,35 @@
       "place": "University of Vienna, Department of Philosophy",
       "url": "https://philevents.org/event/show/156625",
       "tags": [
+        "metaphysics and epistemology",
         "science/logic/mathematics"
       ],
       "note": "Call for Abstracts - 2027 Bi-Annual Meeting of the International Frege Society Dates: July 14-16, 2027 Location: University of Vienna, Department of Philosophy Submission deadline: January 18, 2027 The International Frege Society (IFS) is…",
       "source": "philevents",
       "source_keys": [
+        "philevents:573",
         "philevents:631"
+      ]
+    },
+    {
+      "id": "32b09560316a194d",
+      "title": "Spring 2027 Tulane German Philosophy Workshop Series",
+      "field": "phil",
+      "type": "Workshop",
+      "deadline": "2027-01-18",
+      "deadline_auto": true,
+      "event_dates": "January 18, 2027",
+      "place": "",
+      "url": "https://philevents.org/event/show/157821",
+      "tags": [
+        "philosophical traditions",
+        "continental"
+      ],
+      "note": "Call for Abstracts: Spring 2027 Tulane German Philosophy Workshop Series The fourth annual workshop series of the Tulane German Philosophy Workshop will continue in the Spring of 2027 at Tulane University in New Orleans, Louisiana.…",
+      "source": "philevents",
+      "source_keys": [
+        "philevents:622",
+        "philevents:590"
       ]
     },
     {
@@ -1861,6 +1842,44 @@
       ]
     },
     {
+      "id": "12a7aa14d463c5bf",
+      "title": "null",
+      "field": "phil",
+      "type": "Conference",
+      "deadline": "2027-01-31",
+      "deadline_auto": true,
+      "event_dates": "January 31, 2027",
+      "place": "",
+      "url": "https://philevents.org/event/show/151205",
+      "tags": [
+        "science/logic/mathematics"
+      ],
+      "note": "Publication Name: Persistence: The Annual Print/Ebook of the Institute for Complexity Science and Advanced Computing Call for Papers — Persistence , Volume 1 (2026) Persistence is the annual peer-reviewed journal of the Institute for…",
+      "source": "philevents",
+      "source_keys": [
+        "philevents:631"
+      ]
+    },
+    {
+      "id": "d2bbace958fdcb56",
+      "title": "null",
+      "field": "phil",
+      "type": "Edited volume",
+      "deadline": "2027-01-31",
+      "deadline_auto": true,
+      "event_dates": "January 31, 2027",
+      "place": "",
+      "url": "https://philevents.org/event/show/151937",
+      "tags": [
+        "science/logic/mathematics"
+      ],
+      "note": "Publication Name: Clinical Pragmatics and the Cognitive Sciences CALL FOR CHAPTERS CLINICAL PRAGMATICS AND THE COGNITIVE SCIENCES Language, Mind, and Communication Across the Lifespan Edited by Paola Pennisi University of Messina, Italy…",
+      "source": "philevents",
+      "source_keys": [
+        "philevents:631"
+      ]
+    },
+    {
       "id": "11b6c366589ec979",
       "title": "null",
       "field": "phil",
@@ -2063,6 +2082,25 @@
       ]
     },
     {
+      "id": "6a61e6071254e0e2",
+      "title": "2nd UChicago WAMIP Philosophy Graduate Conference",
+      "field": "phil",
+      "type": "Conference",
+      "deadline": "2027-02-01",
+      "deadline_auto": true,
+      "event_dates": "February 1, 2027",
+      "place": "",
+      "url": "https://philevents.org/event/show/157797",
+      "tags": [
+        "history of Western philosophy"
+      ],
+      "note": "2nd UChicago WAMIP Philosophy Conference UChicago’s Women in Philosophy (WIP) and Minorities and Philosophy (MAP) invites abstracts for the Second UChicago WAMIP (Women & Minorities in Philosophy) Philosophy Conference, taking place on…",
+      "source": "philevents",
+      "source_keys": [
+        "philevents:626"
+      ]
+    },
+    {
       "id": "183311f07536ae74",
       "title": "Modern Philosophy in the Rockies Workshop",
       "field": "phil",
@@ -2248,25 +2286,6 @@
       ]
     },
     {
-      "id": "a48c6f82a9283370",
-      "title": "null",
-      "field": "phil",
-      "type": "Conference",
-      "deadline": "2027-02-15",
-      "deadline_auto": true,
-      "event_dates": "February 15, 2027",
-      "place": "",
-      "url": "https://philevents.org/event/show/157217",
-      "tags": [
-        "philosophical traditions"
-      ],
-      "note": "Publication Name: Idealism(s) before Idealism In his influential 1982 paper, “Idealism and Greek Philosophy: What Descartes Saw and Berkeley Missed”, Myles Burnyeat argued that idealism was an essentially modern philosophical invention…",
-      "source": "philevents",
-      "source_keys": [
-        "philevents:622"
-      ]
-    },
-    {
       "id": "9eb2483e0c731309",
       "title": "Artificial Companionship as Communication Infrastructure",
       "field": "phil",
@@ -2283,6 +2302,44 @@
       "source": "philevents",
       "source_keys": [
         "philevents:608"
+      ]
+    },
+    {
+      "id": "91e2bc5bbb1ebe09",
+      "title": "17th BRAGA MEETINGS ON ETHICS AND POLITICAL PHILOSOPHY",
+      "field": "phil",
+      "type": "Conference",
+      "deadline": "2027-02-20",
+      "deadline_auto": true,
+      "event_dates": "February 20, 2027",
+      "place": "",
+      "url": "https://philevents.org/event/show/157805",
+      "tags": [
+        "gender/race/sexuality"
+      ],
+      "note": "17th BRAGA MEETINGS ON ETHICS AND POLITICAL PHILOSOPHY June 28–30, 2027 | Braga, Portugal Website: https://17bragameetings.weebly.com KEYNOTE SPEAKERS CÉCILE LABORDE // University of Oxford JASON FRANK // Cornell University JOHANNA THOMA…",
+      "source": "philevents",
+      "source_keys": [
+        "philevents:640"
+      ]
+    },
+    {
+      "id": "b0fb69da707c5c67",
+      "title": "17th BRAGA MEETINGS ON ETHICS AND POLITICAL PHILOSOPHY",
+      "field": "phil",
+      "type": "Conference",
+      "deadline": "2027-02-20",
+      "deadline_auto": true,
+      "event_dates": "June 28, 2027 - June 30, 2027",
+      "place": "Gualtar. 4710-057 Braga, Portugal​​",
+      "url": "https://philevents.org/event/show/157801",
+      "tags": [
+        "gender/race/sexuality"
+      ],
+      "note": "Venue: Gualtar. 4710-057 Braga, Portugal​​ 17th BRAGA MEETINGS ON ETHICS AND POLITICAL PHILOSOPHY June 28–30, 2027 | Braga, Portugal Website: https://17bragameetings.weebly.com KEYNOTE SPEAKERS CÉCILE LABORDE // University of Oxford JASON…",
+      "source": "philevents",
+      "source_keys": [
+        "philevents:640"
       ]
     },
     {
@@ -2541,7 +2598,7 @@
       "type": "Journal issue",
       "deadline": "2027-06-15",
       "deadline_auto": true,
-      "event_dates": "December 21, 2026",
+      "event_dates": "Tomorrow",
       "place": "",
       "url": "https://philevents.org/event/show/156825",
       "tags": [
@@ -2692,23 +2749,6 @@
       "source": "econbiz",
       "source_keys": [
         "econbiz:2027"
-      ]
-    },
-    {
-      "id": "6aa507430438efc4",
-      "title": "2026 ESA Southeast Asia Meeting",
-      "field": "econ",
-      "type": "Conference",
-      "deadline": "",
-      "deadline_auto": false,
-      "event_dates": "2026-12-17 - 2026-12-19",
-      "place": "Chulalongkorn University, 254, Phaya Thai Road, Chula, Wang Mai Subdistrict, Pathum Wan District, Bangkok, 10330, Thailand - Faculty of Economics, Chulalongkorn University; Bangkok ; Thailand",
-      "url": "https://www.econ.chula.ac.th/esa2026/",
-      "tags": [],
-      "note": "Organised by Economic Science Association ESA; Chulalongkorn University. Deadline not listed",
-      "source": "econbiz",
-      "source_keys": [
-        "econbiz:2026"
       ]
     },
     {
@@ -2909,11 +2949,13 @@
       "place": "Unknown",
       "url": "https://philevents.org/event/show/153601",
       "tags": [
+        "social and political",
         "applied ethics"
       ],
       "note": "Venue: Unknown Rural contexts present unique challenges for medical research and practice – and thus, unique challenges for biomedical ethics. The 2nd East Tennessee Rural Biomedical Ethics Conference will be held on Saturday, February…",
       "source": "philevents",
       "source_keys": [
+        "philevents:613",
         "philevents:608"
       ]
     },

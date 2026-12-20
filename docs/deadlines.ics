@@ -6,32 +6,17 @@ METHOD:PUBLISH
 X-WR-CALNAME:CFP desk deadlines
 X-WR-CALDESC:Upcoming call for papers deadlines in Philosophy and Economics
 BEGIN:VEVENT
-UID:30d116c5191f7ac1@cfp-desk
-DTSTAMP:20261219T000000Z
-DTSTART;VALUE=DATE:20261219
-DTEND;VALUE=DATE:20261220
-SUMMARY:2027 University of Kentucky Graduate Philosophy Conference: Languag
- e and World [CFP]
-DESCRIPTION:Philosophy — Conference\nEvent dates: Today\nWe invite you to
-  submit to this year's installment of our annual graduate conference\, hel
- d in person at the University of Kentucky in Lexington\, KY on Saturday\, 
- February 27\, 2027. Our conference theme is Language and World. Conference
- …\nDeadline read automatically\; confirm on the call.\nCall: https://phi
- levents.org/event/show/154081
-URL:https://philevents.org/event/show/154081
-END:VEVENT
-BEGIN:VEVENT
 UID:bf4bc53dbefff67d@cfp-desk
 DTSTAMP:20261220T000000Z
 DTSTART;VALUE=DATE:20261220
 DTEND;VALUE=DATE:20261221
 SUMMARY:Boston University 2027 Graduate Conference [CFP]
-DESCRIPTION:Philosophy — Conference\nEvent dates: Tomorrow\nFragility\, v
- ulnerability\, fallibility – historically\, these concepts have been und
- erstood as shortcomings or even faults\; but in recent years\, philosopher
- s have increasingly suggested that the attempt to theorize our way out of 
- these…\nDeadline read automatically\; confirm on the call.\nCall: https:
- //philevents.org/event/show/154277
+DESCRIPTION:Philosophy — Conference\nEvent dates: Today\nFragility\, vuln
+ erability\, fallibility – historically\, these concepts have been unders
+ tood as shortcomings or even faults\; but in recent years\, philosophers h
+ ave increasingly suggested that the attempt to theorize our way out of the
+ se…\nDeadline read automatically\; confirm on the call.\nCall: https://p
+ hilevents.org/event/show/154277
 URL:https://philevents.org/event/show/154277
 END:VEVENT
 BEGIN:VEVENT
@@ -58,12 +43,12 @@ DTEND;VALUE=DATE:20261221
 SUMMARY:Destination Management and Mobility Justice for Sustainable Human a
  nd More-than-human Futures: Approaching Florence (and Destinations Beyond)
   in Motion [CFP]
-DESCRIPTION:Philosophy — Conference\nEvent dates: Tomorrow\nKeynote Speak
- er: Mimi Sheller Worcester Polytechnic Institute\, USA In this interdiscip
- linary conference\, we seek to examine critical issues in the field of glo
- bal Destination Management and Tourism Mobilities in pursuit of means\, mo
- des…\nDeadline read automatically\; confirm on the call.\nCall: https://
- philevents.org/event/show/154965
+DESCRIPTION:Philosophy — Conference\nEvent dates: Today\nKeynote Speaker:
+  Mimi Sheller Worcester Polytechnic Institute\, USA In this interdisciplin
+ ary conference\, we seek to examine critical issues in the field of global
+  Destination Management and Tourism Mobilities in pursuit of means\, modes
+ …\nDeadline read automatically\; confirm on the call.\nCall: https://phi
+ levents.org/event/show/154965
 URL:https://philevents.org/event/show/154965
 END:VEVENT
 BEGIN:VEVENT
@@ -73,12 +58,12 @@ DTSTART;VALUE=DATE:20261220
 DTEND;VALUE=DATE:20261221
 SUMMARY:Knowledge-Making in Chinese Traditions (A History of Philosophy of 
  Science Event) [CFP]
-DESCRIPTION:Philosophy — Conference\nEvent dates: December 21\, 2026\nHos
- ted by the Center for Comparative Philosophy at Duke University We invite 
- submissions for a workshop that brings together scholars from a range of d
- isciplines to explore how knowledge has been produced\, organized\, and tr
- ansmitted in…\nDeadline read automatically\; confirm on the call.\nCall:
-  https://philevents.org/event/show/157157
+DESCRIPTION:Philosophy — Conference\nEvent dates: Tomorrow\nHosted by the
+  Center for Comparative Philosophy at Duke University We invite submission
+ s for a workshop that brings together scholars from a range of disciplines
+  to explore how knowledge has been produced\, organized\, and transmitted 
+ in…\nDeadline read automatically\; confirm on the call.\nCall: https://p
+ hilevents.org/event/show/157157
 URL:https://philevents.org/event/show/157157
 END:VEVENT
 BEGIN:VEVENT
@@ -97,20 +82,6 @@ DESCRIPTION:Philosophy — Conference\nEvent dates: February 19\, 2027 - Fe
  157153
 LOCATION:Unknown
 URL:https://philevents.org/event/show/157153
-END:VEVENT
-BEGIN:VEVENT
-UID:12ff704a46c427c8@cfp-desk
-DTSTAMP:20261220T000000Z
-DTSTART;VALUE=DATE:20261220
-DTEND;VALUE=DATE:20261221
-SUMMARY:null [CFP]
-DESCRIPTION:Philosophy — Conference\nEvent dates: Tomorrow\nPublication N
- ame: Journal of Law\, Society\, and Authority (JLSA) | Volume 16\, Issue 1
-  — March 2027 CALL FOR PAPERS Journal of Law\, Society\, and Authority (
- JLSA) Volume 16\, Issue 1 — March 2027 Peer-reviewed · Open Access · B
- iannual The…\nDeadline read automatically\; confirm on the call.\nCall: 
- https://philevents.org/event/show/153269
-URL:https://philevents.org/event/show/153269
 END:VEVENT
 BEGIN:VEVENT
 UID:21d3f96fedc45a2b@cfp-desk
@@ -628,12 +599,12 @@ DTSTAMP:20270110T000000Z
 DTSTART;VALUE=DATE:20270110
 DTEND;VALUE=DATE:20270111
 SUMMARY:null [CFP]
-DESCRIPTION:Philosophy — Conference\nEvent dates: December 21\, 2026\nPub
- lication Name: Call for papers: Kinds of Intelligence Online Graduate Conf
- erence Call for papers: Kinds of Intelligence Online Graduate Conference (
- Saturday\, February 20\, 2027) The Kinds of Intelligence conference invite
- s…\nDeadline read automatically\; confirm on the call.\nCall: https://ph
- ilevents.org/event/show/155021
+DESCRIPTION:Philosophy — Conference\nEvent dates: Tomorrow\nPublication N
+ ame: Call for papers: Kinds of Intelligence Online Graduate Conference Cal
+ l for papers: Kinds of Intelligence Online Graduate Conference (Saturday\,
+  February 20\, 2027) The Kinds of Intelligence conference invites…\nDead
+ line read automatically\; confirm on the call.\nCall: https://philevents.o
+ rg/event/show/155021
 URL:https://philevents.org/event/show/155021
 END:VEVENT
 BEGIN:VEVENT
@@ -1153,6 +1124,20 @@ LOCATION:University of Vienna\, Department of Philosophy
 URL:https://philevents.org/event/show/156625
 END:VEVENT
 BEGIN:VEVENT
+UID:32b09560316a194d@cfp-desk
+DTSTAMP:20270118T000000Z
+DTSTART;VALUE=DATE:20270118
+DTEND;VALUE=DATE:20270119
+SUMMARY:Spring 2027 Tulane German Philosophy Workshop Series [CFP]
+DESCRIPTION:Philosophy — Workshop\nEvent dates: January 18\, 2027\nCall f
+ or Abstracts: Spring 2027 Tulane German Philosophy Workshop Series The fou
+ rth annual workshop series of the Tulane German Philosophy Workshop will c
+ ontinue in the Spring of 2027 at Tulane University in New Orleans\, Louisi
+ ana.…\nDeadline read automatically\; confirm on the call.\nCall: https:/
+ /philevents.org/event/show/157821
+URL:https://philevents.org/event/show/157821
+END:VEVENT
+BEGIN:VEVENT
 UID:3786407f0f38425e@cfp-desk
 DTSTAMP:20270120T000000Z
 DTSTART;VALUE=DATE:20270120
@@ -1313,6 +1298,34 @@ LOCATION:Unknown
 URL:https://philevents.org/event/show/156757
 END:VEVENT
 BEGIN:VEVENT
+UID:12a7aa14d463c5bf@cfp-desk
+DTSTAMP:20270131T000000Z
+DTSTART;VALUE=DATE:20270131
+DTEND;VALUE=DATE:20270201
+SUMMARY:null [CFP]
+DESCRIPTION:Philosophy — Conference\nEvent dates: January 31\, 2027\nPubl
+ ication Name: Persistence: The Annual Print/Ebook of the Institute for Com
+ plexity Science and Advanced Computing Call for Papers — Persistence \, 
+ Volume 1 (2026) Persistence is the annual peer-reviewed journal of the Ins
+ titute for…\nDeadline read automatically\; confirm on the call.\nCall: h
+ ttps://philevents.org/event/show/151205
+URL:https://philevents.org/event/show/151205
+END:VEVENT
+BEGIN:VEVENT
+UID:d2bbace958fdcb56@cfp-desk
+DTSTAMP:20270131T000000Z
+DTSTART;VALUE=DATE:20270131
+DTEND;VALUE=DATE:20270201
+SUMMARY:null [CFP]
+DESCRIPTION:Philosophy — Edited volume\nEvent dates: January 31\, 2027\nP
+ ublication Name: Clinical Pragmatics and the Cognitive Sciences CALL FOR C
+ HAPTERS CLINICAL PRAGMATICS AND THE COGNITIVE SCIENCES Language\, Mind\, a
+ nd Communication Across the Lifespan Edited by Paola Pennisi University of
+  Messina\, Italy…\nDeadline read automatically\; confirm on the call.\nC
+ all: https://philevents.org/event/show/151937
+URL:https://philevents.org/event/show/151937
+END:VEVENT
+BEGIN:VEVENT
 UID:11b6c366589ec979@cfp-desk
 DTSTAMP:20270131T000000Z
 DTSTART;VALUE=DATE:20270131
@@ -1458,6 +1471,20 @@ LOCATION:Social Sciences Building
 URL:https://philevents.org/event/show/157449
 END:VEVENT
 BEGIN:VEVENT
+UID:6a61e6071254e0e2@cfp-desk
+DTSTAMP:20270201T000000Z
+DTSTART;VALUE=DATE:20270201
+DTEND;VALUE=DATE:20270202
+SUMMARY:2nd UChicago WAMIP Philosophy Graduate Conference [CFP]
+DESCRIPTION:Philosophy — Conference\nEvent dates: February 1\, 2027\n2nd 
+ UChicago WAMIP Philosophy Conference UChicago’s Women in Philosophy (WIP
+ ) and Minorities and Philosophy (MAP) invites abstracts for the Second UCh
+ icago WAMIP (Women & Minorities in Philosophy) Philosophy Conference\, tak
+ ing place on…\nDeadline read automatically\; confirm on the call.\nCall:
+  https://philevents.org/event/show/157797
+URL:https://philevents.org/event/show/157797
+END:VEVENT
+BEGIN:VEVENT
 UID:183311f07536ae74@cfp-desk
 DTSTAMP:20270201T000000Z
 DTSTART;VALUE=DATE:20270201
@@ -1589,20 +1616,6 @@ LOCATION:1 Arts Road
 URL:https://philevents.org/event/show/157409
 END:VEVENT
 BEGIN:VEVENT
-UID:a48c6f82a9283370@cfp-desk
-DTSTAMP:20270215T000000Z
-DTSTART;VALUE=DATE:20270215
-DTEND;VALUE=DATE:20270216
-SUMMARY:null [CFP]
-DESCRIPTION:Philosophy — Conference\nEvent dates: February 15\, 2027\nPub
- lication Name: Idealism(s) before Idealism In his influential 1982 paper\,
-  “Idealism and Greek Philosophy: What Descartes Saw and Berkeley Missed
- ”\, Myles Burnyeat argued that idealism was an essentially modern philos
- ophical invention…\nDeadline read automatically\; confirm on the call.\n
- Call: https://philevents.org/event/show/157217
-URL:https://philevents.org/event/show/157217
-END:VEVENT
-BEGIN:VEVENT
 UID:9eb2483e0c731309@cfp-desk
 DTSTAMP:20270219T000000Z
 DTSTART;VALUE=DATE:20270219
@@ -1617,6 +1630,36 @@ DESCRIPTION:Philosophy — Conference\nEvent dates: February 17\, 2027 - Fe
  g/event/show/153157
 LOCATION:Doktor-Ignaz-Seipel-Platz 2
 URL:https://philevents.org/event/show/153157
+END:VEVENT
+BEGIN:VEVENT
+UID:91e2bc5bbb1ebe09@cfp-desk
+DTSTAMP:20270220T000000Z
+DTSTART;VALUE=DATE:20270220
+DTEND;VALUE=DATE:20270221
+SUMMARY:17th BRAGA MEETINGS ON ETHICS AND POLITICAL PHILOSOPHY [CFP]
+DESCRIPTION:Philosophy — Conference\nEvent dates: February 20\, 2027\n17t
+ h BRAGA MEETINGS ON ETHICS AND POLITICAL PHILOSOPHY June 28–30\, 2027 | 
+ Braga\, Portugal Website: https://17bragameetings.weebly.com KEYNOTE SPEAK
+ ERS CÉCILE LABORDE // University of Oxford JASON FRANK // Cornell Univers
+ ity JOHANNA THOMA…\nDeadline read automatically\; confirm on the call.\n
+ Call: https://philevents.org/event/show/157805
+URL:https://philevents.org/event/show/157805
+END:VEVENT
+BEGIN:VEVENT
+UID:b0fb69da707c5c67@cfp-desk
+DTSTAMP:20270220T000000Z
+DTSTART;VALUE=DATE:20270220
+DTEND;VALUE=DATE:20270221
+SUMMARY:17th BRAGA MEETINGS ON ETHICS AND POLITICAL PHILOSOPHY [CFP]
+DESCRIPTION:Philosophy — Conference\nEvent dates: June 28\, 2027 - June 3
+ 0\, 2027\nPlace: Gualtar. 4710-057 Braga\, Portugal​​\nVenue: Gualtar.
+  4710-057 Braga\, Portugal​​ 17th BRAGA MEETINGS ON ETHICS AND POLITIC
+ AL PHILOSOPHY June 28–30\, 2027 | Braga\, Portugal Website: https://17br
+ agameetings.weebly.com KEYNOTE SPEAKERS CÉCILE LABORDE // University of O
+ xford JASON…\nDeadline read automatically\; confirm on the call.\nCall: 
+ https://philevents.org/event/show/157801
+LOCATION:Gualtar. 4710-057 Braga\, Portugal​​
+URL:https://philevents.org/event/show/157801
 END:VEVENT
 BEGIN:VEVENT
 UID:a5897dc9b0bed05d@cfp-desk
@@ -1822,12 +1865,12 @@ DTSTAMP:20270615T000000Z
 DTSTART;VALUE=DATE:20270615
 DTEND;VALUE=DATE:20270616
 SUMMARY:null [CFP]
-DESCRIPTION:Philosophy — Journal issue\nEvent dates: December 21\, 2026\n
- Publication Name: The International Impact of Sartre Today -- Sartre Studi
- es International Special Issue of Sartre Studies International Sartre’s 
- work has been a reference point in different ways around the world\, from 
- throughout the…\nDeadline read automatically\; confirm on the call.\nCal
- l: https://philevents.org/event/show/156825
+DESCRIPTION:Philosophy — Journal issue\nEvent dates: Tomorrow\nPublicatio
+ n Name: The International Impact of Sartre Today -- Sartre Studies Interna
+ tional Special Issue of Sartre Studies International Sartre’s work has b
+ een a reference point in different ways around the world\, from throughout
+  the…\nDeadline read automatically\; confirm on the call.\nCall: https:/
+ /philevents.org/event/show/156825
 URL:https://philevents.org/event/show/156825
 END:VEVENT
 BEGIN:VEVENT
