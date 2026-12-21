@@ -6,84 +6,6 @@ METHOD:PUBLISH
 X-WR-CALNAME:CFP desk deadlines
 X-WR-CALDESC:Upcoming call for papers deadlines in Philosophy and Economics
 BEGIN:VEVENT
-UID:bf4bc53dbefff67d@cfp-desk
-DTSTAMP:20261220T000000Z
-DTSTART;VALUE=DATE:20261220
-DTEND;VALUE=DATE:20261221
-SUMMARY:Boston University 2027 Graduate Conference [CFP]
-DESCRIPTION:Philosophy — Conference\nEvent dates: Today\nFragility\, vuln
- erability\, fallibility – historically\, these concepts have been unders
- tood as shortcomings or even faults\; but in recent years\, philosophers h
- ave increasingly suggested that the attempt to theorize our way out of the
- se…\nDeadline read automatically\; confirm on the call.\nCall: https://p
- hilevents.org/event/show/154277
-URL:https://philevents.org/event/show/154277
-END:VEVENT
-BEGIN:VEVENT
-UID:230148b25b1a8b67@cfp-desk
-DTSTAMP:20261220T000000Z
-DTSTART;VALUE=DATE:20261220
-DTEND;VALUE=DATE:20261221
-SUMMARY:Boston University 2027 Graduate Conference [CFP]
-DESCRIPTION:Philosophy — Conference\nEvent dates: April 2\, 2027 - April 
- 3\, 2027\nPlace: 745 Commonwealth Avenue\nVenue: 745 Commonwealth Avenue F
- ragility\, vulnerability\, fallibility – historically\, these concepts h
- ave been understood as shortcomings or even faults\; but in recent years\,
-  philosophers have increasingly suggested that the attempt to…\nDeadline
-  read automatically\; confirm on the call.\nCall: https://philevents.org/e
- vent/show/154273
-LOCATION:745 Commonwealth Avenue
-URL:https://philevents.org/event/show/154273
-END:VEVENT
-BEGIN:VEVENT
-UID:656736391c7513dc@cfp-desk
-DTSTAMP:20261220T000000Z
-DTSTART;VALUE=DATE:20261220
-DTEND;VALUE=DATE:20261221
-SUMMARY:Destination Management and Mobility Justice for Sustainable Human a
- nd More-than-human Futures: Approaching Florence (and Destinations Beyond)
-  in Motion [CFP]
-DESCRIPTION:Philosophy — Conference\nEvent dates: Today\nKeynote Speaker:
-  Mimi Sheller Worcester Polytechnic Institute\, USA In this interdisciplin
- ary conference\, we seek to examine critical issues in the field of global
-  Destination Management and Tourism Mobilities in pursuit of means\, modes
- …\nDeadline read automatically\; confirm on the call.\nCall: https://phi
- levents.org/event/show/154965
-URL:https://philevents.org/event/show/154965
-END:VEVENT
-BEGIN:VEVENT
-UID:28d4e7f9bd499f2f@cfp-desk
-DTSTAMP:20261220T000000Z
-DTSTART;VALUE=DATE:20261220
-DTEND;VALUE=DATE:20261221
-SUMMARY:Knowledge-Making in Chinese Traditions (A History of Philosophy of 
- Science Event) [CFP]
-DESCRIPTION:Philosophy — Conference\nEvent dates: Tomorrow\nHosted by the
-  Center for Comparative Philosophy at Duke University We invite submission
- s for a workshop that brings together scholars from a range of disciplines
-  to explore how knowledge has been produced\, organized\, and transmitted 
- in…\nDeadline read automatically\; confirm on the call.\nCall: https://p
- hilevents.org/event/show/157157
-URL:https://philevents.org/event/show/157157
-END:VEVENT
-BEGIN:VEVENT
-UID:4983c12581ce6a33@cfp-desk
-DTSTAMP:20261220T000000Z
-DTSTART;VALUE=DATE:20261220
-DTEND;VALUE=DATE:20261221
-SUMMARY:Knowledge-Making in Chinese Traditions (A History of Philosophy of 
- Science Event) [CFP]
-DESCRIPTION:Philosophy — Conference\nEvent dates: February 19\, 2027 - Fe
- bruary 20\, 2027\nPlace: Unknown\nVenue: Unknown February 19–20\, 2027 D
- urham\, North Carolina Hosted by the Center for Comparative Philosophy at 
- Duke University This workshop brings together scholars from a range of dis
- ciplines to explore how knowledge has been produced…\nDeadline read auto
- matically\; confirm on the call.\nCall: https://philevents.org/event/show/
- 157153
-LOCATION:Unknown
-URL:https://philevents.org/event/show/157153
-END:VEVENT
-BEGIN:VEVENT
 UID:21d3f96fedc45a2b@cfp-desk
 DTSTAMP:20261224T000000Z
 DTSTART;VALUE=DATE:20261224
@@ -312,6 +234,23 @@ DESCRIPTION:Philosophy — Conference\nEvent dates: May 28\, 2027 - May 29\
  154769
 LOCATION:Phoenicia Grand Hotel
 URL:https://philevents.org/event/show/154769
+END:VEVENT
+BEGIN:VEVENT
+UID:4983c12581ce6a33@cfp-desk
+DTSTAMP:20270101T000000Z
+DTSTART;VALUE=DATE:20270101
+DTEND;VALUE=DATE:20270102
+SUMMARY:Knowledge-Making in Chinese Traditions (A History of Philosophy of 
+ Science Event) [CFP]
+DESCRIPTION:Philosophy — Conference\nEvent dates: February 19\, 2027 - Fe
+ bruary 20\, 2027\nPlace: Unknown\nVenue: Unknown February 19–20\, 2027 D
+ urham\, North Carolina Hosted by the Center for Comparative Philosophy at 
+ Duke University This workshop brings together scholars from a range of dis
+ ciplines to explore how knowledge has been produced…\nDeadline read auto
+ matically\; confirm on the call.\nCall: https://philevents.org/event/show/
+ 157153
+LOCATION:Unknown
+URL:https://philevents.org/event/show/157153
 END:VEVENT
 BEGIN:VEVENT
 UID:6c0c611ab86896d9@cfp-desk
@@ -599,12 +538,12 @@ DTSTAMP:20270110T000000Z
 DTSTART;VALUE=DATE:20270110
 DTEND;VALUE=DATE:20270111
 SUMMARY:null [CFP]
-DESCRIPTION:Philosophy — Conference\nEvent dates: Tomorrow\nPublication N
- ame: Call for papers: Kinds of Intelligence Online Graduate Conference Cal
- l for papers: Kinds of Intelligence Online Graduate Conference (Saturday\,
-  February 20\, 2027) The Kinds of Intelligence conference invites…\nDead
- line read automatically\; confirm on the call.\nCall: https://philevents.o
- rg/event/show/155021
+DESCRIPTION:Philosophy — Conference\nEvent dates: Today\nPublication Name
+ : Call for papers: Kinds of Intelligence Online Graduate Conference Call f
+ or papers: Kinds of Intelligence Online Graduate Conference (Saturday\, Fe
+ bruary 20\, 2027) The Kinds of Intelligence conference invites…\nDeadlin
+ e read automatically\; confirm on the call.\nCall: https://philevents.org/
+ event/show/155021
 URL:https://philevents.org/event/show/155021
 END:VEVENT
 BEGIN:VEVENT
@@ -1298,6 +1237,20 @@ LOCATION:Unknown
 URL:https://philevents.org/event/show/156757
 END:VEVENT
 BEGIN:VEVENT
+UID:0f8a8f19c1777d45@cfp-desk
+DTSTAMP:20270131T000000Z
+DTSTART;VALUE=DATE:20270131
+DTEND;VALUE=DATE:20270201
+SUMMARY:Foundations 2027: The 24th Foundations of Physics Conference [CFP]
+DESCRIPTION:Philosophy — Conference\nEvent dates: January 31\, 2027\nWe i
+ nvite submissions for contributed talks and symposia at Foundations of Phy
+ sics 2027\, to be held at Nanyang Technological University\, Singapore\, f
+ rom 14 to 16 July 2027. The conference is supported by NTU’s Foundations
+  of…\nDeadline read automatically\; confirm on the call.\nCall: https://
+ philevents.org/event/show/155189
+URL:https://philevents.org/event/show/155189
+END:VEVENT
+BEGIN:VEVENT
 UID:12a7aa14d463c5bf@cfp-desk
 DTSTAMP:20270131T000000Z
 DTSTART;VALUE=DATE:20270131
@@ -1616,6 +1569,20 @@ LOCATION:1 Arts Road
 URL:https://philevents.org/event/show/157409
 END:VEVENT
 BEGIN:VEVENT
+UID:a48c6f82a9283370@cfp-desk
+DTSTAMP:20270215T000000Z
+DTSTART;VALUE=DATE:20270215
+DTEND;VALUE=DATE:20270216
+SUMMARY:null [CFP]
+DESCRIPTION:Philosophy — Conference\nEvent dates: February 15\, 2027\nPub
+ lication Name: Idealism(s) before Idealism In his influential 1982 paper\,
+  “Idealism and Greek Philosophy: What Descartes Saw and Berkeley Missed
+ ”\, Myles Burnyeat argued that idealism was an essentially modern philos
+ ophical invention…\nDeadline read automatically\; confirm on the call.\n
+ Call: https://philevents.org/event/show/157217
+URL:https://philevents.org/event/show/157217
+END:VEVENT
+BEGIN:VEVENT
 UID:9eb2483e0c731309@cfp-desk
 DTSTAMP:20270219T000000Z
 DTSTART;VALUE=DATE:20270219
@@ -1865,12 +1832,12 @@ DTSTAMP:20270615T000000Z
 DTSTART;VALUE=DATE:20270615
 DTEND;VALUE=DATE:20270616
 SUMMARY:null [CFP]
-DESCRIPTION:Philosophy — Journal issue\nEvent dates: Tomorrow\nPublicatio
- n Name: The International Impact of Sartre Today -- Sartre Studies Interna
- tional Special Issue of Sartre Studies International Sartre’s work has b
- een a reference point in different ways around the world\, from throughout
-  the…\nDeadline read automatically\; confirm on the call.\nCall: https:/
- /philevents.org/event/show/156825
+DESCRIPTION:Philosophy — Journal issue\nEvent dates: Today\nPublication N
+ ame: The International Impact of Sartre Today -- Sartre Studies Internatio
+ nal Special Issue of Sartre Studies International Sartre’s work has been
+  a reference point in different ways around the world\, from throughout th
+ e…\nDeadline read automatically\; confirm on the call.\nCall: https://ph
+ ilevents.org/event/show/156825
 URL:https://philevents.org/event/show/156825
 END:VEVENT
 BEGIN:VEVENT

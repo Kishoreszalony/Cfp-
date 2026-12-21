@@ -1,119 +1,8 @@
 {
-  "last_updated": "2026-12-20T05:27:41Z",
+  "last_updated": "2026-12-21T05:59:59Z",
   "failed_sources": [],
   "item_count": 209,
   "items": [
-    {
-      "id": "bf4bc53dbefff67d",
-      "title": "Boston University 2027 Graduate Conference",
-      "field": "phil",
-      "type": "Conference",
-      "deadline": "2026-12-20",
-      "deadline_auto": true,
-      "event_dates": "Today",
-      "place": "",
-      "url": "https://philevents.org/event/show/154277",
-      "tags": [
-        "metaphysics and epistemology",
-        "value theory",
-        "social and political",
-        "gender/race/sexuality"
-      ],
-      "note": "Fragility, vulnerability, fallibility – historically, these concepts have been understood as shortcomings or even faults; but in recent years, philosophers have increasingly suggested that the attempt to theorize our way out of these…",
-      "source": "philevents",
-      "source_keys": [
-        "philevents:573",
-        "philevents:601",
-        "philevents:613",
-        "philevents:640"
-      ]
-    },
-    {
-      "id": "230148b25b1a8b67",
-      "title": "Boston University 2027 Graduate Conference",
-      "field": "phil",
-      "type": "Conference",
-      "deadline": "2026-12-20",
-      "deadline_auto": true,
-      "event_dates": "April 2, 2027 - April 3, 2027",
-      "place": "745 Commonwealth Avenue",
-      "url": "https://philevents.org/event/show/154273",
-      "tags": [
-        "gender/race/sexuality"
-      ],
-      "note": "Venue: 745 Commonwealth Avenue Fragility, vulnerability, fallibility – historically, these concepts have been understood as shortcomings or even faults; but in recent years, philosophers have increasingly suggested that the attempt to…",
-      "source": "philevents",
-      "source_keys": [
-        "philevents:640"
-      ]
-    },
-    {
-      "id": "656736391c7513dc",
-      "title": "Destination Management and Mobility Justice for Sustainable Human and More-than-human Futures: Approaching Florence (and Destinations Beyond) in Motion",
-      "field": "phil",
-      "type": "Conference",
-      "deadline": "2026-12-20",
-      "deadline_auto": true,
-      "event_dates": "Today",
-      "place": "",
-      "url": "https://philevents.org/event/show/154965",
-      "tags": [
-        "value theory",
-        "social and political",
-        "applied ethics"
-      ],
-      "note": "Keynote Speaker: Mimi Sheller Worcester Polytechnic Institute, USA In this interdisciplinary conference, we seek to examine critical issues in the field of global Destination Management and Tourism Mobilities in pursuit of means, modes…",
-      "source": "philevents",
-      "source_keys": [
-        "philevents:601",
-        "philevents:613",
-        "philevents:608"
-      ]
-    },
-    {
-      "id": "28d4e7f9bd499f2f",
-      "title": "Knowledge-Making in Chinese Traditions (A History of Philosophy of Science Event)",
-      "field": "phil",
-      "type": "Conference",
-      "deadline": "2026-12-20",
-      "deadline_auto": true,
-      "event_dates": "Tomorrow",
-      "place": "",
-      "url": "https://philevents.org/event/show/157157",
-      "tags": [
-        "metaphysics and epistemology",
-        "science/logic/mathematics",
-        "philosophical traditions",
-        "Asian philosophy"
-      ],
-      "note": "Hosted by the Center for Comparative Philosophy at Duke University We invite submissions for a workshop that brings together scholars from a range of disciplines to explore how knowledge has been produced, organized, and transmitted in…",
-      "source": "philevents",
-      "source_keys": [
-        "philevents:573",
-        "philevents:631",
-        "philevents:622",
-        "philevents:581"
-      ]
-    },
-    {
-      "id": "4983c12581ce6a33",
-      "title": "Knowledge-Making in Chinese Traditions (A History of Philosophy of Science Event)",
-      "field": "phil",
-      "type": "Conference",
-      "deadline": "2026-12-20",
-      "deadline_auto": true,
-      "event_dates": "February 19, 2027 - February 20, 2027",
-      "place": "Unknown",
-      "url": "https://philevents.org/event/show/157153",
-      "tags": [
-        "Asian philosophy"
-      ],
-      "note": "Venue: Unknown February 19–20, 2027 Durham, North Carolina Hosted by the Center for Comparative Philosophy at Duke University This workshop brings together scholars from a range of disciplines to explore how knowledge has been produced…",
-      "source": "philevents",
-      "source_keys": [
-        "philevents:581"
-      ]
-    },
     {
       "id": "21d3f96fedc45a2b",
       "title": "null",
@@ -438,6 +327,25 @@
       "source": "philevents",
       "source_keys": [
         "philevents:590"
+      ]
+    },
+    {
+      "id": "4983c12581ce6a33",
+      "title": "Knowledge-Making in Chinese Traditions (A History of Philosophy of Science Event)",
+      "field": "phil",
+      "type": "Conference",
+      "deadline": "2027-01-01",
+      "deadline_auto": true,
+      "event_dates": "February 19, 2027 - February 20, 2027",
+      "place": "Unknown",
+      "url": "https://philevents.org/event/show/157153",
+      "tags": [
+        "Asian philosophy"
+      ],
+      "note": "Venue: Unknown February 19–20, 2027 Durham, North Carolina Hosted by the Center for Comparative Philosophy at Duke University This workshop brings together scholars from a range of disciplines to explore how knowledge has been produced…",
+      "source": "philevents",
+      "source_keys": [
+        "philevents:581"
       ]
     },
     {
@@ -858,7 +766,7 @@
       "type": "Conference",
       "deadline": "2027-01-10",
       "deadline_auto": true,
-      "event_dates": "Tomorrow",
+      "event_dates": "Today",
       "place": "",
       "url": "https://philevents.org/event/show/155021",
       "tags": [
@@ -1055,12 +963,14 @@
       "place": "",
       "url": "https://philevents.org/event/show/155285",
       "tags": [
-        "metaphysics and epistemology"
+        "metaphysics and epistemology",
+        "value theory"
       ],
       "note": "We invite submissions on normativity in and across different domains—moral, prudential, epistemic, aesthetic, legal, semantic, and so on – as well as on general questions concerning reasons, rationality, obligation, fittingness, value…",
       "source": "philevents",
       "source_keys": [
-        "philevents:573"
+        "philevents:573",
+        "philevents:601"
       ]
     },
     {
@@ -1842,6 +1752,25 @@
       ]
     },
     {
+      "id": "0f8a8f19c1777d45",
+      "title": "Foundations 2027: The 24th Foundations of Physics Conference",
+      "field": "phil",
+      "type": "Conference",
+      "deadline": "2027-01-31",
+      "deadline_auto": true,
+      "event_dates": "January 31, 2027",
+      "place": "",
+      "url": "https://philevents.org/event/show/155189",
+      "tags": [
+        "science/logic/mathematics"
+      ],
+      "note": "We invite submissions for contributed talks and symposia at Foundations of Physics 2027, to be held at Nanyang Technological University, Singapore, from 14 to 16 July 2027. The conference is supported by NTU’s Foundations of…",
+      "source": "philevents",
+      "source_keys": [
+        "philevents:631"
+      ]
+    },
+    {
       "id": "12a7aa14d463c5bf",
       "title": "null",
       "field": "phil",
@@ -1976,11 +1905,13 @@
       "place": "",
       "url": "https://philevents.org/event/show/155361",
       "tags": [
+        "science/logic/mathematics",
         "applied ethics"
       ],
       "note": "The Research Centre for English Language and Literature (RCELL), India, invites abstracts for the RCELL International Conference 2027, \"Literature in the Age of AI: Posthumanism, Digital Humanities, and Ecological Futures\", held online on…",
       "source": "philevents",
       "source_keys": [
+        "philevents:631",
         "philevents:608"
       ]
     },
@@ -2286,6 +2217,25 @@
       ]
     },
     {
+      "id": "a48c6f82a9283370",
+      "title": "null",
+      "field": "phil",
+      "type": "Conference",
+      "deadline": "2027-02-15",
+      "deadline_auto": true,
+      "event_dates": "February 15, 2027",
+      "place": "",
+      "url": "https://philevents.org/event/show/157217",
+      "tags": [
+        "philosophical traditions"
+      ],
+      "note": "Publication Name: Idealism(s) before Idealism In his influential 1982 paper, “Idealism and Greek Philosophy: What Descartes Saw and Berkeley Missed”, Myles Burnyeat argued that idealism was an essentially modern philosophical invention…",
+      "source": "philevents",
+      "source_keys": [
+        "philevents:622"
+      ]
+    },
+    {
       "id": "9eb2483e0c731309",
       "title": "Artificial Companionship as Communication Infrastructure",
       "field": "phil",
@@ -2315,11 +2265,13 @@
       "place": "",
       "url": "https://philevents.org/event/show/157805",
       "tags": [
+        "social and political",
         "gender/race/sexuality"
       ],
       "note": "17th BRAGA MEETINGS ON ETHICS AND POLITICAL PHILOSOPHY June 28–30, 2027 | Braga, Portugal Website: https://17bragameetings.weebly.com KEYNOTE SPEAKERS CÉCILE LABORDE // University of Oxford JASON FRANK // Cornell University JOHANNA THOMA…",
       "source": "philevents",
       "source_keys": [
+        "philevents:613",
         "philevents:640"
       ]
     },
@@ -2598,7 +2550,7 @@
       "type": "Journal issue",
       "deadline": "2027-06-15",
       "deadline_auto": true,
-      "event_dates": "Tomorrow",
+      "event_dates": "Today",
       "place": "",
       "url": "https://philevents.org/event/show/156825",
       "tags": [
@@ -3735,6 +3687,25 @@
       ]
     },
     {
+      "id": "2e1df78eb63b46a2",
+      "title": "null",
+      "field": "phil",
+      "type": "Journal issue",
+      "deadline": "",
+      "deadline_auto": false,
+      "event_dates": "March 31, 2027",
+      "place": "",
+      "url": "https://philevents.org/event/show/154557",
+      "tags": [
+        "applied ethics"
+      ],
+      "note": "Publication Name: AI for Good for the Disability Community, Topical Collection in AI & Ethics This topical collection invites contributions that critically examine whether and how AI can be used for good for people with disabilities, with…",
+      "source": "philevents",
+      "source_keys": [
+        "philevents:608"
+      ]
+    },
+    {
       "id": "4d1942933253a599",
       "title": "Oakton College Conference on Indigenous Thought in the Americas: An Interdisciplinary Conference",
       "field": "phil",
@@ -3895,6 +3866,25 @@
       "source": "econbiz",
       "source_keys": [
         "econbiz:2027"
+      ]
+    },
+    {
+      "id": "585e8c4768aebeef",
+      "title": "Self-Effacement, Moral Reasons, and Practical Deliberation",
+      "field": "phil",
+      "type": "Conference",
+      "deadline": "",
+      "deadline_auto": false,
+      "event_dates": "January 15, 2027",
+      "place": "",
+      "url": "https://philevents.org/event/show/156301",
+      "tags": [
+        "value theory"
+      ],
+      "note": "The aim of this workshop is to bring together researchers in normative ethics and metaethics who work on topics related to moral self-effacement. After its introduction to analytic philosophy by Sidgwick (1874) and Parfit (1984)…",
+      "source": "philevents",
+      "source_keys": [
+        "philevents:601"
       ]
     },
     {
