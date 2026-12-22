@@ -1,7 +1,7 @@
 {
-  "last_updated": "2026-12-21T05:59:59Z",
+  "last_updated": "2026-12-22T06:54:56Z",
   "failed_sources": [],
-  "item_count": 209,
+  "item_count": 212,
   "items": [
     {
       "id": "21d3f96fedc45a2b",
@@ -757,25 +757,6 @@
         "philevents:573",
         "philevents:631",
         "philevents:626"
-      ]
-    },
-    {
-      "id": "d5618fbcbb32dbde",
-      "title": "null",
-      "field": "phil",
-      "type": "Conference",
-      "deadline": "2027-01-10",
-      "deadline_auto": true,
-      "event_dates": "Today",
-      "place": "",
-      "url": "https://philevents.org/event/show/155021",
-      "tags": [
-        "metaphysics and epistemology"
-      ],
-      "note": "Publication Name: Call for papers: Kinds of Intelligence Online Graduate Conference Call for papers: Kinds of Intelligence Online Graduate Conference (Saturday, February 20, 2027) The Kinds of Intelligence conference invites…",
-      "source": "philevents",
-      "source_keys": [
-        "philevents:573"
       ]
     },
     {
@@ -1537,6 +1518,25 @@
       ]
     },
     {
+      "id": "093c3a446b8fceea",
+      "title": "(Re)Thinking the Margins of Translation",
+      "field": "phil",
+      "type": "Conference",
+      "deadline": "2027-01-20",
+      "deadline_auto": true,
+      "event_dates": "January 20, 2027",
+      "place": "Universitat Pompeu Fabra, Barcelona",
+      "url": "https://philevents.org/event/show/155529",
+      "tags": [
+        "metaphysics and epistemology"
+      ],
+      "note": "This symposium invites scholars to re-examine the notion of the “margin” in relation to translation across theoretical, historical, methodological, and empirical dimensions, assessing how marginality informs, challenges, and redefines the…",
+      "source": "philevents",
+      "source_keys": [
+        "philevents:573"
+      ]
+    },
+    {
       "id": "3786407f0f38425e",
       "title": "2027 MAP-Penn Conference on Solidarity and Social Movements",
       "field": "phil",
@@ -1585,11 +1585,13 @@
       "place": "",
       "url": "https://philevents.org/event/show/156809",
       "tags": [
+        "metaphysics and epistemology",
         "science/logic/mathematics"
       ],
       "note": "Classifying the Mind: Ontological, Epistemological, and Methodological Issues in the Sciences of the Mind International hybrid conference, 8–11 April 2027, Faculty of Philosophy, University of Bucharest (Romania) & online. The sciences of…",
       "source": "philevents",
       "source_keys": [
+        "philevents:573",
         "philevents:631"
       ]
     },
@@ -1650,6 +1652,25 @@
       "source": "philevents",
       "source_keys": [
         "philevents:608"
+      ]
+    },
+    {
+      "id": "ed756ab16638a26e",
+      "title": "The Society for Philosophy and Psychology 53rd Annual Meeting",
+      "field": "phil",
+      "type": "Conference",
+      "deadline": "2027-01-22",
+      "deadline_auto": true,
+      "event_dates": "January 22, 2027",
+      "place": "",
+      "url": "https://philevents.org/event/show/157929",
+      "tags": [
+        "science/logic/mathematics"
+      ],
+      "note": "53rd Annual Meeting of the SPP University of Michigan Preconference: June 23; Main conference: June 24-26, 2027 Call for papers The Society for Philosophy and Psychology (SPP) invites submissions of papers (talks and posters) to be…",
+      "source": "philevents",
+      "source_keys": [
+        "philevents:631"
       ]
     },
     {
@@ -1905,13 +1926,11 @@
       "place": "",
       "url": "https://philevents.org/event/show/155361",
       "tags": [
-        "science/logic/mathematics",
         "applied ethics"
       ],
       "note": "The Research Centre for English Language and Literature (RCELL), India, invites abstracts for the RCELL International Conference 2027, \"Literature in the Age of AI: Posthumanism, Digital Humanities, and Ecological Futures\", held online on…",
       "source": "philevents",
       "source_keys": [
-        "philevents:631",
         "philevents:608"
       ]
     },
@@ -2010,6 +2029,25 @@
       "source": "philevents",
       "source_keys": [
         "philevents:600"
+      ]
+    },
+    {
+      "id": "89527ee20b63c52e",
+      "title": "2027 History & Philosophy of Science & Medicine Graduate Conference",
+      "field": "phil",
+      "type": "Conference",
+      "deadline": "2027-02-01",
+      "deadline_auto": true,
+      "event_dates": "February 1, 2027",
+      "place": "",
+      "url": "https://philevents.org/event/show/157945",
+      "tags": [
+        "history of Western philosophy"
+      ],
+      "note": "Conference Theme: Science is pervasive in all aspects of civic, professional, and personal life, with scientists enjoying an epistemically privileged position in society. Scientists, however, are not the only players in this field. The…",
+      "source": "philevents",
+      "source_keys": [
+        "philevents:626"
       ]
     },
     {
@@ -2217,6 +2255,25 @@
       ]
     },
     {
+      "id": "725e1e746153f60d",
+      "title": "Ecological Limits and the Rise of Authoritarianism",
+      "field": "phil",
+      "type": "Conference",
+      "deadline": "2027-02-15",
+      "deadline_auto": true,
+      "event_dates": "May 13, 2027",
+      "place": "Unknown",
+      "url": "https://philevents.org/event/show/157921",
+      "tags": [
+        "gender/race/sexuality"
+      ],
+      "note": "Venue: Unknown Call for Abstracts International Workshop | 13 May 2027, Chair of Philosophy, University of St. Gallen Ecological Limits and the Rise of Authoritarianism With Prof. Johanna Oksala, Loyola University Chicago The ecological…",
+      "source": "philevents",
+      "source_keys": [
+        "philevents:640"
+      ]
+    },
+    {
       "id": "a48c6f82a9283370",
       "title": "null",
       "field": "phil",
@@ -2305,11 +2362,13 @@
       "place": "",
       "url": "https://philevents.org/event/show/156725",
       "tags": [
+        "social and political",
         "applied ethics"
       ],
       "note": "1st London Interspecies Workshop Topic: Distributive Justice and Animals Small, pre-read, fully in-person 1.5-day workshop Confirmed speakers so far Clare Palmer (Texas A&M) Alasdair Cochrane (Sheffield) Carl Knight (Glasgow) Paula Casal…",
       "source": "philevents",
       "source_keys": [
+        "philevents:613",
         "philevents:608"
       ]
     },
@@ -2540,31 +2599,6 @@
       "note": "Venue: Unknown Needs permeate virtually every dimension of human existence. From hunger and thirst to recognition, affection, orientation, and belonging, they disclose our embodied existence, our dependence on others, and our material…",
       "source": "philevents",
       "source_keys": [
-        "philevents:590"
-      ]
-    },
-    {
-      "id": "1db30b8c7ed5623c",
-      "title": "null",
-      "field": "phil",
-      "type": "Journal issue",
-      "deadline": "2027-06-15",
-      "deadline_auto": true,
-      "event_dates": "Today",
-      "place": "",
-      "url": "https://philevents.org/event/show/156825",
-      "tags": [
-        "value theory",
-        "philosophical traditions",
-        "social and political",
-        "continental"
-      ],
-      "note": "Publication Name: The International Impact of Sartre Today -- Sartre Studies International Special Issue of Sartre Studies International Sartre’s work has been a reference point in different ways around the world, from throughout the…",
-      "source": "philevents",
-      "source_keys": [
-        "philevents:601",
-        "philevents:622",
-        "philevents:613",
         "philevents:590"
       ]
     },
@@ -3866,6 +3900,25 @@
       "source": "econbiz",
       "source_keys": [
         "econbiz:2027"
+      ]
+    },
+    {
+      "id": "6d5bd392ecedc6b8",
+      "title": "Sein und Zeit Today: Relevance and Resonance",
+      "field": "phil",
+      "type": "Conference",
+      "deadline": "",
+      "deadline_auto": false,
+      "event_dates": "February 17, 2027 - February 19, 2027",
+      "place": "Unknown",
+      "url": "https://philevents.org/event/show/149993",
+      "tags": [
+        "philosophical traditions"
+      ],
+      "note": "Venue: Unknown The conference Sein und Zeit Today: Relevance and Resonance is organized by the Centro Studi di Critica Heideggeriana (CSCH) on the occasion of the centenary of the publication of Being and Time by Martin Heidegger. The…",
+      "source": "philevents",
+      "source_keys": [
+        "philevents:622"
       ]
     },
     {
