@@ -11,12 +11,12 @@ DTSTAMP:20261224T000000Z
 DTSTART;VALUE=DATE:20261224
 DTEND;VALUE=DATE:20261225
 SUMMARY:null [CFP]
-DESCRIPTION:Philosophy — Conference\nEvent dates: December 24\, 2026\nPub
- lication Name: Qualia Structure Summer School 2027 (Call for Applications)
-  The Qualia Structure Summer School 2027 is a two-week intensive program o
- n the structure of consciousness\, hosted by the Embodied Cognitive Scienc
- e Unit (ECSU)…\nDeadline read automatically\; confirm on the call.\nCall
- : https://philevents.org/event/show/157469
+DESCRIPTION:Philosophy — Conference\nEvent dates: Tomorrow\nPublication N
+ ame: Qualia Structure Summer School 2027 (Call for Applications) The Quali
+ a Structure Summer School 2027 is a two-week intensive program on the stru
+ cture of consciousness\, hosted by the Embodied Cognitive Science Unit (EC
+ SU)…\nDeadline read automatically\; confirm on the call.\nCall: https://
+ philevents.org/event/show/157469
 URL:https://philevents.org/event/show/157469
 END:VEVENT
 BEGIN:VEVENT
@@ -294,20 +294,6 @@ DESCRIPTION:Philosophy — Seminar\nEvent dates: January 4\, 2027\nATTENTIO
  sity of Liège…\nDeadline read automatically\; confirm on the call.\nCal
  l: https://philevents.org/event/show/154309
 URL:https://philevents.org/event/show/154309
-END:VEVENT
-BEGIN:VEVENT
-UID:d42d84eb9a06d245@cfp-desk
-DTSTAMP:20270104T000000Z
-DTSTART;VALUE=DATE:20270104
-DTEND;VALUE=DATE:20270105
-SUMMARY:null [CFP]
-DESCRIPTION:Philosophy — Journal issue\nEvent dates: January 4\, 2027\nPu
- blication Name: Feminist Accountability and Transformative Justice - Speci
- al Issue of Feminist Philosophy Quarterly We are irrevocably implicated in
-  the systems of oppression we seek to dismantle\, and the effects of those
-  systems live…\nDeadline read automatically\; confirm on the call.\nCall
- : https://philevents.org/event/show/149937
-URL:https://philevents.org/event/show/149937
 END:VEVENT
 BEGIN:VEVENT
 UID:24a33b1c37f8120a@cfp-desk
@@ -827,6 +813,20 @@ DESCRIPTION:Philosophy — Journal issue\nEvent dates: January 15\, 2027\nP
 URL:https://philevents.org/event/show/149717
 END:VEVENT
 BEGIN:VEVENT
+UID:d42d84eb9a06d245@cfp-desk
+DTSTAMP:20270115T000000Z
+DTSTART;VALUE=DATE:20270115
+DTEND;VALUE=DATE:20270116
+SUMMARY:null [CFP]
+DESCRIPTION:Philosophy — Journal issue\nEvent dates: January 15\, 2027\nP
+ ublication Name: Feminist Accountability and Transformative Justice - Spec
+ ial Issue of Feminist Philosophy Quarterly We are irrevocably implicated i
+ n the systems of oppression we seek to dismantle\, and the effects of thos
+ e systems live…\nDeadline read automatically\; confirm on the call.\nCal
+ l: https://philevents.org/event/show/149937
+URL:https://philevents.org/event/show/149937
+END:VEVENT
+BEGIN:VEVENT
 UID:c40b6f71af7add9d@cfp-desk
 DTSTAMP:20270115T000000Z
 DTSTART;VALUE=DATE:20270115
@@ -1191,6 +1191,20 @@ DESCRIPTION:Philosophy — Conference\nEvent dates: January 24\, 2027\nPubl
  (MUJE)\, one…\nDeadline read automatically\; confirm on the call.\nCall:
   https://philevents.org/event/show/155813
 URL:https://philevents.org/event/show/155813
+END:VEVENT
+BEGIN:VEVENT
+UID:9670e0c898f6e924@cfp-desk
+DTSTAMP:20270125T000000Z
+DTSTART;VALUE=DATE:20270125
+DTEND;VALUE=DATE:20270126
+SUMMARY:2027 Conference on the Philosophy of Content Moderation [CFP]
+DESCRIPTION:Philosophy — Conference\nEvent dates: January 25\, 2027\n2027
+  Conference on the Philosophy of Content Moderation — June 7–8\, 2027\
+ , Cumberland Lodge\, Windsor. Topics include: free expression on digital p
+ latforms\; harmful speech (hate speech\, misinformation\, deepfakes\, cons
+ piracy theories)…\nDeadline read automatically\; confirm on the call.\nC
+ all: https://philevents.org/event/show/157977
+URL:https://philevents.org/event/show/157977
 END:VEVENT
 BEGIN:VEVENT
 UID:42205e1bc850b56a@cfp-desk

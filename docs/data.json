@@ -1,7 +1,7 @@
 {
-  "last_updated": "2026-12-22T06:54:56Z",
+  "last_updated": "2026-12-23T06:22:38Z",
   "failed_sources": [],
-  "item_count": 212,
+  "item_count": 213,
   "items": [
     {
       "id": "21d3f96fedc45a2b",
@@ -10,7 +10,7 @@
       "type": "Conference",
       "deadline": "2026-12-24",
       "deadline_auto": true,
-      "event_dates": "December 24, 2026",
+      "event_dates": "Tomorrow",
       "place": "",
       "url": "https://philevents.org/event/show/157469",
       "tags": [
@@ -413,29 +413,6 @@
       "source_keys": [
         "philevents:573",
         "philevents:626"
-      ]
-    },
-    {
-      "id": "d42d84eb9a06d245",
-      "title": "null",
-      "field": "phil",
-      "type": "Journal issue",
-      "deadline": "2027-01-04",
-      "deadline_auto": true,
-      "event_dates": "January 4, 2027",
-      "place": "",
-      "url": "https://philevents.org/event/show/149937",
-      "tags": [
-        "value theory",
-        "social and political",
-        "gender/race/sexuality"
-      ],
-      "note": "Publication Name: Feminist Accountability and Transformative Justice - Special Issue of Feminist Philosophy Quarterly We are irrevocably implicated in the systems of oppression we seek to dismantle, and the effects of those systems live…",
-      "source": "philevents",
-      "source_keys": [
-        "philevents:601",
-        "philevents:613",
-        "philevents:640"
       ]
     },
     {
@@ -1184,6 +1161,27 @@
       ]
     },
     {
+      "id": "d42d84eb9a06d245",
+      "title": "null",
+      "field": "phil",
+      "type": "Journal issue",
+      "deadline": "2027-01-15",
+      "deadline_auto": true,
+      "event_dates": "January 15, 2027",
+      "place": "",
+      "url": "https://philevents.org/event/show/149937",
+      "tags": [
+        "social and political",
+        "gender/race/sexuality"
+      ],
+      "note": "Publication Name: Feminist Accountability and Transformative Justice - Special Issue of Feminist Philosophy Quarterly We are irrevocably implicated in the systems of oppression we seek to dismantle, and the effects of those systems live…",
+      "source": "philevents",
+      "source_keys": [
+        "philevents:613",
+        "philevents:640"
+      ]
+    },
+    {
       "id": "c40b6f71af7add9d",
       "title": "Political Theory North - 10-11 June 2027",
       "field": "phil",
@@ -1692,6 +1690,27 @@
       "source_keys": [
         "philevents:626",
         "philevents:622"
+      ]
+    },
+    {
+      "id": "9670e0c898f6e924",
+      "title": "2027 Conference on the Philosophy of Content Moderation",
+      "field": "phil",
+      "type": "Conference",
+      "deadline": "2027-01-25",
+      "deadline_auto": true,
+      "event_dates": "January 25, 2027",
+      "place": "",
+      "url": "https://philevents.org/event/show/157977",
+      "tags": [
+        "social and political",
+        "applied ethics"
+      ],
+      "note": "2027 Conference on the Philosophy of Content Moderation — June 7–8, 2027, Cumberland Lodge, Windsor. Topics include: free expression on digital platforms; harmful speech (hate speech, misinformation, deepfakes, conspiracy theories)…",
+      "source": "philevents",
+      "source_keys": [
+        "philevents:613",
+        "philevents:608"
       ]
     },
     {
@@ -2362,13 +2381,11 @@
       "place": "",
       "url": "https://philevents.org/event/show/156725",
       "tags": [
-        "social and political",
         "applied ethics"
       ],
       "note": "1st London Interspecies Workshop Topic: Distributive Justice and Animals Small, pre-read, fully in-person 1.5-day workshop Confirmed speakers so far Clare Palmer (Texas A&M) Alasdair Cochrane (Sheffield) Carl Knight (Glasgow) Paula Casal…",
       "source": "philevents",
       "source_keys": [
-        "philevents:613",
         "philevents:608"
       ]
     },
@@ -2718,6 +2735,25 @@
       "source": "econbiz",
       "source_keys": [
         "econbiz:2027"
+      ]
+    },
+    {
+      "id": "90be25f1e2b1de71",
+      "title": "18th London Graduate Conference in the History of Political Thought",
+      "field": "phil",
+      "type": "Conference",
+      "deadline": "",
+      "deadline_auto": false,
+      "event_dates": "February 7, 2027",
+      "place": "",
+      "url": "https://philevents.org/event/show/157969",
+      "tags": [
+        "philosophical traditions"
+      ],
+      "note": "It gives us great pleasure to present the 18th Annual London Graduate Conference in the History of Political Thought. This year's theme is 'Reason and Unreason in the History of Political Thought'. The conference will take place at UCL on…",
+      "source": "philevents",
+      "source_keys": [
+        "philevents:622"
       ]
     },
     {
@@ -3903,25 +3939,6 @@
       ]
     },
     {
-      "id": "6d5bd392ecedc6b8",
-      "title": "Sein und Zeit Today: Relevance and Resonance",
-      "field": "phil",
-      "type": "Conference",
-      "deadline": "",
-      "deadline_auto": false,
-      "event_dates": "February 17, 2027 - February 19, 2027",
-      "place": "Unknown",
-      "url": "https://philevents.org/event/show/149993",
-      "tags": [
-        "philosophical traditions"
-      ],
-      "note": "Venue: Unknown The conference Sein und Zeit Today: Relevance and Resonance is organized by the Centro Studi di Critica Heideggeriana (CSCH) on the occasion of the centenary of the publication of Being and Time by Martin Heidegger. The…",
-      "source": "philevents",
-      "source_keys": [
-        "philevents:622"
-      ]
-    },
-    {
       "id": "585e8c4768aebeef",
       "title": "Self-Effacement, Moral Reasons, and Practical Deliberation",
       "field": "phil",
@@ -4092,12 +4109,14 @@
       "place": "Uppsala University",
       "url": "https://philevents.org/event/show/156157",
       "tags": [
-        "metaphysics and epistemology"
+        "metaphysics and epistemology",
+        "value theory"
       ],
       "note": "Call for Abstracts: Uppsala Metaethics Workshop Invited speakers : Sarah McGrath (Princeton) and Jamie Dreier (Brown) Dates: May 25-26 Location: Uppsala University Organizers: Andrea Crepoli (Uppsala University), Åke Gafvelin (Uppsala…",
       "source": "philevents",
       "source_keys": [
-        "philevents:573"
+        "philevents:573",
+        "philevents:601"
       ]
     },
     {
