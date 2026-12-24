@@ -1,7 +1,7 @@
 {
-  "last_updated": "2026-12-23T06:22:38Z",
+  "last_updated": "2026-12-24T06:31:28Z",
   "failed_sources": [],
-  "item_count": 213,
+  "item_count": 212,
   "items": [
     {
       "id": "21d3f96fedc45a2b",
@@ -10,7 +10,7 @@
       "type": "Conference",
       "deadline": "2026-12-24",
       "deadline_auto": true,
-      "event_dates": "Tomorrow",
+      "event_dates": "Today",
       "place": "",
       "url": "https://philevents.org/event/show/157469",
       "tags": [
@@ -48,7 +48,7 @@
       "type": "Edited volume",
       "deadline": "2026-12-25",
       "deadline_auto": true,
-      "event_dates": "December 25, 2026",
+      "event_dates": "Tomorrow",
       "place": "",
       "url": "https://philevents.org/event/show/156653",
       "tags": [
@@ -1513,25 +1513,6 @@
       "source_keys": [
         "philevents:622",
         "philevents:590"
-      ]
-    },
-    {
-      "id": "093c3a446b8fceea",
-      "title": "(Re)Thinking the Margins of Translation",
-      "field": "phil",
-      "type": "Conference",
-      "deadline": "2027-01-20",
-      "deadline_auto": true,
-      "event_dates": "January 20, 2027",
-      "place": "Universitat Pompeu Fabra, Barcelona",
-      "url": "https://philevents.org/event/show/155529",
-      "tags": [
-        "metaphysics and epistemology"
-      ],
-      "note": "This symposium invites scholars to re-examine the notion of the “margin” in relation to translation across theoretical, historical, methodological, and empirical dimensions, assessing how marginality informs, challenges, and redefines the…",
-      "source": "philevents",
-      "source_keys": [
-        "philevents:573"
       ]
     },
     {
@@ -3681,7 +3662,7 @@
       "type": "Journal issue",
       "deadline": "",
       "deadline_auto": false,
-      "event_dates": "December 25, 2026",
+      "event_dates": "Tomorrow",
       "place": "",
       "url": "https://philevents.org/event/show/154709",
       "tags": [
