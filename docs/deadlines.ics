@@ -6,20 +6,6 @@ METHOD:PUBLISH
 X-WR-CALNAME:CFP desk deadlines
 X-WR-CALDESC:Upcoming call for papers deadlines in Philosophy and Economics
 BEGIN:VEVENT
-UID:21d3f96fedc45a2b@cfp-desk
-DTSTAMP:20261224T000000Z
-DTSTART;VALUE=DATE:20261224
-DTEND;VALUE=DATE:20261225
-SUMMARY:null [CFP]
-DESCRIPTION:Philosophy — Conference\nEvent dates: Today\nPublication Name
- : Qualia Structure Summer School 2027 (Call for Applications) The Qualia S
- tructure Summer School 2027 is a two-week intensive program on the structu
- re of consciousness\, hosted by the Embodied Cognitive Science Unit (ECSU)
- …\nDeadline read automatically\; confirm on the call.\nCall: https://phi
- levents.org/event/show/157469
-URL:https://philevents.org/event/show/157469
-END:VEVENT
-BEGIN:VEVENT
 UID:55d54431b5de73b0@cfp-desk
 DTSTAMP:20261225T000000Z
 DTSTART;VALUE=DATE:20261225
@@ -34,20 +20,6 @@ DESCRIPTION:Philosophy — Conference\nEvent dates: January 8\, 2027 - Janu
  t/show/155869
 LOCATION:Daewoo Hall Annex
 URL:https://philevents.org/event/show/155869
-END:VEVENT
-BEGIN:VEVENT
-UID:e1a1ffb816e3ea65@cfp-desk
-DTSTAMP:20261225T000000Z
-DTSTART;VALUE=DATE:20261225
-DTEND;VALUE=DATE:20261226
-SUMMARY:null [CFP]
-DESCRIPTION:Philosophy — Edited volume\nEvent dates: Tomorrow\nPublicatio
- n Name: Plausible Deniability. The Philosophy of Strategic Ambiguity Plaus
- ible Deniability: The Philosophy of Strategic Ambiguity Edited by Jennifer
-  Saul (Waterloo)\, Manuel Almagro (Valencia)\, and Neri Marsili (Turin) We
-  invite…\nDeadline read automatically\; confirm on the call.\nCall: http
- s://philevents.org/event/show/156653
-URL:https://philevents.org/event/show/156653
 END:VEVENT
 BEGIN:VEVENT
 UID:1eab9bef76b65632@cfp-desk
@@ -1061,6 +1033,22 @@ DESCRIPTION:Philosophy — Workshop\nEvent dates: January 18\, 2027\nCall f
  ana.…\nDeadline read automatically\; confirm on the call.\nCall: https:/
  /philevents.org/event/show/157821
 URL:https://philevents.org/event/show/157821
+END:VEVENT
+BEGIN:VEVENT
+UID:093c3a446b8fceea@cfp-desk
+DTSTAMP:20270120T000000Z
+DTSTART;VALUE=DATE:20270120
+DTEND;VALUE=DATE:20270121
+SUMMARY:(Re)Thinking the Margins of Translation [CFP]
+DESCRIPTION:Philosophy — Conference\nEvent dates: January 20\, 2027\nPlac
+ e: Universitat Pompeu Fabra\, Barcelona\nThis symposium invites scholars t
+ o re-examine the notion of the “margin” in relation to translation acr
+ oss theoretical\, historical\, methodological\, and empirical dimensions\,
+  assessing how marginality informs\, challenges\, and redefines the…\nDe
+ adline read automatically\; confirm on the call.\nCall: https://philevents
+ .org/event/show/155529
+LOCATION:Universitat Pompeu Fabra\, Barcelona
+URL:https://philevents.org/event/show/155529
 END:VEVENT
 BEGIN:VEVENT
 UID:3786407f0f38425e@cfp-desk
