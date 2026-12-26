@@ -1,27 +1,8 @@
 {
-  "last_updated": "2026-12-25T06:41:15Z",
+  "last_updated": "2026-12-26T06:23:58Z",
   "failed_sources": [],
-  "item_count": 210,
+  "item_count": 209,
   "items": [
-    {
-      "id": "55d54431b5de73b0",
-      "title": "Humor’s Contemporary Sociopolitical Help and Harm",
-      "field": "phil",
-      "type": "Conference",
-      "deadline": "2026-12-25",
-      "deadline_auto": true,
-      "event_dates": "January 8, 2027 - January 10, 2027",
-      "place": "Daewoo Hall Annex",
-      "url": "https://philevents.org/event/show/155869",
-      "tags": [
-        "value theory"
-      ],
-      "note": "Venue: Daewoo Hall Annex International Conference suoported by the UIC Veritas Research Center Humor’s Contemporary Sociopolitical Help and Harm __________________________________________________________________ Date: January 8 (Fri), 9…",
-      "source": "philevents",
-      "source_keys": [
-        "philevents:601"
-      ]
-    },
     {
       "id": "1eab9bef76b65632",
       "title": "6th Workshop on AI & Epistemology",
@@ -1505,11 +1486,13 @@
       "place": "",
       "url": "https://philevents.org/event/show/157249",
       "tags": [
+        "metaphysics and epistemology",
         "science/logic/mathematics"
       ],
       "note": "The University of Pennsylvania’s chapter of Minorities and Philosophy (MAP) is pleased to announce our eleventh annual conference, the MAP-Penn Conference on Solidarity and Social Movements, to be held on April 9-10, 2027. Keynote…",
       "source": "philevents",
       "source_keys": [
+        "philevents:573",
         "philevents:631"
       ]
     },
@@ -3618,29 +3601,6 @@
       ]
     },
     {
-      "id": "a3422ba33b80cbf6",
-      "title": "null",
-      "field": "phil",
-      "type": "Journal issue",
-      "deadline": "",
-      "deadline_auto": false,
-      "event_dates": "Today",
-      "place": "",
-      "url": "https://philevents.org/event/show/154709",
-      "tags": [
-        "metaphysics and epistemology",
-        "philosophical traditions",
-        "continental"
-      ],
-      "note": "Publication Name: Deleuze and Laruelle - A Special Issue of Deleuze and Guattari Studies In a footnote in What Is Philosophy? (1991/2009), Gilles Deleuze and Félix Guattari write that François Laruelle “is engaged in one of the most…",
-      "source": "philevents",
-      "source_keys": [
-        "philevents:573",
-        "philevents:622",
-        "philevents:590"
-      ]
-    },
-    {
       "id": "bea6886f8d5c72b0",
       "title": "null",
       "field": "phil",
@@ -3879,6 +3839,25 @@
       "source": "econbiz",
       "source_keys": [
         "econbiz:2027"
+      ]
+    },
+    {
+      "id": "6d5bd392ecedc6b8",
+      "title": "Sein und Zeit Today: Relevance and Resonance",
+      "field": "phil",
+      "type": "Conference",
+      "deadline": "",
+      "deadline_auto": false,
+      "event_dates": "February 17, 2027 - February 19, 2027",
+      "place": "Unknown",
+      "url": "https://philevents.org/event/show/149993",
+      "tags": [
+        "philosophical traditions"
+      ],
+      "note": "Venue: Unknown The conference Sein und Zeit Today: Relevance and Resonance is organized by the Centro Studi di Critica Heideggeriana (CSCH) on the occasion of the centenary of the publication of Being and Time by Martin Heidegger. The…",
+      "source": "philevents",
+      "source_keys": [
+        "philevents:622"
       ]
     },
     {

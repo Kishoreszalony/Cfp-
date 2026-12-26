@@ -6,22 +6,6 @@ METHOD:PUBLISH
 X-WR-CALNAME:CFP desk deadlines
 X-WR-CALDESC:Upcoming call for papers deadlines in Philosophy and Economics
 BEGIN:VEVENT
-UID:55d54431b5de73b0@cfp-desk
-DTSTAMP:20261225T000000Z
-DTSTART;VALUE=DATE:20261225
-DTEND;VALUE=DATE:20261226
-SUMMARY:Humor’s Contemporary Sociopolitical Help and Harm [CFP]
-DESCRIPTION:Philosophy — Conference\nEvent dates: January 8\, 2027 - Janu
- ary 10\, 2027\nPlace: Daewoo Hall Annex\nVenue: Daewoo Hall Annex Internat
- ional Conference suoported by the UIC Veritas Research Center Humor’s Co
- ntemporary Sociopolitical Help and Harm __________________________________
- ________________________________ Date: January 8 (Fri)\, 9…\nDeadline re
- ad automatically\; confirm on the call.\nCall: https://philevents.org/even
- t/show/155869
-LOCATION:Daewoo Hall Annex
-URL:https://philevents.org/event/show/155869
-END:VEVENT
-BEGIN:VEVENT
 UID:1eab9bef76b65632@cfp-desk
 DTSTAMP:20261230T000000Z
 DTSTART;VALUE=DATE:20261230
