@@ -1,5 +1,5 @@
 {
-  "last_updated": "2026-12-26T06:23:58Z",
+  "last_updated": "2026-12-27T06:14:52Z",
   "failed_sources": [],
   "item_count": 209,
   "items": [
@@ -675,6 +675,25 @@
         "philevents:573",
         "philevents:631",
         "philevents:626"
+      ]
+    },
+    {
+      "id": "d5618fbcbb32dbde",
+      "title": "null",
+      "field": "phil",
+      "type": "Conference",
+      "deadline": "2027-01-10",
+      "deadline_auto": true,
+      "event_dates": "January 1, 2027",
+      "place": "",
+      "url": "https://philevents.org/event/show/155021",
+      "tags": [
+        "metaphysics and epistemology"
+      ],
+      "note": "Publication Name: Call for papers: Kinds of Intelligence Online Graduate Conference Call for papers: Kinds of Intelligence Online Graduate Conference (Saturday, February 20, 2027) The Kinds of Intelligence conference invites…",
+      "source": "philevents",
+      "source_keys": [
+        "philevents:573"
       ]
     },
     {
@@ -1486,13 +1505,11 @@
       "place": "",
       "url": "https://philevents.org/event/show/157249",
       "tags": [
-        "metaphysics and epistemology",
         "science/logic/mathematics"
       ],
       "note": "The University of Pennsylvania’s chapter of Minorities and Philosophy (MAP) is pleased to announce our eleventh annual conference, the MAP-Penn Conference on Solidarity and Social Movements, to be held on April 9-10, 2027. Keynote…",
       "source": "philevents",
       "source_keys": [
-        "philevents:573",
         "philevents:631"
       ]
     },
@@ -1869,11 +1886,13 @@
       "place": "",
       "url": "https://philevents.org/event/show/154685",
       "tags": [
+        "science/logic/mathematics",
         "history of Western philosophy"
       ],
       "note": "PhD students and early-career philosophers are invited to submit an abstract of up to 1,000 words on a presentation topic that accords with the theme of the conference by 31 January 2027. Abstracts will be blind reviewed by an assessment…",
       "source": "philevents",
       "source_keys": [
+        "philevents:631",
         "philevents:626"
       ]
     },
@@ -3839,25 +3858,6 @@
       "source": "econbiz",
       "source_keys": [
         "econbiz:2027"
-      ]
-    },
-    {
-      "id": "6d5bd392ecedc6b8",
-      "title": "Sein und Zeit Today: Relevance and Resonance",
-      "field": "phil",
-      "type": "Conference",
-      "deadline": "",
-      "deadline_auto": false,
-      "event_dates": "February 17, 2027 - February 19, 2027",
-      "place": "Unknown",
-      "url": "https://philevents.org/event/show/149993",
-      "tags": [
-        "philosophical traditions"
-      ],
-      "note": "Venue: Unknown The conference Sein und Zeit Today: Relevance and Resonance is organized by the Centro Studi di Critica Heideggeriana (CSCH) on the occasion of the centenary of the publication of Being and Time by Martin Heidegger. The…",
-      "source": "philevents",
-      "source_keys": [
-        "philevents:622"
       ]
     },
     {

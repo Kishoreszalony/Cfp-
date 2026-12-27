@@ -475,6 +475,20 @@ DESCRIPTION:Philosophy — Workshop\nEvent dates: January 10\, 2027\nNation
 URL:https://philevents.org/event/show/156617
 END:VEVENT
 BEGIN:VEVENT
+UID:d5618fbcbb32dbde@cfp-desk
+DTSTAMP:20270110T000000Z
+DTSTART;VALUE=DATE:20270110
+DTEND;VALUE=DATE:20270111
+SUMMARY:null [CFP]
+DESCRIPTION:Philosophy — Conference\nEvent dates: January 1\, 2027\nPubli
+ cation Name: Call for papers: Kinds of Intelligence Online Graduate Confer
+ ence Call for papers: Kinds of Intelligence Online Graduate Conference (Sa
+ turday\, February 20\, 2027) The Kinds of Intelligence conference invites
+ …\nDeadline read automatically\; confirm on the call.\nCall: https://phi
+ levents.org/event/show/155021
+URL:https://philevents.org/event/show/155021
+END:VEVENT
+BEGIN:VEVENT
 UID:769d68c227dd76ac@cfp-desk
 DTSTAMP:20270110T000000Z
 DTSTART;VALUE=DATE:20270110
