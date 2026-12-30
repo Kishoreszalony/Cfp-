@@ -1,7 +1,7 @@
 {
-  "last_updated": "2026-12-29T07:30:59Z",
+  "last_updated": "2026-12-30T06:57:51Z",
   "failed_sources": [],
-  "item_count": 209,
+  "item_count": 212,
   "items": [
     {
       "id": "1eab9bef76b65632",
@@ -10,7 +10,7 @@
       "type": "Workshop",
       "deadline": "2026-12-30",
       "deadline_auto": true,
-      "event_dates": "Tomorrow",
+      "event_dates": "Today",
       "place": "",
       "url": "https://philevents.org/event/show/156273",
       "tags": [
@@ -31,7 +31,7 @@
       "type": "Journal issue",
       "deadline": "2026-12-31",
       "deadline_auto": true,
-      "event_dates": "December 31, 2026",
+      "event_dates": "Tomorrow",
       "place": "",
       "url": "https://philevents.org/event/show/152397",
       "tags": [
@@ -50,7 +50,7 @@
       "type": "Conference",
       "deadline": "2026-12-31",
       "deadline_auto": true,
-      "event_dates": "December 31, 2026",
+      "event_dates": "Tomorrow",
       "place": "",
       "url": "https://philevents.org/event/show/154225",
       "tags": [
@@ -71,7 +71,7 @@
       "type": "Conference",
       "deadline": "2026-12-31",
       "deadline_auto": true,
-      "event_dates": "December 31, 2026",
+      "event_dates": "Tomorrow",
       "place": "",
       "url": "https://philevents.org/event/show/156129",
       "tags": [
@@ -96,7 +96,7 @@
       "type": "Conference",
       "deadline": "2026-12-31",
       "deadline_auto": true,
-      "event_dates": "December 31, 2026",
+      "event_dates": "Tomorrow",
       "place": "",
       "url": "https://philevents.org/event/show/152537",
       "tags": [
@@ -117,7 +117,7 @@
       "type": "Conference",
       "deadline": "2026-12-31",
       "deadline_auto": true,
-      "event_dates": "December 31, 2026",
+      "event_dates": "Tomorrow",
       "place": "",
       "url": "https://philevents.org/event/show/156693",
       "tags": [
@@ -138,7 +138,7 @@
       "type": "Conference",
       "deadline": "2026-12-31",
       "deadline_auto": true,
-      "event_dates": "December 31, 2026",
+      "event_dates": "Tomorrow",
       "place": "",
       "url": "https://philevents.org/event/show/145805",
       "tags": [
@@ -159,7 +159,7 @@
       "type": "Conference",
       "deadline": "2026-12-31",
       "deadline_auto": true,
-      "event_dates": "December 31, 2026",
+      "event_dates": "Tomorrow",
       "place": "",
       "url": "https://philevents.org/event/show/151885",
       "tags": [
@@ -178,7 +178,7 @@
       "type": "Conference",
       "deadline": "2026-12-31",
       "deadline_auto": true,
-      "event_dates": "December 31, 2026",
+      "event_dates": "Tomorrow",
       "place": "",
       "url": "https://philevents.org/event/show/155445",
       "tags": [
@@ -197,7 +197,7 @@
       "type": "Conference",
       "deadline": "2026-12-31",
       "deadline_auto": true,
-      "event_dates": "December 31, 2026",
+      "event_dates": "Tomorrow",
       "place": "",
       "url": "https://philevents.org/event/show/152193",
       "tags": [
@@ -216,7 +216,7 @@
       "type": "Conference",
       "deadline": "2026-12-31",
       "deadline_auto": true,
-      "event_dates": "December 31, 2026",
+      "event_dates": "Tomorrow",
       "place": "",
       "url": "https://philevents.org/event/show/157209",
       "tags": [
@@ -1142,6 +1142,48 @@
       ]
     },
     {
+      "id": "edf5bcd6cf5c997a",
+      "title": "PhiloSOPHIA: society for transcontinental feminism",
+      "field": "phil",
+      "type": "Conference",
+      "deadline": "2027-01-15",
+      "deadline_auto": true,
+      "event_dates": "April 2, 2027 - April 3, 2027",
+      "place": "Unknown",
+      "url": "https://philevents.org/event/show/158073",
+      "tags": [
+        "gender/race/sexuality",
+        "continental"
+      ],
+      "note": "Venue: Unknown philoSOPHIA 2027: Refugees of a World on Fire April 2-3, 2027 | Online Keynote: Dr. Denise Ferreira da Silva philoSOPHIA: A Society for Transcontinental Feminism invites abstract submissions and workshop proposals for its…",
+      "source": "philevents",
+      "source_keys": [
+        "philevents:640",
+        "philevents:590"
+      ]
+    },
+    {
+      "id": "4f242a19829ec9ed",
+      "title": "PhiloSOPHIA: society for transcontinental feminism",
+      "field": "phil",
+      "type": "Conference",
+      "deadline": "2027-01-15",
+      "deadline_auto": true,
+      "event_dates": "April 2, 2027",
+      "place": "",
+      "url": "https://philevents.org/event/show/158077",
+      "tags": [
+        "gender/race/sexuality",
+        "continental"
+      ],
+      "note": "philoSOPHIA 2027: Refugees of a World on Fire April 2-3, 2027 | Online Keynote: Dr. Denise Ferreira da Silva philoSOPHIA: A Society for Transcontinental Feminism invites abstract submissions and workshop proposals for its 2027 online…",
+      "source": "philevents",
+      "source_keys": [
+        "philevents:640",
+        "philevents:590"
+      ]
+    },
+    {
       "id": "c40b6f71af7add9d",
       "title": "Political Theory North - 10-11 June 2027",
       "field": "phil",
@@ -1888,13 +1930,11 @@
       "place": "",
       "url": "https://philevents.org/event/show/154685",
       "tags": [
-        "science/logic/mathematics",
         "history of Western philosophy"
       ],
       "note": "PhD students and early-career philosophers are invited to submit an abstract of up to 1,000 words on a presentation topic that accords with the theme of the conference by 31 January 2027. Abstracts will be blind reviewed by an assessment…",
       "source": "philevents",
       "source_keys": [
-        "philevents:631",
         "philevents:626"
       ]
     },
@@ -2583,6 +2623,25 @@
       "source": "philevents",
       "source_keys": [
         "philevents:590"
+      ]
+    },
+    {
+      "id": "2808c433da9ff498",
+      "title": "Biennial European Astrobiology Conference (BEACON 27)",
+      "field": "phil",
+      "type": "Conference",
+      "deadline": "2027-05-30",
+      "deadline_auto": true,
+      "event_dates": "January 15, 2027",
+      "place": "",
+      "url": "https://philevents.org/event/show/158069",
+      "tags": [
+        "science/logic/mathematics"
+      ],
+      "note": "BEACON, the conference of the European Astrobiology Institute, takes place in Tartu, Estonia, on 25 to 30 May 2027. Abstract submission is open for oral and poster contributions, and the program has a dedicated track on Historical…",
+      "source": "philevents",
+      "source_keys": [
+        "philevents:631"
       ]
     },
     {
@@ -3609,7 +3668,7 @@
       "type": "Conference",
       "deadline": "",
       "deadline_auto": false,
-      "event_dates": "December 31, 2026",
+      "event_dates": "Tomorrow",
       "place": "",
       "url": "https://philevents.org/event/show/155725",
       "tags": [
@@ -3649,7 +3708,7 @@
       "type": "Journal issue",
       "deadline": "",
       "deadline_auto": false,
-      "event_dates": "December 31, 2026",
+      "event_dates": "Tomorrow",
       "place": "",
       "url": "https://philevents.org/event/show/147585",
       "tags": [
@@ -3668,7 +3727,7 @@
       "type": "Journal issue",
       "deadline": "",
       "deadline_auto": false,
-      "event_dates": "December 31, 2026",
+      "event_dates": "Tomorrow",
       "place": "",
       "url": "https://philevents.org/event/show/147801",
       "tags": [
