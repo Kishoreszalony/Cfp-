@@ -6,31 +6,17 @@ METHOD:PUBLISH
 X-WR-CALNAME:CFP desk deadlines
 X-WR-CALDESC:Upcoming call for papers deadlines in Philosophy and Economics
 BEGIN:VEVENT
-UID:1eab9bef76b65632@cfp-desk
-DTSTAMP:20261230T000000Z
-DTSTART;VALUE=DATE:20261230
-DTEND;VALUE=DATE:20261231
-SUMMARY:6th Workshop on AI & Epistemology [CFP]
-DESCRIPTION:Philosophy — Workshop\nEvent dates: Today\nDescription : The 
- general goal of this workshop is to explore philosophical issues lying at 
- the intersection of AI and epistemology. In our experience\, such issues t
- ypically do not stay within the borders of epistemology\, but naturally…
- \nDeadline read automatically\; confirm on the call.\nCall: https://philev
- ents.org/event/show/156273
-URL:https://philevents.org/event/show/156273
-END:VEVENT
-BEGIN:VEVENT
 UID:efa129dacc182d2e@cfp-desk
 DTSTAMP:20261231T000000Z
 DTSTART;VALUE=DATE:20261231
 DTEND;VALUE=DATE:20270101
 SUMMARY:null [CFP]
-DESCRIPTION:Philosophy — Journal issue\nEvent dates: Tomorrow\nPublicatio
- n Name: Philosophy of Brazilian Religions/ Open Theology Call for Papers: 
- Philosophy of Brazilian Religions Open Theology invites submissions for th
- e special issue “Philosophy of Brazilian Religions\,” edited by José 
- Eduardo…\nDeadline read automatically\; confirm on the call.\nCall: http
- s://philevents.org/event/show/152397
+DESCRIPTION:Philosophy — Journal issue\nEvent dates: Today\nPublication N
+ ame: Philosophy of Brazilian Religions/ Open Theology Call for Papers: Phi
+ losophy of Brazilian Religions Open Theology invites submissions for the s
+ pecial issue “Philosophy of Brazilian Religions\,” edited by José Edu
+ ardo…\nDeadline read automatically\; confirm on the call.\nCall: https:/
+ /philevents.org/event/show/152397
 URL:https://philevents.org/event/show/152397
 END:VEVENT
 BEGIN:VEVENT
@@ -39,12 +25,12 @@ DTSTAMP:20261231T000000Z
 DTSTART;VALUE=DATE:20261231
 DTEND;VALUE=DATE:20270101
 SUMMARY:null [CFP]
-DESCRIPTION:Philosophy — Conference\nEvent dates: Tomorrow\nPublication N
- ame: Wittgenstein on Ethics and Aesthetics: Historical\, Systematic\, and 
- Contemporary Perspectives_CfP Call for Papers Wittgenstein on Ethics and A
- esthetics: Historical\, Systematic\, and Contemporary Perspectives Few cla
- ims in…\nDeadline read automatically\; confirm on the call.\nCall: https
- ://philevents.org/event/show/154225
+DESCRIPTION:Philosophy — Conference\nEvent dates: Today\nPublication Name
+ : Wittgenstein on Ethics and Aesthetics: Historical\, Systematic\, and Con
+ temporary Perspectives_CfP Call for Papers Wittgenstein on Ethics and Aest
+ hetics: Historical\, Systematic\, and Contemporary Perspectives Few claims
+  in…\nDeadline read automatically\; confirm on the call.\nCall: https://
+ philevents.org/event/show/154225
 URL:https://philevents.org/event/show/154225
 END:VEVENT
 BEGIN:VEVENT
@@ -53,27 +39,13 @@ DTSTAMP:20261231T000000Z
 DTSTART;VALUE=DATE:20261231
 DTEND;VALUE=DATE:20270101
 SUMMARY:null [CFP]
-DESCRIPTION:Philosophy — Conference\nEvent dates: Tomorrow\nPublication N
- ame: AI & Relationships\, Oxford Intersections: AI in Society Oxford Inter
- sections: AI in Society Call for Abstracts\, Unit on AI & Relationships (s
- econd call) Abstract deadline: 31 December 2026 In 2025 Oxford University 
- Press…\nDeadline read automatically\; confirm on the call.\nCall: https:
- //philevents.org/event/show/156129
+DESCRIPTION:Philosophy — Conference\nEvent dates: Today\nPublication Name
+ : AI & Relationships\, Oxford Intersections: AI in Society Oxford Intersec
+ tions: AI in Society Call for Abstracts\, Unit on AI & Relationships (seco
+ nd call) Abstract deadline: 31 December 2026 In 2025 Oxford University Pre
+ ss…\nDeadline read automatically\; confirm on the call.\nCall: https://p
+ hilevents.org/event/show/156129
 URL:https://philevents.org/event/show/156129
-END:VEVENT
-BEGIN:VEVENT
-UID:ac943cff3bdaf1c8@cfp-desk
-DTSTAMP:20261231T000000Z
-DTSTART;VALUE=DATE:20261231
-DTEND;VALUE=DATE:20270101
-SUMMARY:null [CFP]
-DESCRIPTION:Philosophy — Conference\nEvent dates: Tomorrow\nPublication N
- ame: Rilke and Philosophy – Historical and Systematic Analyses Rilke and
-  Philosophy – Historical and Systematic Analyses Edited by Moritz R. Pre
- tzsch and Jan Kerkmann\, 2027 Call for Papers “Rilke and philosophy” d
- esignates a…\nDeadline read automatically\; confirm on the call.\nCall: 
- https://philevents.org/event/show/152537
-URL:https://philevents.org/event/show/152537
 END:VEVENT
 BEGIN:VEVENT
 UID:07e43ef48dc3833c@cfp-desk
@@ -81,12 +53,12 @@ DTSTAMP:20261231T000000Z
 DTSTART;VALUE=DATE:20261231
 DTEND;VALUE=DATE:20270101
 SUMMARY:null [CFP]
-DESCRIPTION:Philosophy — Conference\nEvent dates: Tomorrow\nPublication N
- ame: Social Philosophy Today Call for Papers – Social Philosophy Today S
- ocial Philosophy Today \, a double-blind peer-reviewed journal from the No
- rth American Society for Social Philosophy\, welcomes article-length submi
- ssions…\nDeadline read automatically\; confirm on the call.\nCall: https
- ://philevents.org/event/show/156693
+DESCRIPTION:Philosophy — Conference\nEvent dates: Today\nPublication Name
+ : Social Philosophy Today Call for Papers – Social Philosophy Today Soci
+ al Philosophy Today \, a double-blind peer-reviewed journal from the North
+  American Society for Social Philosophy\, welcomes article-length submissi
+ ons…\nDeadline read automatically\; confirm on the call.\nCall: https://
+ philevents.org/event/show/156693
 URL:https://philevents.org/event/show/156693
 END:VEVENT
 BEGIN:VEVENT
@@ -95,27 +67,13 @@ DTSTAMP:20261231T000000Z
 DTSTART;VALUE=DATE:20261231
 DTEND;VALUE=DATE:20270101
 SUMMARY:null [CFP]
-DESCRIPTION:Philosophy — Conference\nEvent dates: Tomorrow\nPublication N
- ame: Hermeneutical Reviews Call for Papers: Hermeneutical Reviews (2027 Is
- sue) 【Our Mission】 Hermeneutics is not merely a cognitive tool\, but a
-  mode of being. Hermeneutical Reviews is an annual academic publication de
- dicated…\nDeadline read automatically\; confirm on the call.\nCall: http
- s://philevents.org/event/show/145805
+DESCRIPTION:Philosophy — Conference\nEvent dates: Today\nPublication Name
+ : Hermeneutical Reviews Call for Papers: Hermeneutical Reviews (2027 Issue
+ ) 【Our Mission】 Hermeneutics is not merely a cognitive tool\, but a mo
+ de of being. Hermeneutical Reviews is an annual academic publication dedic
+ ated…\nDeadline read automatically\; confirm on the call.\nCall: https:/
+ /philevents.org/event/show/145805
 URL:https://philevents.org/event/show/145805
-END:VEVENT
-BEGIN:VEVENT
-UID:97c01ad9607bde5e@cfp-desk
-DTSTAMP:20261231T000000Z
-DTSTART;VALUE=DATE:20261231
-DTEND;VALUE=DATE:20270101
-SUMMARY:Objectivity across the Sciences [CFP]
-DESCRIPTION:Philosophy — Conference\nEvent dates: Tomorrow\nObjectivity i
- s an important topic in the philosophy of science with implications for ma
- ny debates\, including scientific confirmation\, scientific realism\, meas
- urement\, values in science\, and theory choice. However\, defining scient
- ific…\nDeadline read automatically\; confirm on the call.\nCall: https:/
- /philevents.org/event/show/151885
-URL:https://philevents.org/event/show/151885
 END:VEVENT
 BEGIN:VEVENT
 UID:e20bc124fa5587ef@cfp-desk
@@ -123,12 +81,12 @@ DTSTAMP:20261231T000000Z
 DTSTART;VALUE=DATE:20261231
 DTEND;VALUE=DATE:20270101
 SUMMARY:Social Norms: Ontology\, Applications and Critique [CFP]
-DESCRIPTION:Philosophy — Conference\nEvent dates: Tomorrow\nSocial Norms:
-  Ontology\, Applications and Critique Workshop in social ontology Labont\,
-  Center for Ontology\, University of Turin Social norms shape the way peop
- le act\, relate to one another\, and understand what is appropriate or req
- uired.…\nDeadline read automatically\; confirm on the call.\nCall: https
- ://philevents.org/event/show/155445
+DESCRIPTION:Philosophy — Conference\nEvent dates: Today\nSocial Norms: On
+ tology\, Applications and Critique Workshop in social ontology Labont\, Ce
+ nter for Ontology\, University of Turin Social norms shape the way people 
+ act\, relate to one another\, and understand what is appropriate or requir
+ ed.…\nDeadline read automatically\; confirm on the call.\nCall: https://
+ philevents.org/event/show/155445
 URL:https://philevents.org/event/show/155445
 END:VEVENT
 BEGIN:VEVENT
@@ -138,12 +96,12 @@ DTSTART;VALUE=DATE:20261231
 DTEND;VALUE=DATE:20270101
 SUMMARY:The Biennial Conference of the Asian Network for the Philosophy of 
  the Social Sciences 2027 (ANPOSS 2027) [CFP]
-DESCRIPTION:Philosophy — Conference\nEvent dates: Tomorrow\nThe Biennial 
- Conference of the Asian Network for the Philosophy of the Social Sciences 
- 2027 (ANPOSS 2027) Dongguk University\, South Korea 8 – 9 July 2027 The 
- Asian Network for the Philosophy of the Social Sciences (ANPOSS) is deligh
- ted to…\nDeadline read automatically\; confirm on the call.\nCall: https
- ://philevents.org/event/show/152193
+DESCRIPTION:Philosophy — Conference\nEvent dates: Today\nThe Biennial Con
+ ference of the Asian Network for the Philosophy of the Social Sciences 202
+ 7 (ANPOSS 2027) Dongguk University\, South Korea 8 – 9 July 2027 The Asi
+ an Network for the Philosophy of the Social Sciences (ANPOSS) is delighted
+  to…\nDeadline read automatically\; confirm on the call.\nCall: https://
+ philevents.org/event/show/152193
 URL:https://philevents.org/event/show/152193
 END:VEVENT
 BEGIN:VEVENT
@@ -152,12 +110,12 @@ DTSTAMP:20261231T000000Z
 DTSTART;VALUE=DATE:20261231
 DTEND;VALUE=DATE:20270101
 SUMMARY:Time and the History of Philosophy [CFP]
-DESCRIPTION:Philosophy — Conference\nEvent dates: Tomorrow\nCall for pape
- rs Questions to be addressed include: · How have time and the experience 
- of time been represented in the history of philosophy? · How have past th
- inkers construed the metaphysics of time? How have they construed the and 
- the…\nDeadline read automatically\; confirm on the call.\nCall: https://
- philevents.org/event/show/157209
+DESCRIPTION:Philosophy — Conference\nEvent dates: Today\nCall for papers 
+ Questions to be addressed include: · How have time and the experience of 
+ time been represented in the history of philosophy? · How have past think
+ ers construed the metaphysics of time? How have they construed the and the
+ …\nDeadline read automatically\; confirm on the call.\nCall: https://phi
+ levents.org/event/show/157209
 URL:https://philevents.org/event/show/157209
 END:VEVENT
 BEGIN:VEVENT
@@ -166,12 +124,12 @@ DTSTAMP:20270101T000000Z
 DTSTART;VALUE=DATE:20270101
 DTEND;VALUE=DATE:20270102
 SUMMARY:2027 Political Concepts Graduate Conference [CFP]
-DESCRIPTION:Philosophy — Conference\nEvent dates: January 1\, 2027\n2027 
- Political Concepts Graduate Conference: Call for Papers The New School for
-  Social Research March 12-13\, 2027 Political Concepts: A Critical Lexicon
-  began as a multidisciplinary\, web-based journal in which an assemblage o
- f…\nDeadline read automatically\; confirm on the call.\nCall: https://ph
- ilevents.org/event/show/156329
+DESCRIPTION:Philosophy — Conference\nEvent dates: Tomorrow\n2027 Politica
+ l Concepts Graduate Conference: Call for Papers The New School for Social 
+ Research March 12-13\, 2027 Political Concepts: A Critical Lexicon began a
+ s a multidisciplinary\, web-based journal in which an assemblage of…\nDe
+ adline read automatically\; confirm on the call.\nCall: https://philevents
+ .org/event/show/156329
 URL:https://philevents.org/event/show/156329
 END:VEVENT
 BEGIN:VEVENT
@@ -214,12 +172,12 @@ DTSTAMP:20270101T000000Z
 DTSTART;VALUE=DATE:20270101
 DTEND;VALUE=DATE:20270102
 SUMMARY:null [CFP]
-DESCRIPTION:Philosophy — Journal issue\nEvent dates: January 1\, 2027\nPu
- blication Name: CFP: Fate and Narrative Identity CALL FOR PAPERS Special I
- ssue of The Journal of Ethics : Fate and narrative identity Deadline for s
- ubmission of full draft: 1 January 2027 Length of paper: 8\,000-11\,000 wo
- rds\, including…\nDeadline read automatically\; confirm on the call.\nCa
- ll: https://philevents.org/event/show/151617
+DESCRIPTION:Philosophy — Journal issue\nEvent dates: Tomorrow\nPublicatio
+ n Name: CFP: Fate and Narrative Identity CALL FOR PAPERS Special Issue of 
+ The Journal of Ethics : Fate and narrative identity Deadline for submissio
+ n of full draft: 1 January 2027 Length of paper: 8\,000-11\,000 words\, in
+ cluding…\nDeadline read automatically\; confirm on the call.\nCall: http
+ s://philevents.org/event/show/151617
 URL:https://philevents.org/event/show/151617
 END:VEVENT
 BEGIN:VEVENT
@@ -325,6 +283,20 @@ DESCRIPTION:Philosophy — Conference\nEvent dates: January 21\, 2027 - Jan
  lly\; confirm on the call.\nCall: https://philevents.org/event/show/153713
 LOCATION:Unknown
 URL:https://philevents.org/event/show/153713
+END:VEVENT
+BEGIN:VEVENT
+UID:1eab9bef76b65632@cfp-desk
+DTSTAMP:20270107T000000Z
+DTSTART;VALUE=DATE:20270107
+DTEND;VALUE=DATE:20270108
+SUMMARY:6th Workshop on AI & Epistemology [CFP]
+DESCRIPTION:Philosophy — Workshop\nEvent dates: January 7\, 2027\nDescrip
+ tion : The general goal of this workshop is to explore philosophical issue
+ s lying at the intersection of AI and epistemology. In our experience\, su
+ ch issues typically do not stay within the borders of epistemology\, but n
+ aturally…\nDeadline read automatically\; confirm on the call.\nCall: htt
+ ps://philevents.org/event/show/156273
+URL:https://philevents.org/event/show/156273
 END:VEVENT
 BEGIN:VEVENT
 UID:b20cb67db4abd07b@cfp-desk
@@ -480,12 +452,12 @@ DTSTAMP:20270110T000000Z
 DTSTART;VALUE=DATE:20270110
 DTEND;VALUE=DATE:20270111
 SUMMARY:null [CFP]
-DESCRIPTION:Philosophy — Conference\nEvent dates: January 1\, 2027\nPubli
- cation Name: Call for papers: Kinds of Intelligence Online Graduate Confer
- ence Call for papers: Kinds of Intelligence Online Graduate Conference (Sa
- turday\, February 20\, 2027) The Kinds of Intelligence conference invites
- …\nDeadline read automatically\; confirm on the call.\nCall: https://phi
- levents.org/event/show/155021
+DESCRIPTION:Philosophy — Conference\nEvent dates: Tomorrow\nPublication N
+ ame: Call for papers: Kinds of Intelligence Online Graduate Conference Cal
+ l for papers: Kinds of Intelligence Online Graduate Conference (Saturday\,
+  February 20\, 2027) The Kinds of Intelligence conference invites…\nDead
+ line read automatically\; confirm on the call.\nCall: https://philevents.o
+ rg/event/show/155021
 URL:https://philevents.org/event/show/155021
 END:VEVENT
 BEGIN:VEVENT
@@ -781,6 +753,20 @@ DESCRIPTION:Philosophy — Journal issue\nEvent dates: January 15\, 2027\nP
  of…\nDeadline read automatically\; confirm on the call.\nCall: https://p
  hilevents.org/event/show/149717
 URL:https://philevents.org/event/show/149717
+END:VEVENT
+BEGIN:VEVENT
+UID:ce8aed37c8f1757b@cfp-desk
+DTSTAMP:20270115T000000Z
+DTSTART;VALUE=DATE:20270115
+DTEND;VALUE=DATE:20270116
+SUMMARY:null [CFP]
+DESCRIPTION:Philosophy — Prize\nEvent dates: January 15\, 2027\nPublicati
+ on Name: GISME Prize in Markets and Ethics TOMATO²—pronounced “tomāt
+ o\, tomɑto”—is T alks O n M orality A cross T he O cean\, a workshop 
+ aimed at promoting professional engagement between ethicists on both sides
+  of the Atlantic. We…\nDeadline read automatically\; confirm on the call
+ .\nCall: https://philevents.org/event/show/127434
+URL:https://philevents.org/event/show/127434
 END:VEVENT
 BEGIN:VEVENT
 UID:d42d84eb9a06d245@cfp-desk

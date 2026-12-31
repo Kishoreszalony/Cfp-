@@ -1,29 +1,8 @@
 {
-  "last_updated": "2026-12-30T06:57:51Z",
+  "last_updated": "2026-12-31T07:00:06Z",
   "failed_sources": [],
-  "item_count": 212,
+  "item_count": 211,
   "items": [
-    {
-      "id": "1eab9bef76b65632",
-      "title": "6th Workshop on AI & Epistemology",
-      "field": "phil",
-      "type": "Workshop",
-      "deadline": "2026-12-30",
-      "deadline_auto": true,
-      "event_dates": "Today",
-      "place": "",
-      "url": "https://philevents.org/event/show/156273",
-      "tags": [
-        "metaphysics and epistemology",
-        "science/logic/mathematics"
-      ],
-      "note": "Description : The general goal of this workshop is to explore philosophical issues lying at the intersection of AI and epistemology. In our experience, such issues typically do not stay within the borders of epistemology, but naturally…",
-      "source": "philevents",
-      "source_keys": [
-        "philevents:573",
-        "philevents:631"
-      ]
-    },
     {
       "id": "efa129dacc182d2e",
       "title": "null",
@@ -31,7 +10,7 @@
       "type": "Journal issue",
       "deadline": "2026-12-31",
       "deadline_auto": true,
-      "event_dates": "Tomorrow",
+      "event_dates": "Today",
       "place": "",
       "url": "https://philevents.org/event/show/152397",
       "tags": [
@@ -50,7 +29,7 @@
       "type": "Conference",
       "deadline": "2026-12-31",
       "deadline_auto": true,
-      "event_dates": "Tomorrow",
+      "event_dates": "Today",
       "place": "",
       "url": "https://philevents.org/event/show/154225",
       "tags": [
@@ -71,7 +50,7 @@
       "type": "Conference",
       "deadline": "2026-12-31",
       "deadline_auto": true,
-      "event_dates": "Tomorrow",
+      "event_dates": "Today",
       "place": "",
       "url": "https://philevents.org/event/show/156129",
       "tags": [
@@ -90,34 +69,13 @@
       ]
     },
     {
-      "id": "ac943cff3bdaf1c8",
-      "title": "null",
-      "field": "phil",
-      "type": "Conference",
-      "deadline": "2026-12-31",
-      "deadline_auto": true,
-      "event_dates": "Tomorrow",
-      "place": "",
-      "url": "https://philevents.org/event/show/152537",
-      "tags": [
-        "value theory",
-        "history of Western philosophy"
-      ],
-      "note": "Publication Name: Rilke and Philosophy – Historical and Systematic Analyses Rilke and Philosophy – Historical and Systematic Analyses Edited by Moritz R. Pretzsch and Jan Kerkmann, 2027 Call for Papers “Rilke and philosophy” designates a…",
-      "source": "philevents",
-      "source_keys": [
-        "philevents:601",
-        "philevents:626"
-      ]
-    },
-    {
       "id": "07e43ef48dc3833c",
       "title": "null",
       "field": "phil",
       "type": "Conference",
       "deadline": "2026-12-31",
       "deadline_auto": true,
-      "event_dates": "Tomorrow",
+      "event_dates": "Today",
       "place": "",
       "url": "https://philevents.org/event/show/156693",
       "tags": [
@@ -138,7 +96,7 @@
       "type": "Conference",
       "deadline": "2026-12-31",
       "deadline_auto": true,
-      "event_dates": "Tomorrow",
+      "event_dates": "Today",
       "place": "",
       "url": "https://philevents.org/event/show/145805",
       "tags": [
@@ -153,32 +111,13 @@
       ]
     },
     {
-      "id": "97c01ad9607bde5e",
-      "title": "Objectivity across the Sciences",
-      "field": "phil",
-      "type": "Conference",
-      "deadline": "2026-12-31",
-      "deadline_auto": true,
-      "event_dates": "Tomorrow",
-      "place": "",
-      "url": "https://philevents.org/event/show/151885",
-      "tags": [
-        "science/logic/mathematics"
-      ],
-      "note": "Objectivity is an important topic in the philosophy of science with implications for many debates, including scientific confirmation, scientific realism, measurement, values in science, and theory choice. However, defining scientific…",
-      "source": "philevents",
-      "source_keys": [
-        "philevents:631"
-      ]
-    },
-    {
       "id": "e20bc124fa5587ef",
       "title": "Social Norms: Ontology, Applications and Critique",
       "field": "phil",
       "type": "Conference",
       "deadline": "2026-12-31",
       "deadline_auto": true,
-      "event_dates": "Tomorrow",
+      "event_dates": "Today",
       "place": "",
       "url": "https://philevents.org/event/show/155445",
       "tags": [
@@ -197,7 +136,7 @@
       "type": "Conference",
       "deadline": "2026-12-31",
       "deadline_auto": true,
-      "event_dates": "Tomorrow",
+      "event_dates": "Today",
       "place": "",
       "url": "https://philevents.org/event/show/152193",
       "tags": [
@@ -216,7 +155,7 @@
       "type": "Conference",
       "deadline": "2026-12-31",
       "deadline_auto": true,
-      "event_dates": "Tomorrow",
+      "event_dates": "Today",
       "place": "",
       "url": "https://philevents.org/event/show/157209",
       "tags": [
@@ -237,7 +176,7 @@
       "type": "Conference",
       "deadline": "2027-01-01",
       "deadline_auto": true,
-      "event_dates": "January 1, 2027",
+      "event_dates": "Tomorrow",
       "place": "",
       "url": "https://philevents.org/event/show/156329",
       "tags": [
@@ -296,7 +235,7 @@
       "type": "Journal issue",
       "deadline": "2027-01-01",
       "deadline_auto": true,
-      "event_dates": "January 1, 2027",
+      "event_dates": "Tomorrow",
       "place": "",
       "url": "https://philevents.org/event/show/151617",
       "tags": [
@@ -459,6 +398,27 @@
       "source": "philevents",
       "source_keys": [
         "philevents:613"
+      ]
+    },
+    {
+      "id": "1eab9bef76b65632",
+      "title": "6th Workshop on AI & Epistemology",
+      "field": "phil",
+      "type": "Workshop",
+      "deadline": "2027-01-07",
+      "deadline_auto": true,
+      "event_dates": "January 7, 2027",
+      "place": "",
+      "url": "https://philevents.org/event/show/156273",
+      "tags": [
+        "metaphysics and epistemology",
+        "science/logic/mathematics"
+      ],
+      "note": "Description : The general goal of this workshop is to explore philosophical issues lying at the intersection of AI and epistemology. In our experience, such issues typically do not stay within the borders of epistemology, but naturally…",
+      "source": "philevents",
+      "source_keys": [
+        "philevents:573",
+        "philevents:631"
       ]
     },
     {
@@ -684,7 +644,7 @@
       "type": "Conference",
       "deadline": "2027-01-10",
       "deadline_auto": true,
-      "event_dates": "January 1, 2027",
+      "event_dates": "Tomorrow",
       "place": "",
       "url": "https://philevents.org/event/show/155021",
       "tags": [
@@ -1121,6 +1081,25 @@
       ]
     },
     {
+      "id": "ce8aed37c8f1757b",
+      "title": "null",
+      "field": "phil",
+      "type": "Prize",
+      "deadline": "2027-01-15",
+      "deadline_auto": true,
+      "event_dates": "January 15, 2027",
+      "place": "",
+      "url": "https://philevents.org/event/show/127434",
+      "tags": [
+        "value theory"
+      ],
+      "note": "Publication Name: GISME Prize in Markets and Ethics TOMATO²—pronounced “tomāto, tomɑto”—is T alks O n M orality A cross T he O cean, a workshop aimed at promoting professional engagement between ethicists on both sides of the Atlantic. We…",
+      "source": "philevents",
+      "source_keys": [
+        "philevents:601"
+      ]
+    },
+    {
       "id": "d42d84eb9a06d245",
       "title": "null",
       "field": "phil",
@@ -1213,12 +1192,14 @@
       "place": "Faculty of Law and Administration, University of Lodz",
       "url": "https://philevents.org/event/show/157769",
       "tags": [
+        "value theory",
         "philosophical traditions",
         "social and political"
       ],
       "note": "Partners from the Visegrad Fund Project Republicanism as Shared Heritage of Visegrad Countries including Charles University, Ludovika University and Catholic University in Ružomberok hereby announce the call for papers for the conference…",
       "source": "philevents",
       "source_keys": [
+        "philevents:601",
         "philevents:622",
         "philevents:613"
       ]
@@ -1930,11 +1911,13 @@
       "place": "",
       "url": "https://philevents.org/event/show/154685",
       "tags": [
+        "science/logic/mathematics",
         "history of Western philosophy"
       ],
       "note": "PhD students and early-career philosophers are invited to submit an abstract of up to 1,000 words on a presentation topic that accords with the theme of the conference by 31 January 2027. Abstracts will be blind reviewed by an assessment…",
       "source": "philevents",
       "source_keys": [
+        "philevents:631",
         "philevents:626"
       ]
     },
@@ -3668,7 +3651,7 @@
       "type": "Conference",
       "deadline": "",
       "deadline_auto": false,
-      "event_dates": "Tomorrow",
+      "event_dates": "Today",
       "place": "",
       "url": "https://philevents.org/event/show/155725",
       "tags": [
@@ -3708,7 +3691,7 @@
       "type": "Journal issue",
       "deadline": "",
       "deadline_auto": false,
-      "event_dates": "Tomorrow",
+      "event_dates": "Today",
       "place": "",
       "url": "https://philevents.org/event/show/147585",
       "tags": [
@@ -3727,7 +3710,7 @@
       "type": "Journal issue",
       "deadline": "",
       "deadline_auto": false,
-      "event_dates": "Tomorrow",
+      "event_dates": "Today",
       "place": "",
       "url": "https://philevents.org/event/show/147801",
       "tags": [
