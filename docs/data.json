@@ -1,174 +1,8 @@
 {
-  "last_updated": "2026-12-31T07:00:06Z",
+  "last_updated": "2027-01-01T07:25:28Z",
   "failed_sources": [],
-  "item_count": 211,
+  "item_count": 204,
   "items": [
-    {
-      "id": "efa129dacc182d2e",
-      "title": "null",
-      "field": "phil",
-      "type": "Journal issue",
-      "deadline": "2026-12-31",
-      "deadline_auto": true,
-      "event_dates": "Today",
-      "place": "",
-      "url": "https://philevents.org/event/show/152397",
-      "tags": [
-        "metaphysics and epistemology"
-      ],
-      "note": "Publication Name: Philosophy of Brazilian Religions/ Open Theology Call for Papers: Philosophy of Brazilian Religions Open Theology invites submissions for the special issue “Philosophy of Brazilian Religions,” edited by José Eduardo…",
-      "source": "philevents",
-      "source_keys": [
-        "philevents:573"
-      ]
-    },
-    {
-      "id": "2a161503f0c6c93d",
-      "title": "null",
-      "field": "phil",
-      "type": "Conference",
-      "deadline": "2026-12-31",
-      "deadline_auto": true,
-      "event_dates": "Today",
-      "place": "",
-      "url": "https://philevents.org/event/show/154225",
-      "tags": [
-        "metaphysics and epistemology",
-        "value theory"
-      ],
-      "note": "Publication Name: Wittgenstein on Ethics and Aesthetics: Historical, Systematic, and Contemporary Perspectives_CfP Call for Papers Wittgenstein on Ethics and Aesthetics: Historical, Systematic, and Contemporary Perspectives Few claims in…",
-      "source": "philevents",
-      "source_keys": [
-        "philevents:573",
-        "philevents:601"
-      ]
-    },
-    {
-      "id": "b3d7d8cad45ff4a2",
-      "title": "null",
-      "field": "phil",
-      "type": "Conference",
-      "deadline": "2026-12-31",
-      "deadline_auto": true,
-      "event_dates": "Today",
-      "place": "",
-      "url": "https://philevents.org/event/show/156129",
-      "tags": [
-        "metaphysics and epistemology",
-        "value theory",
-        "science/logic/mathematics",
-        "applied ethics"
-      ],
-      "note": "Publication Name: AI & Relationships, Oxford Intersections: AI in Society Oxford Intersections: AI in Society Call for Abstracts, Unit on AI & Relationships (second call) Abstract deadline: 31 December 2026 In 2025 Oxford University Press…",
-      "source": "philevents",
-      "source_keys": [
-        "philevents:573",
-        "philevents:601",
-        "philevents:631",
-        "philevents:608"
-      ]
-    },
-    {
-      "id": "07e43ef48dc3833c",
-      "title": "null",
-      "field": "phil",
-      "type": "Conference",
-      "deadline": "2026-12-31",
-      "deadline_auto": true,
-      "event_dates": "Today",
-      "place": "",
-      "url": "https://philevents.org/event/show/156693",
-      "tags": [
-        "value theory",
-        "social and political"
-      ],
-      "note": "Publication Name: Social Philosophy Today Call for Papers – Social Philosophy Today Social Philosophy Today , a double-blind peer-reviewed journal from the North American Society for Social Philosophy, welcomes article-length submissions…",
-      "source": "philevents",
-      "source_keys": [
-        "philevents:601",
-        "philevents:613"
-      ]
-    },
-    {
-      "id": "7f380ca98f6b31b7",
-      "title": "null",
-      "field": "phil",
-      "type": "Conference",
-      "deadline": "2026-12-31",
-      "deadline_auto": true,
-      "event_dates": "Today",
-      "place": "",
-      "url": "https://philevents.org/event/show/145805",
-      "tags": [
-        "history of Western philosophy",
-        "philosophical traditions"
-      ],
-      "note": "Publication Name: Hermeneutical Reviews Call for Papers: Hermeneutical Reviews (2027 Issue) 【Our Mission】 Hermeneutics is not merely a cognitive tool, but a mode of being. Hermeneutical Reviews is an annual academic publication dedicated…",
-      "source": "philevents",
-      "source_keys": [
-        "philevents:626",
-        "philevents:622"
-      ]
-    },
-    {
-      "id": "e20bc124fa5587ef",
-      "title": "Social Norms: Ontology, Applications and Critique",
-      "field": "phil",
-      "type": "Conference",
-      "deadline": "2026-12-31",
-      "deadline_auto": true,
-      "event_dates": "Today",
-      "place": "",
-      "url": "https://philevents.org/event/show/155445",
-      "tags": [
-        "metaphysics and epistemology"
-      ],
-      "note": "Social Norms: Ontology, Applications and Critique Workshop in social ontology Labont, Center for Ontology, University of Turin Social norms shape the way people act, relate to one another, and understand what is appropriate or required.…",
-      "source": "philevents",
-      "source_keys": [
-        "philevents:573"
-      ]
-    },
-    {
-      "id": "1a211293d0e5f3df",
-      "title": "The Biennial Conference of the Asian Network for the Philosophy of the Social Sciences 2027 (ANPOSS 2027)",
-      "field": "phil",
-      "type": "Conference",
-      "deadline": "2026-12-31",
-      "deadline_auto": true,
-      "event_dates": "Today",
-      "place": "",
-      "url": "https://philevents.org/event/show/152193",
-      "tags": [
-        "science/logic/mathematics"
-      ],
-      "note": "The Biennial Conference of the Asian Network for the Philosophy of the Social Sciences 2027 (ANPOSS 2027) Dongguk University, South Korea 8 – 9 July 2027 The Asian Network for the Philosophy of the Social Sciences (ANPOSS) is delighted to…",
-      "source": "philevents",
-      "source_keys": [
-        "philevents:631"
-      ]
-    },
-    {
-      "id": "0b738c308ff002d3",
-      "title": "Time and the History of Philosophy",
-      "field": "phil",
-      "type": "Conference",
-      "deadline": "2026-12-31",
-      "deadline_auto": true,
-      "event_dates": "Today",
-      "place": "",
-      "url": "https://philevents.org/event/show/157209",
-      "tags": [
-        "metaphysics and epistemology",
-        "history of Western philosophy"
-      ],
-      "note": "Call for papers Questions to be addressed include: · How have time and the experience of time been represented in the history of philosophy? · How have past thinkers construed the metaphysics of time? How have they construed the and the…",
-      "source": "philevents",
-      "source_keys": [
-        "philevents:573",
-        "philevents:626"
-      ]
-    },
     {
       "id": "1a46352b602025f3",
       "title": "2027 Political Concepts Graduate Conference",
@@ -176,7 +10,7 @@
       "type": "Conference",
       "deadline": "2027-01-01",
       "deadline_auto": true,
-      "event_dates": "Tomorrow",
+      "event_dates": "Today",
       "place": "",
       "url": "https://philevents.org/event/show/156329",
       "tags": [
@@ -235,7 +69,7 @@
       "type": "Journal issue",
       "deadline": "2027-01-01",
       "deadline_auto": true,
-      "event_dates": "Tomorrow",
+      "event_dates": "Today",
       "place": "",
       "url": "https://philevents.org/event/show/151617",
       "tags": [
@@ -644,7 +478,7 @@
       "type": "Conference",
       "deadline": "2027-01-10",
       "deadline_auto": true,
-      "event_dates": "Tomorrow",
+      "event_dates": "Today",
       "place": "",
       "url": "https://philevents.org/event/show/155021",
       "tags": [
@@ -1110,12 +944,14 @@
       "place": "",
       "url": "https://philevents.org/event/show/149937",
       "tags": [
+        "value theory",
         "social and political",
         "gender/race/sexuality"
       ],
       "note": "Publication Name: Feminist Accountability and Transformative Justice - Special Issue of Feminist Philosophy Quarterly We are irrevocably implicated in the systems of oppression we seek to dismantle, and the effects of those systems live…",
       "source": "philevents",
       "source_keys": [
+        "philevents:601",
         "philevents:613",
         "philevents:640"
       ]
@@ -1173,11 +1009,13 @@
       "place": "",
       "url": "https://philevents.org/event/show/157429",
       "tags": [
+        "value theory",
         "social and political"
       ],
       "note": "Political Theory North Conference Political Theory North invites submissions for its inaugural summer conference, which aims to bring together political theorists from across the UK and beyond in the North East of England. The conference…",
       "source": "philevents",
       "source_keys": [
+        "philevents:601",
         "philevents:613"
       ]
     },
@@ -1278,6 +1116,7 @@
       "place": "",
       "url": "https://philevents.org/event/show/157185",
       "tags": [
+        "value theory",
         "science/logic/mathematics",
         "social and political",
         "applied ethics"
@@ -1285,6 +1124,7 @@
       "note": "We invite submissions for the 3rd Philosophical Colloquium , organised by the Centre for Ethics, Politics and Society (CEPS), University of Minho, which will take place in Braga on 1–2 April 2027 . What Does Science Do? Knowledge, Values…",
       "source": "philevents",
       "source_keys": [
+        "philevents:601",
         "philevents:631",
         "philevents:613",
         "philevents:608"
@@ -1530,11 +1370,13 @@
       "place": "",
       "url": "https://philevents.org/event/show/157249",
       "tags": [
+        "metaphysics and epistemology",
         "science/logic/mathematics"
       ],
       "note": "The University of Pennsylvania’s chapter of Minorities and Philosophy (MAP) is pleased to announce our eleventh annual conference, the MAP-Penn Conference on Solidarity and Social Movements, to be held on April 9-10, 2027. Keynote…",
       "source": "philevents",
       "source_keys": [
+        "philevents:573",
         "philevents:631"
       ]
     },
@@ -1648,11 +1490,13 @@
       "place": "",
       "url": "https://philevents.org/event/show/157929",
       "tags": [
+        "metaphysics and epistemology",
         "science/logic/mathematics"
       ],
       "note": "53rd Annual Meeting of the SPP University of Michigan Preconference: June 23; Main conference: June 24-26, 2027 Call for papers The Society for Philosophy and Psychology (SPP) invites submissions of papers (talks and posters) to be…",
       "source": "philevents",
       "source_keys": [
+        "philevents:573",
         "philevents:631"
       ]
     },
@@ -1828,6 +1672,25 @@
         "science/logic/mathematics"
       ],
       "note": "Publication Name: Clinical Pragmatics and the Cognitive Sciences CALL FOR CHAPTERS CLINICAL PRAGMATICS AND THE COGNITIVE SCIENCES Language, Mind, and Communication Across the Lifespan Edited by Paola Pennisi University of Messina, Italy…",
+      "source": "philevents",
+      "source_keys": [
+        "philevents:631"
+      ]
+    },
+    {
+      "id": "a0965993f9c03213",
+      "title": "null",
+      "field": "phil",
+      "type": "Conference",
+      "deadline": "2027-01-31",
+      "deadline_auto": true,
+      "event_dates": "January 31, 2027",
+      "place": "",
+      "url": "https://philevents.org/event/show/153857",
+      "tags": [
+        "science/logic/mathematics"
+      ],
+      "note": "Publication Name: Artificial Intelligence, Human Dignity, and the Common Good: Reflections Inspired by the Encyclical “Magnifica Humanitas” of Pope Leo XIV Call for Papers Artificial Intelligence, Human Dignity, and the Common Good…",
       "source": "philevents",
       "source_keys": [
         "philevents:631"
@@ -2050,11 +1913,13 @@
       "place": "",
       "url": "https://philevents.org/event/show/157945",
       "tags": [
+        "science/logic/mathematics",
         "history of Western philosophy"
       ],
       "note": "Conference Theme: Science is pervasive in all aspects of civic, professional, and personal life, with scientists enjoying an epistemically privileged position in society. Scientists, however, are not the only players in this field. The…",
       "source": "philevents",
       "source_keys": [
+        "philevents:631",
         "philevents:626"
       ]
     },
@@ -2370,11 +2235,13 @@
       "place": "",
       "url": "https://philevents.org/event/show/156725",
       "tags": [
+        "social and political",
         "applied ethics"
       ],
       "note": "1st London Interspecies Workshop Topic: Distributive Justice and Animals Small, pre-read, fully in-person 1.5-day workshop Confirmed speakers so far Clare Palmer (Texas A&M) Alasdair Cochrane (Sheffield) Carl Knight (Glasgow) Paula Casal…",
       "source": "philevents",
       "source_keys": [
+        "philevents:613",
         "philevents:608"
       ]
     },
@@ -2756,11 +2623,13 @@
       "place": "",
       "url": "https://philevents.org/event/show/157969",
       "tags": [
+        "history of Western philosophy",
         "philosophical traditions"
       ],
       "note": "It gives us great pleasure to present the 18th Annual London Graduate Conference in the History of Political Thought. This year's theme is 'Reason and Unreason in the History of Political Thought'. The conference will take place at UCL on…",
       "source": "philevents",
       "source_keys": [
+        "philevents:626",
         "philevents:622"
       ]
     },
@@ -3471,11 +3340,13 @@
       "place": "5998 Alcala Parkway",
       "url": "https://philevents.org/event/show/154561",
       "tags": [
+        "social and political",
         "applied ethics"
       ],
       "note": "Venue: 5998 Alcala Parkway Emerging technologies and the role of the humanities are at a critical junction; we will host a convening (February 26-28, 2027) focusing on artificial intelligence (AI) for good for the disability community.…",
       "source": "philevents",
       "source_keys": [
+        "philevents:613",
         "philevents:608"
       ]
     },
@@ -3645,25 +3516,6 @@
       ]
     },
     {
-      "id": "f803ddcb116bcb77",
-      "title": "Non-ideal communication and the architecture of the common ground (NICTACG)",
-      "field": "phil",
-      "type": "Conference",
-      "deadline": "",
-      "deadline_auto": false,
-      "event_dates": "Today",
-      "place": "",
-      "url": "https://philevents.org/event/show/155725",
-      "tags": [
-        "metaphysics and epistemology"
-      ],
-      "note": "UPDATE: The submission deadline was extended to January 4th! In recent years, the “social” turn in philosophy of language has generated a growing body of work that challenges the standard Gricean–Stalnakerian picture of communication and…",
-      "source": "philevents",
-      "source_keys": [
-        "philevents:573"
-      ]
-    },
-    {
       "id": "bea6886f8d5c72b0",
       "title": "null",
       "field": "phil",
@@ -3681,44 +3533,6 @@
       "source": "philevents",
       "source_keys": [
         "philevents:573",
-        "philevents:626"
-      ]
-    },
-    {
-      "id": "57432629ff24d6e4",
-      "title": "null",
-      "field": "phil",
-      "type": "Journal issue",
-      "deadline": "",
-      "deadline_auto": false,
-      "event_dates": "Today",
-      "place": "",
-      "url": "https://philevents.org/event/show/147585",
-      "tags": [
-        "science/logic/mathematics"
-      ],
-      "note": "Publication Name: Rethinking the Explanatory Foundations of Sociological Theory Peter Hedström and Josef Ginnerskov would like to invite submissions to a special issue in Theory and Society on: Rethinking the Explanatory Foundations of…",
-      "source": "philevents",
-      "source_keys": [
-        "philevents:631"
-      ]
-    },
-    {
-      "id": "f07fcfa3358d74b0",
-      "title": "null",
-      "field": "phil",
-      "type": "Journal issue",
-      "deadline": "",
-      "deadline_auto": false,
-      "event_dates": "Today",
-      "place": "",
-      "url": "https://philevents.org/event/show/147801",
-      "tags": [
-        "history of Western philosophy"
-      ],
-      "note": "Publication Name: Interpreting the New Heidegger This Special Issue of Philosophies welcomes original research articles that focus on material published in the Gesamtausgabe in 2013 or later. The articles will familiarize readers who may…",
-      "source": "philevents",
-      "source_keys": [
         "philevents:626"
       ]
     },
@@ -3905,6 +3719,25 @@
       ]
     },
     {
+      "id": "6d5bd392ecedc6b8",
+      "title": "Sein und Zeit Today: Relevance and Resonance",
+      "field": "phil",
+      "type": "Conference",
+      "deadline": "",
+      "deadline_auto": false,
+      "event_dates": "February 17, 2027 - February 19, 2027",
+      "place": "Unknown",
+      "url": "https://philevents.org/event/show/149993",
+      "tags": [
+        "philosophical traditions"
+      ],
+      "note": "Venue: Unknown The conference Sein und Zeit Today: Relevance and Resonance is organized by the Centro Studi di Critica Heideggeriana (CSCH) on the occasion of the centenary of the publication of Being and Time by Martin Heidegger. The…",
+      "source": "philevents",
+      "source_keys": [
+        "philevents:622"
+      ]
+    },
+    {
       "id": "585e8c4768aebeef",
       "title": "Self-Effacement, Moral Reasons, and Practical Deliberation",
       "field": "phil",
@@ -3921,6 +3754,25 @@
       "source": "philevents",
       "source_keys": [
         "philevents:601"
+      ]
+    },
+    {
+      "id": "f3a5ffc1d2929129",
+      "title": "Social Ontology and Collective Intentionality 2027",
+      "field": "phil",
+      "type": "Conference",
+      "deadline": "",
+      "deadline_auto": false,
+      "event_dates": "January 21, 2027",
+      "place": "",
+      "url": "https://philevents.org/event/show/155177",
+      "tags": [
+        "metaphysics and epistemology"
+      ],
+      "note": "The International Social Ontology Society annual conference The conference will be held in person in the Music Building on the campus of Ohio State University, Columbus, Ohio USA from July 27-30 (free air-conditioning). Social Ontology &…",
+      "source": "philevents",
+      "source_keys": [
+        "philevents:573"
       ]
     },
     {
@@ -3991,12 +3843,14 @@
       "place": "Unknown",
       "url": "https://philevents.org/event/show/152269",
       "tags": [
+        "metaphysics and epistemology",
         "history of Western philosophy",
         "philosophical traditions"
       ],
       "note": "Venue: Unknown Born on 15 October 1926, Michel Foucault would be 100 years old today. An eclectic scholar and controversial figure on the French cultural scene, Foucault delivered his final lecture at the Collège de France in 1984…",
       "source": "philevents",
       "source_keys": [
+        "philevents:573",
         "philevents:626",
         "philevents:622"
       ]
@@ -4119,6 +3973,23 @@
       "source": "econbiz",
       "source_keys": [
         "econbiz:2027"
+      ]
+    },
+    {
+      "id": "a8558828df608205",
+      "title": "Verein für Socialpolitik - VfS - Jahrestagung 2028",
+      "field": "econ",
+      "type": "Conference",
+      "deadline": "",
+      "deadline_auto": false,
+      "event_dates": "2028-09-03 - 2028-09-06",
+      "place": "Universität Hamburg Präsidialverwaltung, 177, Mittelweg, Rotherbaum, Eimsbüttel, Hamburg, 20148, Germany - Hamburg ; Germany",
+      "url": "https://www.socialpolitik.de/de/termin/annual-conference-2028",
+      "tags": [],
+      "note": "Organised by VfS Verein für Socialpolitik; Universität Hamburg. Deadline not listed",
+      "source": "econbiz",
+      "source_keys": [
+        "econbiz:2028"
       ]
     },
     {
