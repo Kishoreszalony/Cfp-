@@ -1,90 +1,8 @@
 {
-  "last_updated": "2027-01-01T07:25:28Z",
+  "last_updated": "2027-01-02T06:54:30Z",
   "failed_sources": [],
-  "item_count": 204,
+  "item_count": 199,
   "items": [
-    {
-      "id": "1a46352b602025f3",
-      "title": "2027 Political Concepts Graduate Conference",
-      "field": "phil",
-      "type": "Conference",
-      "deadline": "2027-01-01",
-      "deadline_auto": true,
-      "event_dates": "Today",
-      "place": "",
-      "url": "https://philevents.org/event/show/156329",
-      "tags": [
-        "value theory",
-        "social and political"
-      ],
-      "note": "2027 Political Concepts Graduate Conference: Call for Papers The New School for Social Research March 12-13, 2027 Political Concepts: A Critical Lexicon began as a multidisciplinary, web-based journal in which an assemblage of…",
-      "source": "philevents",
-      "source_keys": [
-        "philevents:601",
-        "philevents:613"
-      ]
-    },
-    {
-      "id": "7a9e4f308ced3ab7",
-      "title": "Existential Freedom: The Quest for Freedom and Its Challenges in Life and Therapy — 7th European Conference for Existential Therapy",
-      "field": "phil",
-      "type": "Conference",
-      "deadline": "2027-01-01",
-      "deadline_auto": true,
-      "event_dates": "May 28, 2027 - May 29, 2027",
-      "place": "Phoenicia Grand Hotel",
-      "url": "https://philevents.org/event/show/154769",
-      "tags": [
-        "continental"
-      ],
-      "note": "Venue: Phoenicia Grand Hotel “Freedom is never abstract. It is lived in bodies, relationships, histories, and situations.” The 7th European Conference for Existential Therapy brings together philosophers, existential therapists…",
-      "source": "philevents",
-      "source_keys": [
-        "philevents:590"
-      ]
-    },
-    {
-      "id": "4983c12581ce6a33",
-      "title": "Knowledge-Making in Chinese Traditions (A History of Philosophy of Science Event)",
-      "field": "phil",
-      "type": "Conference",
-      "deadline": "2027-01-01",
-      "deadline_auto": true,
-      "event_dates": "February 19, 2027 - February 20, 2027",
-      "place": "Unknown",
-      "url": "https://philevents.org/event/show/157153",
-      "tags": [
-        "Asian philosophy"
-      ],
-      "note": "Venue: Unknown February 19–20, 2027 Durham, North Carolina Hosted by the Center for Comparative Philosophy at Duke University This workshop brings together scholars from a range of disciplines to explore how knowledge has been produced…",
-      "source": "philevents",
-      "source_keys": [
-        "philevents:581"
-      ]
-    },
-    {
-      "id": "6c0c611ab86896d9",
-      "title": "null",
-      "field": "phil",
-      "type": "Journal issue",
-      "deadline": "2027-01-01",
-      "deadline_auto": true,
-      "event_dates": "Today",
-      "place": "",
-      "url": "https://philevents.org/event/show/151617",
-      "tags": [
-        "metaphysics and epistemology",
-        "value theory",
-        "philosophical traditions"
-      ],
-      "note": "Publication Name: CFP: Fate and Narrative Identity CALL FOR PAPERS Special Issue of The Journal of Ethics : Fate and narrative identity Deadline for submission of full draft: 1 January 2027 Length of paper: 8,000-11,000 words, including…",
-      "source": "philevents",
-      "source_keys": [
-        "philevents:573",
-        "philevents:601",
-        "philevents:622"
-      ]
-    },
     {
       "id": "a87ea2e8660112bc",
       "title": "18th Biennial International Network for Economic Method (INEM) Conference",
@@ -469,25 +387,6 @@
         "philevents:573",
         "philevents:631",
         "philevents:626"
-      ]
-    },
-    {
-      "id": "d5618fbcbb32dbde",
-      "title": "null",
-      "field": "phil",
-      "type": "Conference",
-      "deadline": "2027-01-10",
-      "deadline_auto": true,
-      "event_dates": "Today",
-      "place": "",
-      "url": "https://philevents.org/event/show/155021",
-      "tags": [
-        "metaphysics and epistemology"
-      ],
-      "note": "Publication Name: Call for papers: Kinds of Intelligence Online Graduate Conference Call for papers: Kinds of Intelligence Online Graduate Conference (Saturday, February 20, 2027) The Kinds of Intelligence conference invites…",
-      "source": "philevents",
-      "source_keys": [
-        "philevents:573"
       ]
     },
     {
@@ -2275,11 +2174,13 @@
       "place": "",
       "url": "https://philevents.org/event/show/154157",
       "tags": [
+        "social and political",
         "applied ethics"
       ],
       "note": "Publication Name: Truth, Democracy, and Misinformation Call for Papers: ‘Truth, Democracy, and Misinformation’ Special Issue of Research in Ethical Issues in Organizations (Emerald) This special issue of Research in Ethical Issues in…",
       "source": "philevents",
       "source_keys": [
+        "philevents:613",
         "philevents:608"
       ]
     },
@@ -3527,12 +3428,14 @@
       "url": "https://philevents.org/event/show/145382",
       "tags": [
         "metaphysics and epistemology",
+        "value theory",
         "history of Western philosophy"
       ],
       "note": "Publication Name: CFP Discipline Filosofiche, XXXVII, 1, 2027: Phenomenological Analyses of Emotions in their Ontological and Metaphysical Implications, ed. by Giuliana Mancuso DISCIPLINE FILOSOFICHE, XXXVII, 1, 2027: PHENOMENOLOGICAL…",
       "source": "philevents",
       "source_keys": [
         "philevents:573",
+        "philevents:601",
         "philevents:626"
       ]
     },

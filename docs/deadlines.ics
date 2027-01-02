@@ -6,68 +6,6 @@ METHOD:PUBLISH
 X-WR-CALNAME:CFP desk deadlines
 X-WR-CALDESC:Upcoming call for papers deadlines in Philosophy and Economics
 BEGIN:VEVENT
-UID:1a46352b602025f3@cfp-desk
-DTSTAMP:20270101T000000Z
-DTSTART;VALUE=DATE:20270101
-DTEND;VALUE=DATE:20270102
-SUMMARY:2027 Political Concepts Graduate Conference [CFP]
-DESCRIPTION:Philosophy — Conference\nEvent dates: Today\n2027 Political C
- oncepts Graduate Conference: Call for Papers The New School for Social Res
- earch March 12-13\, 2027 Political Concepts: A Critical Lexicon began as a
-  multidisciplinary\, web-based journal in which an assemblage of…\nDeadl
- ine read automatically\; confirm on the call.\nCall: https://philevents.or
- g/event/show/156329
-URL:https://philevents.org/event/show/156329
-END:VEVENT
-BEGIN:VEVENT
-UID:7a9e4f308ced3ab7@cfp-desk
-DTSTAMP:20270101T000000Z
-DTSTART;VALUE=DATE:20270101
-DTEND;VALUE=DATE:20270102
-SUMMARY:Existential Freedom: The Quest for Freedom and Its Challenges in Li
- fe and Therapy — 7th European Conference for Existential Therapy [CFP]
-DESCRIPTION:Philosophy — Conference\nEvent dates: May 28\, 2027 - May 29\
- , 2027\nPlace: Phoenicia Grand Hotel\nVenue: Phoenicia Grand Hotel “Free
- dom is never abstract. It is lived in bodies\, relationships\, histories\,
-  and situations.” The 7th European Conference for Existential Therapy br
- ings together philosophers\, existential therapists…\nDeadline read auto
- matically\; confirm on the call.\nCall: https://philevents.org/event/show/
- 154769
-LOCATION:Phoenicia Grand Hotel
-URL:https://philevents.org/event/show/154769
-END:VEVENT
-BEGIN:VEVENT
-UID:4983c12581ce6a33@cfp-desk
-DTSTAMP:20270101T000000Z
-DTSTART;VALUE=DATE:20270101
-DTEND;VALUE=DATE:20270102
-SUMMARY:Knowledge-Making in Chinese Traditions (A History of Philosophy of 
- Science Event) [CFP]
-DESCRIPTION:Philosophy — Conference\nEvent dates: February 19\, 2027 - Fe
- bruary 20\, 2027\nPlace: Unknown\nVenue: Unknown February 19–20\, 2027 D
- urham\, North Carolina Hosted by the Center for Comparative Philosophy at 
- Duke University This workshop brings together scholars from a range of dis
- ciplines to explore how knowledge has been produced…\nDeadline read auto
- matically\; confirm on the call.\nCall: https://philevents.org/event/show/
- 157153
-LOCATION:Unknown
-URL:https://philevents.org/event/show/157153
-END:VEVENT
-BEGIN:VEVENT
-UID:6c0c611ab86896d9@cfp-desk
-DTSTAMP:20270101T000000Z
-DTSTART;VALUE=DATE:20270101
-DTEND;VALUE=DATE:20270102
-SUMMARY:null [CFP]
-DESCRIPTION:Philosophy — Journal issue\nEvent dates: Today\nPublication N
- ame: CFP: Fate and Narrative Identity CALL FOR PAPERS Special Issue of The
-  Journal of Ethics : Fate and narrative identity Deadline for submission o
- f full draft: 1 January 2027 Length of paper: 8\,000-11\,000 words\, inclu
- ding…\nDeadline read automatically\; confirm on the call.\nCall: https:/
- /philevents.org/event/show/151617
-URL:https://philevents.org/event/show/151617
-END:VEVENT
-BEGIN:VEVENT
 UID:a87ea2e8660112bc@cfp-desk
 DTSTAMP:20270104T000000Z
 DTSTART;VALUE=DATE:20270104
@@ -332,20 +270,6 @@ DESCRIPTION:Philosophy — Workshop\nEvent dates: January 10\, 2027\nNation
  t The Doctoral School…\nDeadline read automatically\; confirm on the cal
  l.\nCall: https://philevents.org/event/show/156617
 URL:https://philevents.org/event/show/156617
-END:VEVENT
-BEGIN:VEVENT
-UID:d5618fbcbb32dbde@cfp-desk
-DTSTAMP:20270110T000000Z
-DTSTART;VALUE=DATE:20270110
-DTEND;VALUE=DATE:20270111
-SUMMARY:null [CFP]
-DESCRIPTION:Philosophy — Conference\nEvent dates: Today\nPublication Name
- : Call for papers: Kinds of Intelligence Online Graduate Conference Call f
- or papers: Kinds of Intelligence Online Graduate Conference (Saturday\, Fe
- bruary 20\, 2027) The Kinds of Intelligence conference invites…\nDeadlin
- e read automatically\; confirm on the call.\nCall: https://philevents.org/
- event/show/155021
-URL:https://philevents.org/event/show/155021
 END:VEVENT
 BEGIN:VEVENT
 UID:769d68c227dd76ac@cfp-desk
